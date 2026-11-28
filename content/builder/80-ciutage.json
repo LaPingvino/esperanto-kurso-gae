@@ -1,0 +1,2679 @@
+[
+ {
+  "slug": "ciutage-kuracisto",
+  "type": "reading",
+  "rating": 1500,
+  "content": {
+   "title": "Ĉe la kuracisto",
+   "text": "Kuracisto: Bonan tagon, sinjorino Kovač. Sidiĝu, mi petas. Kio kondukas vin al mi?\nPaciento: Bonan tagon, doktoro. Jam de kvin tagoj mi havas doloron en la gorĝo, kaj ekde hieraŭ ankaŭ febron.\nKuracisto: Kiom alta estas la febro?\nPaciento: Hieraŭ vespere la termometro montris preskaŭ tridek naŭ gradojn.\nKuracisto: Ĉu vi tusas?\nPaciento: Jes, precipe nokte. Pro tio mi apenaŭ dormas.\nKuracisto: Bonvolu malfermi la buŝon kaj diri „a“… Jes, via gorĝo estas ruĝa kaj iom ŝvelinta. Nun mi aŭskultos viajn pulmojn. Profunde enspiru… kaj elspiru. Bone, la pulmoj sonas normale.\nPaciento: Ĉu estas io grava?\nKuracisto: Ne, ŝajnas esti ordinara virusa infekto. Antibiotikoj ne helpas kontraŭ virusoj, do mi ne preskribos ilin. Ripozu kelkajn tagojn, trinku multe da teo aŭ varma akvo, kaj prenu ion kontraŭ la febro, se ĝi superas tridek ok gradojn.\nPaciento: Ĉu mi rajtas iri al la laboro?\nKuracisto: Prefere ne ĝis la fino de la semajno. Mi donos al vi atestilon pri malsano por via laborejo. Se post tri tagoj la febro ne malaltiĝos, aŭ se vi spiros malfacile, telefonu al mi tuj.\nPaciento: Dankon, doktoro.\nKuracisto: Ne dankinde. Resaniĝu baldaŭ!"
+  },
+  "tags": [
+   "legado",
+   "ĉiutaga-vivo",
+   "sano"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutagaj-situacioj",
+  "series_order": 1,
+  "series_label": "Ĉiutagaj situacioj (B1–B2)"
+ },
+ {
+  "slug": "ciutage-kuracisto-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1480,
+  "content": {
+   "question": "Kial sinjorino Kovač venis al la kuracisto?",
+   "options": [
+    "Ĉar ŝi rompis la brakon",
+    "Ĉar ŝi havas doloron en la gorĝo kaj febron",
+    "Ĉar ŝi bezonas novajn okulvitrojn",
+    "Ĉar ŝia infano estas malsana"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-kuracisto-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Ĉe la kuracisto",
+  "series_parent": "ciutage-kuracisto"
+ },
+ {
+  "slug": "ciutage-kuracisto-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1500,
+  "content": {
+   "question": "Kial la kuracisto ne preskribas antibiotikojn?",
+   "options": [
+    "Ĉar temas pri virusa infekto, kaj antibiotikoj ne helpas kontraŭ virusoj",
+    "Ĉar ili estas tro multekostaj",
+    "Ĉar la paciento ne volas ilin",
+    "Ĉar la apoteko estas fermita"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-kuracisto-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Ĉe la kuracisto",
+  "series_parent": "ciutage-kuracisto"
+ },
+ {
+  "slug": "ciutage-kuracisto-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kion la paciento ricevos por sia laborejo?",
+   "options": [
+    "Recepton por antibiotikoj",
+    "Fakturon de la kuracisto",
+    "Leteron de la apoteko",
+    "Atestilon pri malsano"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-kuracisto-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Ĉe la kuracisto",
+  "series_parent": "ciutage-kuracisto"
+ },
+ {
+  "slug": "ciutage-kuracisto-ekz-04",
+  "type": "fillin",
+  "rating": 1540,
+  "content": {
+   "question": "Via gorĝo estas ruĝa kaj iom ___. (ŝvel-)",
+   "answer": "ŝvelinta",
+   "hint": "aktiva participo, pasinteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-kuracisto-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Ĉe la kuracisto",
+  "series_parent": "ciutage-kuracisto"
+ },
+ {
+  "slug": "ciutage-kuracisto-ekz-05",
+  "type": "fillin",
+  "rating": 1460,
+  "content": {
+   "question": "Mi havas ___ en la gorĝo: mi apenaŭ povas gluti.",
+   "answer": "doloron",
+   "hint": "dolor-; objekto de „havas“"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-kuracisto-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Ĉe la kuracisto",
+  "series_parent": "ciutage-kuracisto"
+ },
+ {
+  "slug": "ciutage-kuracisto-ekz-06",
+  "type": "fillin",
+  "rating": 1480,
+  "content": {
+   "question": "Se post tri tagoj la febro ne ___, telefonu al mi. (alt-)",
+   "answer": "malaltiĝos",
+   "hint": "mal- + alt- + -iĝ-; estonteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-kuracisto-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Ĉe la kuracisto",
+  "series_parent": "ciutage-kuracisto"
+ },
+ {
+  "slug": "ciutage-kuracisto-ekz-07",
+  "type": "fillin",
+  "rating": 1500,
+  "content": {
+   "question": "La kuracisto ne ___ antibiotikojn, ĉar ili ne helpas kontraŭ virusoj. (preskrib-)",
+   "answer": "preskribis",
+   "hint": "pasinteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-kuracisto-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Ĉe la kuracisto",
+  "series_parent": "ciutage-kuracisto"
+ },
+ {
+  "slug": "ciutage-kuracisto-ekz-08",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kion signifas „Resaniĝu baldaŭ!“?",
+   "options": [
+    "Revenu baldaŭ al mi",
+    "Vi baldaŭ denove malsaniĝos",
+    "Mi deziras, ke vi baldaŭ denove estu sana",
+    "Prenu baldaŭ la medikamenton"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-kuracisto-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Ĉe la kuracisto",
+  "series_parent": "ciutage-kuracisto"
+ },
+ {
+  "slug": "ciutage-apoteko",
+  "type": "reading",
+  "rating": 1500,
+  "content": {
+   "title": "En la apoteko",
+   "text": "Apotekistino: Bonan matenon. Kiel mi povas helpi vin?\nTomaso: Bonan matenon. Mi havas recepton de mia kuracisto.\nApotekistino: Dankon… Jes, ni havas tiun medikamenton. Ĉu vi jam antaŭe prenis ĝin?\nTomaso: Ne, estas la unua fojo.\nApotekistino: Do atentu: prenu unu tablojdon tri fojojn tage, ĉiam post manĝo, dum sep tagoj. Ne ĉesu pli frue, eĉ se vi fartos pli bone.\nTomaso: Ĉu mi rajtas trinki alkoholon dum tiu tempo?\nApotekistino: Prefere ne. Kaj la medikamento povas igi vin dormema, do ne stiru aŭton, se vi sentas vin laca.\nTomaso: Komprenite. Mi bezonas ankaŭ ion kontraŭ kapdoloro. Ĉu por tio mi bezonas recepton?\nApotekistino: Ne, tiujn tablojdojn ni vendas libere. Sed ne prenu ilin samtempe kun la alia medikamento: atendu almenaŭ du horojn inter ili. Ĉio estas skribita ankaŭ en la uzinstrukcio en la skatoleto.\nTomaso: Kiom mi pagu?\nApotekistino: Por la medikamento laŭ recepto vi pagas nur kvin eŭrojn; la reston pagas via sanasekuro. La tablojdoj kontraŭ kapdoloro kostas tri eŭrojn kaj kvindek cendojn. Entute ok eŭrojn kaj kvindek cendojn.\nTomaso: Ĉu mi povas pagi per karto?\nApotekistino: Kompreneble… Jen via kvitanco. Resaniĝu!"
+  },
+  "tags": [
+   "legado",
+   "ĉiutaga-vivo",
+   "sano"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutagaj-situacioj",
+  "series_order": 2,
+  "series_label": "Ĉiutagaj situacioj (B1–B2)"
+ },
+ {
+  "slug": "ciutage-apoteko-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1480,
+  "content": {
+   "question": "Kiel Tomaso prenu la medikamenton laŭ recepto?",
+   "options": [
+    "Du tablojdojn matene, dum tri tagoj",
+    "Unu tablojdon tri fojojn tage post manĝo, dum sep tagoj",
+    "Unu tablojdon vespere, ĝis li fartos pli bone",
+    "Tiom, kiom li volas"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-apoteko-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: En la apoteko",
+  "series_parent": "ciutage-apoteko"
+ },
+ {
+  "slug": "ciutage-apoteko-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1500,
+  "content": {
+   "question": "Kial li ne stiru aŭton, se li sentas sin laca?",
+   "options": [
+    "Ĉar li ne havas stirpermesilon",
+    "Ĉar li trinkis alkoholon",
+    "Ĉar la medikamento povas igi lin dormema",
+    "Ĉar la apoteko estas malproksime"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-apoteko-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: En la apoteko",
+  "series_parent": "ciutage-apoteko"
+ },
+ {
+  "slug": "ciutage-apoteko-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kiom Tomaso pagas entute?",
+   "options": [
+    "Kvin eŭrojn",
+    "Tri eŭrojn kaj kvindek cendojn",
+    "Ok eŭrojn kaj kvindek cendojn",
+    "Nenion"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-apoteko-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: En la apoteko",
+  "series_parent": "ciutage-apoteko"
+ },
+ {
+  "slug": "ciutage-apoteko-ekz-04",
+  "type": "fillin",
+  "rating": 1540,
+  "content": {
+   "question": "La apotekistino donis al li la medikamenton kaj la ___ — paperon, kiu montras, ke li pagis.",
+   "answer": "kvitancon",
+   "hint": "kvitanc-; objekto"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-apoteko-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: En la apoteko",
+  "series_parent": "ciutage-apoteko"
+ },
+ {
+  "slug": "ciutage-apoteko-ekz-05",
+  "type": "fillin",
+  "rating": 1460,
+  "content": {
+   "question": "Por iuj medikamentoj oni bezonas ___ de kuracisto.",
+   "answer": "recepton",
+   "hint": "recept-; objekto de „bezonas“"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-apoteko-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: En la apoteko",
+  "series_parent": "ciutage-apoteko"
+ },
+ {
+  "slug": "ciutage-apoteko-ekz-06",
+  "type": "fillin",
+  "rating": 1480,
+  "content": {
+   "question": "La medikamento povas igi vin ___, do ne stiru aŭton.",
+   "answer": "dormema",
+   "hint": "dorm- + -em-; a-vorto"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-apoteko-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: En la apoteko",
+  "series_parent": "ciutage-apoteko"
+ },
+ {
+  "slug": "ciutage-apoteko-ekz-07",
+  "type": "fillin",
+  "rating": 1500,
+  "content": {
+   "question": "Ne ___ preni la medikamenton pli frue, eĉ se vi fartos pli bone.",
+   "answer": "ĉesu",
+   "hint": "ĉes-; u-modo"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-apoteko-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: En la apoteko",
+  "series_parent": "ciutage-apoteko"
+ },
+ {
+  "slug": "ciutage-apoteko-ekz-08",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kio estas „sanasekuro“?",
+   "options": [
+    "Sistemo, kiu pagas la kostojn de kuracado aŭ parton de ili",
+    "Speciala medikamento",
+    "Ĉambro en malsanulejo",
+    "Ekzameno ĉe la kuracisto"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "sano",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-apoteko-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: En la apoteko",
+  "series_parent": "ciutage-apoteko"
+ },
+ {
+  "slug": "ciutage-laborintervjuo",
+  "type": "reading",
+  "rating": 1700,
+  "content": {
+   "title": "Laborintervjuo",
+   "text": "Marta Ferreira kandidatiĝis por la posteno de projektestro en firmao, kiu organizas kongresojn. Sinjoro Lindqvist intervjuas ŝin.\n\nLindqvist: Bonvenon, sinjorino Ferreira. Dankon, ke vi venis. Ĉu vi facile trovis nin?\nMarta: Jes, dankon, la priskribo en via retmesaĝo estis tre klara.\nLindqvist: Bone. Por komenci, rakontu iom pri vi kaj pri tio, kial vi kandidatiĝis por ĉi tiu posteno.\nMarta: Volonte. Mi studis turismon kaj dum la lastaj kvar jaroj laboris en vojaĝagentejo, kie mi respondecis pri grupvojaĝoj. Mi organizis ĉion: de la flugoj ĝis la gvidistoj surloke. Mi ŝatas tiun laboron, sed mi sentas, ke mi jam lernis tie, kion mi povis. Kongresoj kun centoj da partoprenantoj el multaj landoj estus por mi la sekva paŝo.\nLindqvist: Kiun malfacilaĵon en via nuna laboro vi plej bone memoras, kaj kiel vi solvis ĝin?\nMarta: Antaŭ du jaroj, tagon antaŭ la foriro de grupo de kvardek personoj, la hotelo nuligis nian mendon pro akvodamaĝo. En unu posttagmezo mi trovis du aliajn hotelojn proksime unu al la alia, informis ĉiujn vojaĝantojn kaj reorganizis la busojn. Neniu el la grupo perdis eĉ unu tagon de la vojaĝo.\nLindqvist: Impone. Kaj kio estas, laŭ vi, via malforta flanko?\nMarta: Mi emas fari tro multe mem, anstataŭ doni taskojn al aliaj. Mi laboras pri tio: en la lasta jaro mi gvidis teamon de tri kolegoj kaj lernis pli fidi ilin.\nLindqvist: Ni ofte laboras ankaŭ vespere kaj dum semajnfinoj, precipe en la semajnoj antaŭ kongreso. Ĉu tio estus problemo por vi?\nMarta: Ne, mi kutimas al tio. Mi nur ŝatus scii, ĉu tiuj horoj estas kompensataj per libertempo.\nLindqvist: Jes, ĉiu kroma horo estas kompensata. Ĉu vi havas demandojn al ni?\nMarta: Jes: kiel aspektus mia unua monato ĉe vi, kaj kiam vi decidos?\nLindqvist: La unuan monaton vi laborus kune kun nia nuna projektestro, kiu baldaŭ emeritiĝos. Ni decidos antaŭ la fino de la venonta semajno kaj informos vin retpoŝte.\nMarta: Dankon pro via tempo. Mi esperas baldaŭ ricevi vian respondon."
+  },
+  "tags": [
+   "legado",
+   "ĉiutaga-vivo",
+   "laboro"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutagaj-situacioj",
+  "series_order": 3,
+  "series_label": "Ĉiutagaj situacioj (B1–B2)"
+ },
+ {
+  "slug": "ciutage-laborintervjuo-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1680,
+  "content": {
+   "question": "Kial Marta volas forlasi sian nunan laboron?",
+   "options": [
+    "Ĉar ŝi sentas, ke ŝi jam lernis tie, kion ŝi povis, kaj serĉas la sekvan paŝon",
+    "Ĉar ŝi ne ŝatas vojaĝi",
+    "Ĉar oni maldungis ŝin",
+    "Ĉar la salajro estas tro malalta"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-laborintervjuo-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Laborintervjuo",
+  "series_parent": "ciutage-laborintervjuo"
+ },
+ {
+  "slug": "ciutage-laborintervjuo-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1700,
+  "content": {
+   "question": "Kio okazis antaŭ du jaroj?",
+   "options": [
+    "Flugo de grupo estis nuligita pro neĝo",
+    "Buso paneis survoje",
+    "Gvidisto ne venis al la flughaveno",
+    "La hotelo nuligis la mendon tagon antaŭ la foriro de grupo"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-laborintervjuo-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Laborintervjuo",
+  "series_parent": "ciutage-laborintervjuo"
+ },
+ {
+  "slug": "ciutage-laborintervjuo-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1720,
+  "content": {
+   "question": "Kiun malfortan flankon Marta nomas?",
+   "options": [
+    "Ŝi ofte malfruas",
+    "Ŝi emas fari tro multe mem anstataŭ doni taskojn al aliaj",
+    "Ŝi ne parolas fremdajn lingvojn",
+    "Ŝi ne ŝatas labori en teamo"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-laborintervjuo-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Laborintervjuo",
+  "series_parent": "ciutage-laborintervjuo"
+ },
+ {
+  "slug": "ciutage-laborintervjuo-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kiu demando de kandidato estas ĝentila kaj taŭga ĉe la fino de intervjuo?",
+   "options": [
+    "Kial vi tiel longe parolis?",
+    "Kiam vi planas decidi?",
+    "Ĉu mi vere devos labori vespere?",
+    "Kiom vi mem gajnas?"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-laborintervjuo-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Laborintervjuo",
+  "series_parent": "ciutage-laborintervjuo"
+ },
+ {
+  "slug": "ciutage-laborintervjuo-ekz-05",
+  "type": "fillin",
+  "rating": 1660,
+  "content": {
+   "question": "Mi ___ por la posteno de projektestro. (kandidat-)",
+   "answer": "kandidatiĝis",
+   "hint": "kandidat- + -iĝ-; pasinteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-laborintervjuo-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Laborintervjuo",
+  "series_parent": "ciutage-laborintervjuo"
+ },
+ {
+  "slug": "ciutage-laborintervjuo-ekz-06",
+  "type": "fillin",
+  "rating": 1680,
+  "content": {
+   "question": "La hotelo ___ nian mendon pro akvodamaĝo. (nul-)",
+   "answer": "nuligis",
+   "hint": "nul- + -ig-; pasinteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-laborintervjuo-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Laborintervjuo",
+  "series_parent": "ciutage-laborintervjuo"
+ },
+ {
+  "slug": "ciutage-laborintervjuo-ekz-07",
+  "type": "fillin",
+  "rating": 1700,
+  "content": {
+   "question": "Ĉiu kroma horo estas ___ per libertempo. (kompens-)",
+   "answer": "kompensata",
+   "hint": "pasiva participo, nuno"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-laborintervjuo-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Laborintervjuo",
+  "series_parent": "ciutage-laborintervjuo"
+ },
+ {
+  "slug": "ciutage-laborintervjuo-ekz-08",
+  "type": "fillin",
+  "rating": 1720,
+  "content": {
+   "question": "Nia nuna projektestro baldaŭ ___: post multaj jaroj li ĉesos labori. (emerit-)",
+   "answer": "emeritiĝos",
+   "hint": "emerit- + -iĝ-; estonteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-laborintervjuo-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Laborintervjuo",
+  "series_parent": "ciutage-laborintervjuo"
+ },
+ {
+  "slug": "ciutage-laborintervjuo-ekz-09",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kion signifas „Mi esperas baldaŭ ricevi vian respondon“ ĉe la fino de intervjuo aŭ letero?",
+   "options": [
+    "Mi esperas, ke vi parolos pli laŭte",
+    "Mi jam aŭdis multon pri vi",
+    "Mi ne volas plu aŭdi de vi",
+    "Mi esperas, ke vi baldaŭ kontaktos min kun respondo"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-laborintervjuo-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: Laborintervjuo",
+  "series_parent": "ciutage-laborintervjuo"
+ },
+ {
+  "slug": "ciutage-oficejo",
+  "type": "reading",
+  "rating": 1500,
+  "content": {
+   "title": "En la oficejo",
+   "text": "Jana: Saluton, Karlo! Ĉu vi havas momenton?\nKarlo: Jes, kio okazis?\nJana: La presilo denove ne funkcias. Ĝi montras, ke mankas papero, sed la paperujo estas plena.\nKarlo: Tio okazis ankaŭ pasintsemajne. Provu malŝalti ĝin kaj post minuto denove ŝalti ĝin. Se tio ne helpos, skribu al la teknika servo; ilia adreso estas en la intraneto.\nJana: Bone, mi provos. Ha, kaj alia afero: ĉu vi scias, ke la kunsido de lundo estas prokrastita?\nKarlo: Ne, mi ne sciis. Ĝis kiam?\nJana: Ĝis merkredo je la deka. La estrino estos ĉe kliento lunde.\nKarlo: Domaĝe, merkrede matene mi havas alian rendevuon. Mi devos ŝanĝi ĝin. Ĉu vi bonvolus sendi al mi la tagordon, kiam vi havos ĝin?\nJana: Kompreneble. Kaj ĉu vi jam finis la raporton por la kliento el Lyon? La limdato estas vendredo.\nKarlo: Preskaŭ. Mankas al mi nur la datumoj de la lasta monato. Ĉu vi havas ilin?\nJana: Jes, ili estas en la komuna dosierujo, en la dosiero „oktobro“. Mi metis ilin tien hieraŭ.\nKarlo: Bonege, dankon! Tiam mi povos sendi la raporton jam morgaŭ.\nJana: Perfekte. Ĉu ni tagmanĝos kune?\nKarlo: Volonte, sed ne antaŭ la unua: ĝis tiam mi havas telefonan kunvenon."
+  },
+  "tags": [
+   "legado",
+   "ĉiutaga-vivo",
+   "laboro"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutagaj-situacioj",
+  "series_order": 4,
+  "series_label": "Ĉiutagaj situacioj (B1–B2)"
+ },
+ {
+  "slug": "ciutage-oficejo-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1480,
+  "content": {
+   "question": "Kion Karlo konsilas fari kun la presilo unue?",
+   "options": [
+    "Meti pli da papero en ĝin",
+    "Malŝalti ĝin kaj post minuto denove ŝalti ĝin",
+    "Aĉeti novan presilon",
+    "Telefoni al la estrino"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-oficejo-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: En la oficejo",
+  "series_parent": "ciutage-oficejo"
+ },
+ {
+  "slug": "ciutage-oficejo-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1500,
+  "content": {
+   "question": "Kial la kunsido de lundo estas prokrastita?",
+   "options": [
+    "Ĉar Karlo havas alian rendevuon",
+    "Ĉar la presilo ne funkcias",
+    "Ĉar lundo estas festotago",
+    "Ĉar la estrino estos ĉe kliento lunde"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-oficejo-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: En la oficejo",
+  "series_parent": "ciutage-oficejo"
+ },
+ {
+  "slug": "ciutage-oficejo-ekz-03",
+  "type": "fillin",
+  "rating": 1520,
+  "content": {
+   "question": "La kunsido de lundo estas ___ ĝis merkredo. (prokrast-)",
+   "answer": "prokrastita",
+   "hint": "pasiva participo, pasinteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-oficejo-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: En la oficejo",
+  "series_parent": "ciutage-oficejo"
+ },
+ {
+  "slug": "ciutage-oficejo-ekz-04",
+  "type": "fillin",
+  "rating": 1540,
+  "content": {
+   "question": "Ĉu vi bonvolus sendi al mi la ___ de la kunsido — la liston de la temoj, pri kiuj ni parolos?",
+   "answer": "tagordon",
+   "hint": "tag- + ord- + -o; objekto"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-oficejo-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: En la oficejo",
+  "series_parent": "ciutage-oficejo"
+ },
+ {
+  "slug": "ciutage-oficejo-ekz-05",
+  "type": "fillin",
+  "rating": 1460,
+  "content": {
+   "question": "La ___ por la raporto estas vendredo: ni devas fini ĝin ĝis tiam.",
+   "answer": "limdato",
+   "hint": "lim- + dat- + -o"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-oficejo-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: En la oficejo",
+  "series_parent": "ciutage-oficejo"
+ },
+ {
+  "slug": "ciutage-oficejo-ekz-06",
+  "type": "multiplechoice",
+  "rating": 1480,
+  "content": {
+   "question": "Kie troviĝas la datumoj de la lasta monato?",
+   "options": [
+    "En la retpoŝto de la estrino",
+    "Sur la skribotablo de Karlo",
+    "En la komuna dosierujo, en la dosiero „oktobro“",
+    "En la paperujo de la presilo"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-oficejo-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: En la oficejo",
+  "series_parent": "ciutage-oficejo"
+ },
+ {
+  "slug": "ciutage-oficejo-ekz-07",
+  "type": "multiplechoice",
+  "rating": 1500,
+  "content": {
+   "question": "Kiel oni ĝentile petas kolegon pri io?",
+   "options": [
+    "Sendu la tagordon tuj!",
+    "Vi devas sendi la tagordon.",
+    "Kial vi ankoraŭ ne sendis la tagordon?",
+    "Ĉu vi bonvolus sendi al mi la tagordon?"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-oficejo-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: En la oficejo",
+  "series_parent": "ciutage-oficejo"
+ },
+ {
+  "slug": "ciutage-oficejo-ekz-08",
+  "type": "fillin",
+  "rating": 1520,
+  "content": {
+   "question": "Bonvolu ___ la presilon, antaŭ ol vi foriros vespere. (ŝalt-)",
+   "answer": "malŝalti",
+   "hint": "mal- + ŝalt-; i-formo"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-oficejo-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: En la oficejo",
+  "series_parent": "ciutage-oficejo"
+ },
+ {
+  "slug": "ciutage-retletero-kolego",
+  "type": "reading",
+  "rating": 1500,
+  "content": {
+   "title": "Retletero al kolego",
+   "text": "Temo: Via helpo pri la prezento\n\nKara Sanjo,\n\nmi esperas, ke vi bone fartas kaj ke via ferio en Kroatio estis agrabla.\n\nMi skribas al vi, ĉar venontan ĵaŭdon mi devos prezenti nian novan projekton al la tuta sekcio, kaj mi ŝatus peti vian helpon. Vi pli bone konas la buĝeton ol mi, do mi pensis, ke vi eble povus kontroli la lastajn du lumbildojn. Mi aldonis la dosieron al ĉi tiu mesaĝo.\n\nSe vi havas tempon, ni povus renkontiĝi mardon posttagmeze por trarigardi ĝin kune; duonhoro sufiĉos. Se mardo ne konvenas al vi, simple proponu alian tempon.\n\nKrome: Petra demandis min, ĉu vi ankoraŭ havas la ŝlosilon de la kunvenejo. Ŝi bezonos ĝin lunde.\n\nAntaŭdankon, kaj ĝis baldaŭ!\n\nAmike,\nLea\n\n— — —\n\nKara Lea,\n\ndankon pro via mesaĝo. Jes, la ferio estis bonega, kvankam iom tro mallonga!\n\nKompreneble mi helpos. Mi jam trarigardis la lumbildojn: ili estas klaraj, nur en la lasta tabelo la sumo ne kongruas kun la nombroj supre. Mi supozas, ke mankas la kostoj de oktobro. Mardo je la dua konvenas al mi.\n\nLa ŝlosilon mi redonis al Petra jam hieraŭ; eble ŝi ankoraŭ ne rimarkis ĝin sur sia skribotablo.\n\nĜis mardo,\nSanjo"
+  },
+  "tags": [
+   "legado",
+   "ĉiutaga-vivo",
+   "laboro",
+   "letero"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutagaj-situacioj",
+  "series_order": 5,
+  "series_label": "Ĉiutagaj situacioj (B1–B2)"
+ },
+ {
+  "slug": "ciutage-retletero-kolego-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1480,
+  "content": {
+   "question": "Kial Lea skribas al Sanjo?",
+   "options": [
+    "Ŝi invitas lin al festo",
+    "Ŝi plendas pri lia laboro",
+    "Ŝi petas lin kontroli la lumbildojn pri la buĝeto antaŭ ŝia prezento",
+    "Ŝi volas scii, kiel estis lia ferio en Kroatio"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-retletero-kolego-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Retletero al kolego",
+  "series_parent": "ciutage-retletero-kolego"
+ },
+ {
+  "slug": "ciutage-retletero-kolego-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1500,
+  "content": {
+   "question": "Kion Sanjo trovis en la lumbildoj?",
+   "options": [
+    "En la lasta tabelo la sumo ne kongruas kun la nombroj supre",
+    "La lumbildoj estas tro longaj",
+    "Mankas la titolo",
+    "Nenion, ĉio estas en ordo"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-retletero-kolego-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Retletero al kolego",
+  "series_parent": "ciutage-retletero-kolego"
+ },
+ {
+  "slug": "ciutage-retletero-kolego-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kiu fino taŭgas por amika letero al kolego?",
+   "options": [
+    "Kun profunda respekto, Lea",
+    "Amike, Lea",
+    "Via humila servanto, Lea",
+    "Adiaŭ por ĉiam, Lea"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-retletero-kolego-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Retletero al kolego",
+  "series_parent": "ciutage-retletero-kolego"
+ },
+ {
+  "slug": "ciutage-retletero-kolego-ekz-04",
+  "type": "fillin",
+  "rating": 1540,
+  "content": {
+   "question": "___ pro via helpo! — tiel oni dankas anticipe, antaŭ ol oni ricevas la helpon.",
+   "answer": "Antaŭdankon",
+   "hint": "antaŭ- + dank- + -o + -n"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-retletero-kolego-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Retletero al kolego",
+  "series_parent": "ciutage-retletero-kolego"
+ },
+ {
+  "slug": "ciutage-retletero-kolego-ekz-05",
+  "type": "fillin",
+  "rating": 1460,
+  "content": {
+   "question": "Mi ___ la dosieron al ĉi tiu mesaĝo. (aldon-)",
+   "answer": "aldonis",
+   "hint": "pasinteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-retletero-kolego-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Retletero al kolego",
+  "series_parent": "ciutage-retletero-kolego"
+ },
+ {
+  "slug": "ciutage-retletero-kolego-ekz-06",
+  "type": "fillin",
+  "rating": 1480,
+  "content": {
+   "question": "Se mardo ne ___ al vi, proponu alian tempon. (konven-)",
+   "answer": "konvenas",
+   "hint": "nuno"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-retletero-kolego-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Retletero al kolego",
+  "series_parent": "ciutage-retletero-kolego"
+ },
+ {
+  "slug": "ciutage-retletero-kolego-ekz-07",
+  "type": "fillin",
+  "rating": 1500,
+  "content": {
+   "question": "En la lasta tabelo la sumo ne ___ kun la nombroj supre. (kongru-)",
+   "answer": "kongruas",
+   "hint": "nuno"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-retletero-kolego-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Retletero al kolego",
+  "series_parent": "ciutage-retletero-kolego"
+ },
+ {
+  "slug": "ciutage-retletero-kolego-ekz-08",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kie verŝajne estas la ŝlosilo de la kunvenejo?",
+   "options": [
+    "Sur la skribotablo de Petra",
+    "Ĉe Sanjo hejme",
+    "Ĉe Lea",
+    "En la kunvenejo mem"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "laboro",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-retletero-kolego-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Retletero al kolego",
+  "series_parent": "ciutage-retletero-kolego"
+ },
+ {
+  "slug": "ciutage-stacidomo",
+  "type": "reading",
+  "rating": 1500,
+  "content": {
+   "title": "En la stacidomo",
+   "text": "Miguel: Pardonu, mi devas iri al Groningen. La trajno de la 14:12 ne aperas sur la ekrano. Ĉu ĝi estas nuligita?\nOficisto: Momenton… Jes, bedaŭrinde ĝi ne veturas hodiaŭ pro laboroj ĉe la fervojo. Sed vi havas alian eblecon: prenu la trajnon de la 14:40 ĝis Zwolle, kaj tie ŝanĝu trajnon.\nMiguel: Kiom longe mi devos atendi en Zwolle?\nOficisto: Nur dek minutojn; la konekta trajno foriras de kajo tri. Vi alvenos en Groningen je la 16:05.\nMiguel: Ĉu mia bileto validas ankaŭ por tiu vojo?\nOficisto: Jes. Ĉar via trajno estis nuligita, via bileto validas hodiaŭ por ĉiu trajno ĝis Groningen. Nur montru ĝin al la konduktoro, se li demandos.\nMiguel: Bone. Kaj ĉu ie ĉi tie mi povas aĉeti ion por manĝi dum la vojaĝo?\nOficisto: Jes, estas kafejo apud la ĉefa enirejo, maldekstre de la biletvendejo.\nMiguel: Kaj de kiu kajo foriras la trajno al Zwolle?\nOficisto: De kajo sep. Sed atentu: foje la kajo ŝanĝiĝas en la lasta momento, do rigardu la ekranon, antaŭ ol vi iros tien.\nMiguel: Dankon pro via helpo!\nOficisto: Ne dankinde. Bonan vojaĝon!"
+  },
+  "tags": [
+   "legado",
+   "ĉiutaga-vivo",
+   "vojaĝo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutagaj-situacioj",
+  "series_order": 6,
+  "series_label": "Ĉiutagaj situacioj (B1–B2)"
+ },
+ {
+  "slug": "ciutage-stacidomo-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1480,
+  "content": {
+   "question": "Kial la trajno de la 14:12 ne veturas?",
+   "options": [
+    "Pro striko",
+    "Pro laboroj ĉe la fervojo",
+    "Pro neĝo",
+    "Ĉar la konduktoro malsaniĝis"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-stacidomo-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: En la stacidomo",
+  "series_parent": "ciutage-stacidomo"
+ },
+ {
+  "slug": "ciutage-stacidomo-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1500,
+  "content": {
+   "question": "Kion Miguel devas fari en Zwolle?",
+   "options": [
+    "Ŝanĝi trajnon",
+    "Aĉeti novan bileton",
+    "Atendi du horojn",
+    "Preni buson"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-stacidomo-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: En la stacidomo",
+  "series_parent": "ciutage-stacidomo"
+ },
+ {
+  "slug": "ciutage-stacidomo-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kial lia bileto validas ankaŭ por la alia trajno?",
+   "options": [
+    "Ĉar lia trajno estis nuligita",
+    "Ĉar li pagis pli",
+    "Ĉar estas dimanĉo",
+    "Ĉar la konduktoro konas lin"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-stacidomo-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: En la stacidomo",
+  "series_parent": "ciutage-stacidomo"
+ },
+ {
+  "slug": "ciutage-stacidomo-ekz-04",
+  "type": "fillin",
+  "rating": 1540,
+  "content": {
+   "question": "La konekta trajno foriras de ___ tri.",
+   "answer": "kajo",
+   "hint": "vorto el la teksto: la loko, kie oni eniras la trajnon"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-stacidomo-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: En la stacidomo",
+  "series_parent": "ciutage-stacidomo"
+ },
+ {
+  "slug": "ciutage-stacidomo-ekz-05",
+  "type": "fillin",
+  "rating": 1460,
+  "content": {
+   "question": "Mia trajno estas ___, do mi prenos alian. (nul-)",
+   "answer": "nuligita",
+   "hint": "nul- + -ig-; pasiva participo, pasinteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-stacidomo-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: En la stacidomo",
+  "series_parent": "ciutage-stacidomo"
+ },
+ {
+  "slug": "ciutage-stacidomo-ekz-06",
+  "type": "fillin",
+  "rating": 1480,
+  "content": {
+   "question": "La ___ kontrolas la biletojn en la trajno.",
+   "answer": "konduktoro",
+   "hint": "persono en la trajno; vorto el la teksto"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-stacidomo-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: En la stacidomo",
+  "series_parent": "ciutage-stacidomo"
+ },
+ {
+  "slug": "ciutage-stacidomo-ekz-07",
+  "type": "fillin",
+  "rating": 1500,
+  "content": {
+   "question": "Rigardu la ekranon, ___ ol vi iros al la kajo.",
+   "answer": "antaŭ",
+   "hint": "tempa vorto kun „ol“"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-stacidomo-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: En la stacidomo",
+  "series_parent": "ciutage-stacidomo"
+ },
+ {
+  "slug": "ciutage-stacidomo-ekz-08",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kion la oficisto konsilas fari, antaŭ ol iri al la kajo?",
+   "options": [
+    "Aĉeti novan bileton",
+    "Demandi la konduktoron",
+    "Rigardi la ekranon, ĉar la kajo povas ŝanĝiĝi",
+    "Iri tuj al kajo tri"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-stacidomo-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: En la stacidomo",
+  "series_parent": "ciutage-stacidomo"
+ },
+ {
+  "slug": "ciutage-hotelo",
+  "type": "reading",
+  "rating": 1500,
+  "content": {
+   "title": "En la hotelo",
+   "text": "Sinjorino Novak: Bonan vesperon. Mi havas rezervon je la nomo Novak, por tri noktoj.\nAkceptisto: Bonan vesperon kaj bonvenon! Momenton… Jes, jen: unulita ĉambro kun duŝo, de hodiaŭ ĝis vendredo. Ĉu mi rajtas vidi vian pasporton aŭ identokarton?\nSinjorino Novak: Jen.\nAkceptisto: Dankon. La matenmanĝo estas inkluzivita en la prezo; ĝi estas servata en la unua etaĝo de la sepa ĝis la deka. Jen via ŝlosilkarto: ĉambro 312, en la tria etaĝo. La lifto estas tie, dekstre.\nSinjorino Novak: Dankon. Ĉu estas sendrata reto en la ĉambroj?\nAkceptisto: Jes, senpage. La pasvorto estas sur karteto en via ĉambro.\n\n(Poste, telefone)\n\nSinjorino Novak: Saluton, ĉi tie Novak el ĉambro 312. Mi bedaŭras ĝeni vin, sed la hejtilo en mia ĉambro ne funkcias, kaj estas sufiĉe malvarme.\nAkceptisto: Ho, mi tre bedaŭras. Mi tuj sendos iun por kontroli ĝin. Se oni ne povos ripari ĝin ankoraŭ ĉi-vespere, ni donos al vi alian ĉambron.\nSinjorino Novak: Dankon. Kaj ĉu mi povus ricevi plian kusenon?\nAkceptisto: Kompreneble, oni alportos ĝin samtempe.\n\n(La lastan matenon)\n\nSinjorino Novak: Bonan matenon. Mi foriras hodiaŭ. Ĉu mi povus lasi mian valizon ĉe vi ĝis la tria? Mia flugo estas nur vespere.\nAkceptisto: Certe, ni gardos ĝin por vi. Kaj pro la ĝeno kun la hejtilo ni ne fakturis la unuan nokton. Jen la fakturo.\nSinjorino Novak: Tio estas tre afabla. Dankon pro ĉio!"
+  },
+  "tags": [
+   "legado",
+   "ĉiutaga-vivo",
+   "vojaĝo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutagaj-situacioj",
+  "series_order": 7,
+  "series_label": "Ĉiutagaj situacioj (B1–B2)"
+ },
+ {
+  "slug": "ciutage-hotelo-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1480,
+  "content": {
+   "question": "Kiam kaj kie estas servata la matenmanĝo?",
+   "options": [
+    "De la sesa ĝis la oka, en la ĉambroj",
+    "De la sepa ĝis la deka, en la unua etaĝo",
+    "Nur sabate kaj dimanĉe",
+    "Neniam: ĝi ne estas inkluzivita en la prezo"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-hotelo-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: En la hotelo",
+  "series_parent": "ciutage-hotelo"
+ },
+ {
+  "slug": "ciutage-hotelo-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1500,
+  "content": {
+   "question": "Kio ne funkciis en ŝia ĉambro?",
+   "options": [
+    "La duŝo",
+    "La lifto",
+    "La sendrata reto",
+    "La hejtilo"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-hotelo-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: En la hotelo",
+  "series_parent": "ciutage-hotelo"
+ },
+ {
+  "slug": "ciutage-hotelo-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kion la akceptisto proponas, se oni ne povos ripari la hejtilon?",
+   "options": [
+    "Duonan prezon",
+    "Alian ĉambron",
+    "Pliajn kovrilojn",
+    "Senpagan vespermanĝon"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-hotelo-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: En la hotelo",
+  "series_parent": "ciutage-hotelo"
+ },
+ {
+  "slug": "ciutage-hotelo-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1540,
+  "content": {
+   "question": "Kial la hotelo ne fakturis la unuan nokton?",
+   "options": [
+    "Ĉar ŝi estas ofta gasto",
+    "Ĉar ŝi ne matenmanĝis",
+    "Ĉar la ĉambro estis tro malgranda",
+    "Pro la ĝeno kun la hejtilo"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-hotelo-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: En la hotelo",
+  "series_parent": "ciutage-hotelo"
+ },
+ {
+  "slug": "ciutage-hotelo-ekz-05",
+  "type": "fillin",
+  "rating": 1460,
+  "content": {
+   "question": "La matenmanĝo estas ___ en la prezo: vi ne pagas krome por ĝi. (inkluziv-)",
+   "answer": "inkluzivita",
+   "hint": "pasiva participo, pasinteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-hotelo-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: En la hotelo",
+  "series_parent": "ciutage-hotelo"
+ },
+ {
+  "slug": "ciutage-hotelo-ekz-06",
+  "type": "fillin",
+  "rating": 1480,
+  "content": {
+   "question": "Mi ___ ĝeni vin, sed la hejtilo ne funkcias. (bedaŭr-)",
+   "answer": "bedaŭras",
+   "hint": "nuno"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-hotelo-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: En la hotelo",
+  "series_parent": "ciutage-hotelo"
+ },
+ {
+  "slug": "ciutage-hotelo-ekz-07",
+  "type": "fillin",
+  "rating": 1500,
+  "content": {
+   "question": "Ĉambro kun lito por unu persono estas ___ ĉambro.",
+   "answer": "unulita",
+   "hint": "unu + lit- + -a"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-hotelo-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: En la hotelo",
+  "series_parent": "ciutage-hotelo"
+ },
+ {
+  "slug": "ciutage-hotelo-ekz-08",
+  "type": "fillin",
+  "rating": 1520,
+  "content": {
+   "question": "Ĉu mi povus ___ mian valizon ĉe vi ĝis la tria?",
+   "answer": "lasi",
+   "hint": "las-; i-formo"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-hotelo-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: En la hotelo",
+  "series_parent": "ciutage-hotelo"
+ },
+ {
+  "slug": "ciutage-perdita-pakajxo",
+  "type": "reading",
+  "rating": 1700,
+  "content": {
+   "title": "La valizo ne alvenis",
+   "text": "Oficistino: Bonan tagon. Kiel mi povas helpi?\nJakobo: Bonan tagon. Mi ĵus alvenis el Lisbono per la flugo TP 662, sed mia valizo ne aperis sur la bendo. Mi atendis ĝis la lasta valizo, kaj nun la bendo haltis.\nOficistino: Mi bedaŭras. Ĉu mi rajtas vidi vian enirkarton kaj la etikedon de via valizo? Ĝi estas kutime gluita sur la dorso de la enirkarto.\nJakobo: Jen ambaŭ.\nOficistino: Dankon… Laŭ nia sistemo, via valizo restis en Lisbono: oni ne sukcesis transŝarĝi ĝin, kiam vi ŝanĝis aviadilon. Ĝi verŝajne alvenos per la morgaŭa matena flugo.\nJakobo: Kaj kion mi faru ĝis tiam? Ĉiuj miaj vestaĵoj estas en ĝi, kaj morgaŭ posttagmeze mi havas gravan kunvenon.\nOficistino: Mi komprenas. Unue ni plenigos raporton pri la perdo. Priskribu, mi petas, vian valizon.\nJakobo: Ĝi estas malhelblua, mezgranda, kun radetoj kaj ruĝa rubando ĉe la tenilo.\nOficistino: Ĉu en ĝi estas valoraĵoj, ekzemple elektronikaj aparatoj aŭ medikamentoj?\nJakobo: Ne, nur vestaĵoj kaj libroj. Feliĉe mian tekkomputilon mi havas ĉe mi.\nOficistino: Bone. Ni liveros la valizon rekte al via hotelo, tuj kiam ĝi alvenos. Ĝis tiam vi rajtas aĉeti la plej necesajn aĵojn, ekzemple dentobroson kaj ĉemizon, kaj la aviadkompanio repagos ilin ĝis cent eŭroj. Konservu ĉiujn kvitancojn.\nJakobo: Kaj se la valizo tute ne alvenos?\nOficistino: Se post kvin tagoj ĝi ankoraŭ ne estos trovita, vi povos postuli kompenson. Jen la numero de via raporto; per ĝi vi povas sekvi la serĉadon en nia retejo.\nJakobo: Dankon. Mi esperas, ke mi ne bezonos ĝin."
+  },
+  "tags": [
+   "legado",
+   "ĉiutaga-vivo",
+   "vojaĝo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutagaj-situacioj",
+  "series_order": 8,
+  "series_label": "Ĉiutagaj situacioj (B1–B2)"
+ },
+ {
+  "slug": "ciutage-perdita-pakajxo-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1680,
+  "content": {
+   "question": "Kial la valizo de Jakobo ne alvenis?",
+   "options": [
+    "Oni ne sukcesis transŝarĝi ĝin, kiam li ŝanĝis aviadilon, kaj ĝi restis en Lisbono",
+    "Iu ŝtelis ĝin de la bendo",
+    "Li forgesis ĝin hejme",
+    "Ĝi estis tro peza por la flugo"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-perdita-pakajxo-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: La valizo ne alvenis",
+  "series_parent": "ciutage-perdita-pakajxo"
+ },
+ {
+  "slug": "ciutage-perdita-pakajxo-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1700,
+  "content": {
+   "question": "Kiom la aviadkompanio repagos por necesaj aĉetoj?",
+   "options": [
+    "Ĝis cent eŭroj",
+    "La tutan sumon, kiom ajn ĝi estos",
+    "Nenion",
+    "Ĝis kvindek eŭroj"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-perdita-pakajxo-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: La valizo ne alvenis",
+  "series_parent": "ciutage-perdita-pakajxo"
+ },
+ {
+  "slug": "ciutage-perdita-pakajxo-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1720,
+  "content": {
+   "question": "Kion Jakobo devas konservi?",
+   "options": [
+    "La valizon de alia pasaĝero",
+    "La enirkarton de la oficistino",
+    "Ĉiujn kvitancojn",
+    "La rubandon de la tenilo"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-perdita-pakajxo-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: La valizo ne alvenis",
+  "series_parent": "ciutage-perdita-pakajxo"
+ },
+ {
+  "slug": "ciutage-perdita-pakajxo-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kiam li povos postuli kompenson?",
+   "options": [
+    "Tuj, ĉe la giĉeto",
+    "Se post kvin tagoj la valizo ankoraŭ ne estos trovita",
+    "Nur se la valizo estis difektita",
+    "Neniam"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-perdita-pakajxo-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: La valizo ne alvenis",
+  "series_parent": "ciutage-perdita-pakajxo"
+ },
+ {
+  "slug": "ciutage-perdita-pakajxo-ekz-05",
+  "type": "fillin",
+  "rating": 1660,
+  "content": {
+   "question": "La valizo estas malhelblua, kun radetoj kaj ruĝa ___ ĉe la tenilo.",
+   "answer": "rubando",
+   "hint": "vorto el la teksto"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-perdita-pakajxo-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: La valizo ne alvenis",
+  "series_parent": "ciutage-perdita-pakajxo"
+ },
+ {
+  "slug": "ciutage-perdita-pakajxo-ekz-06",
+  "type": "fillin",
+  "rating": 1680,
+  "content": {
+   "question": "Ni ___ la valizon rekte al via hotelo, tuj kiam ĝi alvenos. (liver-)",
+   "answer": "liveros",
+   "hint": "estonteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-perdita-pakajxo-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: La valizo ne alvenis",
+  "series_parent": "ciutage-perdita-pakajxo"
+ },
+ {
+  "slug": "ciutage-perdita-pakajxo-ekz-07",
+  "type": "fillin",
+  "rating": 1700,
+  "content": {
+   "question": "Se post kvin tagoj ĝi ankoraŭ ne estos ___, vi povos postuli kompenson. (trov-)",
+   "answer": "trovita",
+   "hint": "pasiva participo, pasinteco, post „estos“"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-perdita-pakajxo-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: La valizo ne alvenis",
+  "series_parent": "ciutage-perdita-pakajxo"
+ },
+ {
+  "slug": "ciutage-perdita-pakajxo-ekz-08",
+  "type": "fillin",
+  "rating": 1720,
+  "content": {
+   "question": "Mian ___ mi havas ĉe mi: ĝi ne estis en la valizo.",
+   "answer": "tekkomputilon",
+   "hint": "tek- + komputil- + -o + -n; vorto el la teksto"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-perdita-pakajxo-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: La valizo ne alvenis",
+  "series_parent": "ciutage-perdita-pakajxo"
+ },
+ {
+  "slug": "ciutage-perdita-pakajxo-ekz-09",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "„Tuj kiam ĝi alvenos“ signifas:",
+   "options": [
+    "Eble iam, se ĝi alvenos",
+    "Antaŭ ol ĝi alvenos",
+    "Senprokraste, en la momento, kiam ĝi alvenos",
+    "Nur se ĝi alvenos rapide"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "vojaĝo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-perdita-pakajxo-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: La valizo ne alvenis",
+  "series_parent": "ciutage-perdita-pakajxo"
+ },
+ {
+  "slug": "ciutage-plendo",
+  "type": "reading",
+  "rating": 1700,
+  "content": {
+   "title": "Plenda letero",
+   "text": "Al la klientservo de la retvendejo „Hejmo kaj Kuirejo“\n\nTemo: Plendo pri difektita varo, mendo n-ro 48213\n\nEstimataj sinjorinoj kaj sinjoroj,\n\nla 3-an de novembro mi mendis ĉe vi kafmaŝinon (modelo K-200) kaj tuj pagis per bankkarto 129 eŭrojn. Laŭ via konfirmo, la varo devis alveni ene de tri labortagoj. Ĝi tamen alvenis nur la 14-an de novembro, do preskaŭ du semajnojn poste.\n\nMalferminte la pakaĵon, mi konstatis, ke la akvujo de la maŝino estas fendita, kaj ke la maŝino tial ne estas uzebla. Mi aldonas du fotojn de la difekto kaj kopion de la fakturo.\n\nLa 15-an de novembro mi jam telefonis al via klientservo. Oni promesis al mi, ke kuriero forprenos la difektitan maŝinon ene de kelkaj tagoj, sed ĝis hodiaŭ neniu venis, kaj al mia retmesaĝo de la 20-a de novembro mi ricevis neniun respondon.\n\nMi do petas vin aŭ sendi al mi novan, nedifektitan maŝinon, aŭ repagi la tutan sumon de 129 eŭroj, ene de dek kvar tagoj post la ricevo de ĉi tiu letero. Se mi ne ricevos respondon ĝis tiam, mi turnos min al organizo por la protekto de konsumantoj.\n\nMi esperas, ke ni povos solvi la aferon rapide kaj amike.\n\nKun respektaj salutoj,\nAnna Berg"
+  },
+  "tags": [
+   "legado",
+   "ĉiutaga-vivo",
+   "oficiala-letero",
+   "letero"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutagaj-situacioj",
+  "series_order": 9,
+  "series_label": "Ĉiutagaj situacioj (B1–B2)"
+ },
+ {
+  "slug": "ciutage-plendo-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1680,
+  "content": {
+   "question": "Pri kio plendas Anna Berg?",
+   "options": [
+    "Ke la kafmaŝino estas tro multekosta",
+    "Ke ŝi ricevis malĝustan koloron",
+    "Ke la kafmaŝino alvenis malfrue kaj difektita, kaj ke la firmao ne reagis",
+    "Ke la kuriero estis malafabla"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-plendo-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Plenda letero",
+  "series_parent": "ciutage-plendo"
+ },
+ {
+  "slug": "ciutage-plendo-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1700,
+  "content": {
+   "question": "Kion ŝi postulas?",
+   "options": [
+    "Duonan prezon kaj rabaton por la sekva mendo",
+    "Ke la firmao publike pardonpetu",
+    "Novan, nedifektitan maŝinon aŭ la tutan sumon reen",
+    "Nur ke oni respondu al ŝia retmesaĝo"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-plendo-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Plenda letero",
+  "series_parent": "ciutage-plendo"
+ },
+ {
+  "slug": "ciutage-plendo-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1720,
+  "content": {
+   "question": "Kiu saluto taŭgas por la komenco de formala letero al nekonata firmao?",
+   "options": [
+    "Saluton, karuloj!",
+    "Estimataj sinjorinoj kaj sinjoroj,",
+    "Hej, klientservo,",
+    "Kara amiko,"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-plendo-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Plenda letero",
+  "series_parent": "ciutage-plendo"
+ },
+ {
+  "slug": "ciutage-plendo-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kiu frazo estas tro malĝentila por formala plendo?",
+   "options": [
+    "Mi petas vin respondi ene de dek kvar tagoj.",
+    "Mi aldonas du fotojn de la difekto.",
+    "Mi esperas, ke ni povos solvi la aferon rapide.",
+    "Vi estas tute senkapablaj, kaj mi neniam plu aĉetos ĉe vi!"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-plendo-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Plenda letero",
+  "series_parent": "ciutage-plendo"
+ },
+ {
+  "slug": "ciutage-plendo-ekz-05",
+  "type": "fillin",
+  "rating": 1660,
+  "content": {
+   "question": "___ la pakaĵon, mi konstatis, ke la akvujo estas fendita. (malferm-)",
+   "answer": "Malferminte",
+   "hint": "e-participo, aktiva, pasinteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-plendo-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Plenda letero",
+  "series_parent": "ciutage-plendo"
+ },
+ {
+  "slug": "ciutage-plendo-ekz-06",
+  "type": "fillin",
+  "rating": 1680,
+  "content": {
+   "question": "La maŝino ne estas ___: oni ne povas uzi ĝin. (uz-)",
+   "answer": "uzebla",
+   "hint": "uz- + -ebl- + -a"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-plendo-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Plenda letero",
+  "series_parent": "ciutage-plendo"
+ },
+ {
+  "slug": "ciutage-plendo-ekz-07",
+  "type": "fillin",
+  "rating": 1700,
+  "content": {
+   "question": "Se mi ne ricevos respondon, mi ___ min al organizo por la protekto de konsumantoj. (turn-)",
+   "answer": "turnos",
+   "hint": "estonteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-plendo-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Plenda letero",
+  "series_parent": "ciutage-plendo"
+ },
+ {
+  "slug": "ciutage-plendo-ekz-08",
+  "type": "fillin",
+  "rating": 1720,
+  "content": {
+   "question": "Mi petas vin ___ sendi novan maŝinon, aŭ repagi la tutan sumon.",
+   "answer": "aŭ",
+   "hint": "duobla konjunkcio „___ …, aŭ …“: unu el du eblecoj"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-plendo-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Plenda letero",
+  "series_parent": "ciutage-plendo"
+ },
+ {
+  "slug": "ciutage-plendo-ekz-09",
+  "type": "fillin",
+  "rating": 1740,
+  "content": {
+   "question": "Kun respektaj ___,",
+   "answer": "salutoj",
+   "hint": "salut- + -o + -j: fino de formala letero"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-plendo-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: Plenda letero",
+  "series_parent": "ciutage-plendo"
+ },
+ {
+  "slug": "ciutage-formala-peto",
+  "type": "reading",
+  "rating": 1700,
+  "content": {
+   "title": "Formala peto",
+   "text": "Al la Fako pri Kulturo de la Urbodomo\n\nTemo: Peto pri permeso uzi la Urban Parkon la 14-an de junio\n\nEstimataj sinjorinoj kaj sinjoroj,\n\nmi skribas al vi nome de la loka Esperanto-klubo „Verda Stelo“, kiu ekzistas en nia urbo jam de tridek jaroj. Okaze de nia jubileo ni planas organizi senpagan lingvofeston por ĉiuj loĝantoj de la urbo, kaj ni petas vian permeson uzi por tio la orientan parton de la Urba Parko, sabaton la 14-an de junio, de la deka ĝis la deksepa horo.\n\nLa programo konsistus el mallongaj lingvokursoj por komencantoj, kantoj el pluraj landoj kaj ludoj por infanoj. Ni atendus ĉirkaŭ ducent vizitantojn. Ni ne vendus alkoholon kaj ne uzus laŭtparolilojn post la deksesa horo. Niaj volontuloj zorgus pri la ordo kaj, post la fino, pri la purigado de la loko.\n\nNi petas vin ankaŭ informi nin, ĉu por tia aranĝo necesas aparta asekuro, kaj ĉu la urbo povus pruntedoni al ni dek tablojn kaj kelkajn benkojn.\n\nNi aldonas planon de la loko kaj la detalan programon. Por ĉiuj demandoj mi volonte estas je via dispono, telefone aŭ retpoŝte.\n\nAntaŭdankon pro via atento. Ni esperas ricevi pozitivan respondon.\n\nKun respektaj salutoj,\nPetro Jansen\nprezidanto de la Esperanto-klubo „Verda Stelo“"
+  },
+  "tags": [
+   "legado",
+   "ĉiutaga-vivo",
+   "oficiala-letero",
+   "letero"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutagaj-situacioj",
+  "series_order": 10,
+  "series_label": "Ĉiutagaj situacioj (B1–B2)"
+ },
+ {
+  "slug": "ciutage-formala-peto-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1680,
+  "content": {
+   "question": "Kion la klubo petas de la urbo?",
+   "options": [
+    "Monon por nova klubejo",
+    "Permeson vendi alkoholon en la parko",
+    "Permeson uzi parton de la Urba Parko por lingvofesto",
+    "Ke la urbo mem organizu la feston"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-formala-peto-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Formala peto",
+  "series_parent": "ciutage-formala-peto"
+ },
+ {
+  "slug": "ciutage-formala-peto-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1700,
+  "content": {
+   "question": "Kion la klubo promesas?",
+   "options": [
+    "Ne vendi alkoholon, ne uzi laŭtparolilojn post la deksesa horo kaj purigi la lokon",
+    "Pagi luprezon por la parko",
+    "Fermi la parkon por aliaj vizitantoj",
+    "Inviti la urbestron kiel parolanton"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-formala-peto-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Formala peto",
+  "series_parent": "ciutage-formala-peto"
+ },
+ {
+  "slug": "ciutage-formala-peto-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1720,
+  "content": {
+   "question": "Kion la klubo krome demandas?",
+   "options": [
+    "Ĉu necesas aparta asekuro, kaj ĉu la urbo povus prunti tablojn kaj benkojn",
+    "Ĉu la urbestro venos",
+    "Ĉu ili rajtas resti ĝis noktomezo",
+    "Ĉu la urbo pagos la muzikistojn"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-formala-peto-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Formala peto",
+  "series_parent": "ciutage-formala-peto"
+ },
+ {
+  "slug": "ciutage-formala-peto-ekz-04",
+  "type": "fillin",
+  "rating": 1740,
+  "content": {
+   "question": "Mi skribas al vi ___ de la loka Esperanto-klubo.",
+   "answer": "nome",
+   "hint": "nom- + -e: por iu alia, kiel ĝia reprezentanto"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-formala-peto-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Formala peto",
+  "series_parent": "ciutage-formala-peto"
+ },
+ {
+  "slug": "ciutage-formala-peto-ekz-05",
+  "type": "fillin",
+  "rating": 1660,
+  "content": {
+   "question": "___ de nia jubileo ni planas organizi lingvofeston.",
+   "answer": "Okaze",
+   "hint": "okaz- + -e"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-formala-peto-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Formala peto",
+  "series_parent": "ciutage-formala-peto"
+ },
+ {
+  "slug": "ciutage-formala-peto-ekz-06",
+  "type": "fillin",
+  "rating": 1680,
+  "content": {
+   "question": "Por ĉiuj demandoj mi volonte estas je via ___.",
+   "answer": "dispono",
+   "hint": "dispon- + -o; vorto el la teksto"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-formala-peto-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Formala peto",
+  "series_parent": "ciutage-formala-peto"
+ },
+ {
+  "slug": "ciutage-formala-peto-ekz-07",
+  "type": "fillin",
+  "rating": 1700,
+  "content": {
+   "question": "La programo ___ el lingvokursoj, kantoj kaj ludoj. (konsist-)",
+   "answer": "konsistus",
+   "hint": "us-modo: la festo okazos nur, se la urbo permesos"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-formala-peto-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Formala peto",
+  "series_parent": "ciutage-formala-peto"
+ },
+ {
+  "slug": "ciutage-formala-peto-ekz-08",
+  "type": "multiplechoice",
+  "rating": 1720,
+  "content": {
+   "question": "Kial la letero diras „La programo konsistus …“ kaj ne „konsistos“?",
+   "options": [
+    "Ĉar la festo jam okazis",
+    "Ĉar la programo ne plaĉas al la aŭtoro",
+    "Ĉar „konsistos“ ne estas ĝusta Esperanto",
+    "Ĉar la festo okazos nur, se la urbo permesos ĝin"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-formala-peto-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Formala peto",
+  "series_parent": "ciutage-formala-peto"
+ },
+ {
+  "slug": "ciutage-formala-peto-ekz-09",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kio estas „volontulo“?",
+   "options": [
+    "Persono, kiu ĉiam volas ion",
+    "Oficisto de la urbo",
+    "Pagata gardisto",
+    "Persono, kiu laboras senpage, laŭ sia propra volo"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "oficiala-letero",
+   "letero",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-formala-peto-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: Formala peto",
+  "series_parent": "ciutage-formala-peto"
+ },
+ {
+  "slug": "ciutage-diskuto",
+  "type": "reading",
+  "rating": 1700,
+  "content": {
+   "title": "Konsenti kaj malkonsenti",
+   "text": "En kunveno de la loĝantoj de kvartalo oni diskutas, ĉu la strato antaŭ la lernejo estu fermita por aŭtoj.\n\nIda: Do, la propono estas fermi la straton antaŭ la lernejo por aŭtoj matene, inter la sepa kaj duono kaj la naŭa. Kion vi opinias?\nBruno: Mi tute konsentas. Ĉiun matenon tie regas danĝera ĥaoso: gepatroj parkas sur la trotuaro, kaj la infanoj devas zigzagi inter la aŭtoj.\nCarla: Mi komprenas vian zorgon, kaj mi konsentas, ke la situacio ne estas bona. Tamen mi dubas, ĉu fermo estas la plej bona solvo. Mia patrino loĝas en tiu strato kaj dependas de sia aŭto. Kiel ŝi eliros matene?\nBruno: Bona punkto. Sed oni povus fari escepton por la loĝantoj de la strato mem.\nCarla: Tio eble funkcius. Ĉu vi scias, ĉu tio estas jure ebla?\nIda: Laŭ la urbodomo, jes: en aliaj kvartaloj oni jam faris tion.\nDario: Pardonu, ke mi interrompas, sed mi vidas la aferon alie. Se ni fermos tiun straton, la aŭtoj simple iros al la najbaraj stratoj, kaj tie la problemo nur kreskos.\nBruno: Mi ne tute konsentas kun vi. En Utrecht oni faris tion antaŭ du jaroj, kaj post kelkaj semajnoj pli da gepatroj komencis veni piede aŭ bicikle.\nDario: Eble, sed nia kvartalo ne estas Utrecht. Multaj gepatroj ĉi tie laboras malproksime kaj ne havas alian elekton.\nCarla: Ĉu ni ne povus provi ĝin dum tri monatoj kaj poste kune taksi la rezultojn? Tiel ni ne decidus por ĉiam, sed ni vidus, kiu el ni pravas.\nDario: Nu, kontraŭ provo mi havas nenion. Se la najbaraj stratoj vere ne suferos, mi volonte ŝanĝos mian opinion.\nIda: Bone. Mi proponas, ke ni voĉdonu pri trimonata provo."
+  },
+  "tags": [
+   "legado",
+   "ĉiutaga-vivo",
+   "diskuto",
+   "argumentado"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutagaj-situacioj",
+  "series_order": 11,
+  "series_label": "Ĉiutagaj situacioj (B1–B2)"
+ },
+ {
+  "slug": "ciutage-diskuto-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1680,
+  "content": {
+   "question": "Kiun argumenton Bruno uzas por fermi la straton?",
+   "options": [
+    "Ke matene antaŭ la lernejo regas danĝera ĥaoso, kun aŭtoj sur la trotuaro",
+    "Ke aŭtoj estas tro multekostaj",
+    "Ke la lernejo baldaŭ estos fermita",
+    "Ke la urbodomo postulas tion"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-diskuto-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Konsenti kaj malkonsenti",
+  "series_parent": "ciutage-diskuto"
+ },
+ {
+  "slug": "ciutage-diskuto-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1700,
+  "content": {
+   "question": "Kion timas Dario?",
+   "options": [
+    "Ke la infanoj ne plu venos al la lernejo",
+    "Ke lia patrino ne povos eliri",
+    "Ke la provo kostos tro multe",
+    "Ke la aŭtoj iros al la najbaraj stratoj, kaj tie la problemo kreskos"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-diskuto-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Konsenti kaj malkonsenti",
+  "series_parent": "ciutage-diskuto"
+ },
+ {
+  "slug": "ciutage-diskuto-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1720,
+  "content": {
+   "question": "Kian kompromison proponas Carla?",
+   "options": [
+    "Fermi la straton nur dimanĉe",
+    "Konstrui novan parkejon",
+    "Fari nenion",
+    "Provi la fermon dum tri monatoj kaj poste taksi la rezultojn"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-diskuto-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Konsenti kaj malkonsenti",
+  "series_parent": "ciutage-diskuto"
+ },
+ {
+  "slug": "ciutage-diskuto-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kiu frazo esprimas malkonsenton ĝentile?",
+   "options": [
+    "Vi tute ne komprenas la aferon.",
+    "Mi komprenas vian zorgon, tamen mi dubas, ĉu tio estas la plej bona solvo.",
+    "Tio estas stulta ideo.",
+    "Ne parolu, se vi nenion scias."
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-diskuto-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Konsenti kaj malkonsenti",
+  "series_parent": "ciutage-diskuto"
+ },
+ {
+  "slug": "ciutage-diskuto-ekz-05",
+  "type": "multiplechoice",
+  "rating": 1660,
+  "content": {
+   "question": "Kiu frazo esprimas plenan konsenton?",
+   "options": [
+    "Mi ne tute konsentas.",
+    "Mi dubas pri tio.",
+    "Tio eble funkcius.",
+    "Mi tute konsentas."
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-diskuto-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Konsenti kaj malkonsenti",
+  "series_parent": "ciutage-diskuto"
+ },
+ {
+  "slug": "ciutage-diskuto-ekz-06",
+  "type": "fillin",
+  "rating": 1680,
+  "content": {
+   "question": "Pardonu, ke mi ___, sed mi vidas la aferon alie. (interromp-)",
+   "answer": "interrompas",
+   "hint": "nuno"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-diskuto-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Konsenti kaj malkonsenti",
+  "series_parent": "ciutage-diskuto"
+ },
+ {
+  "slug": "ciutage-diskuto-ekz-07",
+  "type": "fillin",
+  "rating": 1700,
+  "content": {
+   "question": "Ni provu dum tri monatoj, kaj poste ni vidos, kiu el ni ___.",
+   "answer": "pravas",
+   "hint": "prav-; nuno: havi la ĝustan opinion"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-diskuto-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Konsenti kaj malkonsenti",
+  "series_parent": "ciutage-diskuto"
+ },
+ {
+  "slug": "ciutage-diskuto-ekz-08",
+  "type": "fillin",
+  "rating": 1720,
+  "content": {
+   "question": "Se la najbaraj stratoj vere ne suferos, mi volonte ___ mian opinion. (ŝanĝ-)",
+   "answer": "ŝanĝos",
+   "hint": "estonteco"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-diskuto-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Konsenti kaj malkonsenti",
+  "series_parent": "ciutage-diskuto"
+ },
+ {
+  "slug": "ciutage-diskuto-ekz-09",
+  "type": "fillin",
+  "rating": 1740,
+  "content": {
+   "question": "Mi vidas la aferon ___: mi havas alian opinion.",
+   "answer": "alie",
+   "hint": "ali- + -e"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-diskuto-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: Konsenti kaj malkonsenti",
+  "series_parent": "ciutage-diskuto"
+ },
+ {
+  "slug": "ciutage-argumento",
+  "type": "reading",
+  "rating": 1700,
+  "content": {
+   "title": "Ĉu kvar labortagoj sufiĉas?",
+   "text": "Ĉiam pli da firmaoj provas semajnon de kvar labortagoj, kun la sama salajro. Ĉu tio estas bona ideo? Laŭ mi, jes, almenaŭ por multaj profesioj. Mi havas tri kialojn.\n\nUnue, homoj, kiuj havas pli da libera tempo, estas malpli lacaj kaj pli sanaj. Ili malpli ofte malsaniĝas, kaj tial ili malpli ofte forestas de la laboro. Tio gravas ne nur por ili mem, sed ankaŭ por la firmaoj.\n\nDue, oni ne nepre laboras pli bone, se oni laboras pli longe. Kiu sidas ok horojn ĉe la skribotablo, tiu ne estas produktiva dum ĉiuj ok. Pluraj provoj montris, ke en kvar tagoj oni povas fari preskaŭ la saman laboron, se oni malŝparas malpli da tempo en senutilaj kunsidoj.\n\nTrie, la kroma libera tago donas al homoj tempon por siaj familioj, por volontula laboro aŭ por lerni ion novan, ekzemple lingvon.\n\nKompreneble, ne ĉiu laboro taŭgas por tio. Malsanulejo aŭ buso ne povas simple halti unu tagon semajne; tie oni bezonus pli da dungitoj, kaj tio kostas monon. Oni do ne povas trudi la saman modelon al ĉiuj.\n\nTamen tio ne estas kialo por ne provi. Kie la laboro permesas tion, la firmaoj provu dum unu jaro, kaj poste ili decidu laŭ la rezultoj, ne laŭ la kutimo. Eĉ se la provo malsukcesos, ni almenaŭ scios kial.\n\nKonklude: semajno de kvar tagoj ne estas solvo por ĉio, sed por multaj ĝi estus paŝo al pli sana kaj pli feliĉa vivo."
+  },
+  "tags": [
+   "legado",
+   "ĉiutaga-vivo",
+   "diskuto",
+   "argumentado",
+   "laboro"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutagaj-situacioj",
+  "series_order": 12,
+  "series_label": "Ĉiutagaj situacioj (B1–B2)"
+ },
+ {
+  "slug": "ciutage-argumento-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1680,
+  "content": {
+   "question": "Kio estas la ĉefa opinio de la aŭtoro?",
+   "options": [
+    "Ke por multaj profesioj semajno de kvar labortagoj estus bona",
+    "Ke ĉiuj firmaoj devas tuj enkonduki kvar labortagojn",
+    "Ke kvar labortagoj estas malbona ideo",
+    "Ke oni laboru pli longe"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-argumento-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Ĉu kvar labortagoj sufiĉas?",
+  "series_parent": "ciutage-argumento"
+ },
+ {
+  "slug": "ciutage-argumento-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1700,
+  "content": {
+   "question": "Kiun kontraŭargumenton la aŭtoro mem mencias?",
+   "options": [
+    "Ke homoj ne volas pli da libera tempo",
+    "Ke la salajroj fariĝus tro altaj",
+    "Ke ne ĉiu laboro taŭgas, ekzemple en malsanulejo aŭ en buso",
+    "Ke lingvolernado estas senutila"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-argumento-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Ĉu kvar labortagoj sufiĉas?",
+  "series_parent": "ciutage-argumento"
+ },
+ {
+  "slug": "ciutage-argumento-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1720,
+  "content": {
+   "question": "Per kiu vorto oni enkondukas la lastan, resuman parton de argumenta teksto?",
+   "options": [
+    "Unue",
+    "Ekzemple",
+    "Tamen",
+    "Konklude"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-argumento-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Ĉu kvar labortagoj sufiĉas?",
+  "series_parent": "ciutage-argumento"
+ },
+ {
+  "slug": "ciutage-argumento-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "„Eĉ se la provo malsukcesos, ni almenaŭ scios kial.“ Kion signifas „eĉ se“?",
+   "options": [
+    "Nur se",
+    "Ĉar",
+    "Ankaŭ en la kazo, ke",
+    "Antaŭ ol"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "laboro",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-argumento-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Ĉu kvar labortagoj sufiĉas?",
+  "series_parent": "ciutage-argumento"
+ },
+ {
+  "slug": "ciutage-argumento-ekz-05",
+  "type": "fillin",
+  "rating": 1660,
+  "content": {
+   "question": "Kie la laboro permesas tion, la firmaoj ___ dum unu jaro. (prov-)",
+   "answer": "provu",
+   "hint": "u-modo: konsilo aŭ alvoko"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-argumento-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Ĉu kvar labortagoj sufiĉas?",
+  "series_parent": "ciutage-argumento"
+ },
+ {
+  "slug": "ciutage-argumento-ekz-06",
+  "type": "fillin",
+  "rating": 1680,
+  "content": {
+   "question": "___ sidas ok horojn ĉe la skribotablo, tiu ne estas produktiva dum ĉiuj ok.",
+   "answer": "Kiu",
+   "hint": "KI-vorto, kiu respondas al „tiu“"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-argumento-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Ĉu kvar labortagoj sufiĉas?",
+  "series_parent": "ciutage-argumento"
+ },
+ {
+  "slug": "ciutage-argumento-ekz-07",
+  "type": "fillin",
+  "rating": 1700,
+  "content": {
+   "question": "Ne ĉiu laboro taŭgas por tio. ___ tio ne estas kialo por ne provi.",
+   "answer": "Tamen",
+   "hint": "malgraŭ tio; vorto el la teksto"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-argumento-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Ĉu kvar labortagoj sufiĉas?",
+  "series_parent": "ciutage-argumento"
+ },
+ {
+  "slug": "ciutage-argumento-ekz-08",
+  "type": "fillin",
+  "rating": 1720,
+  "content": {
+   "question": "Oni ne povas ___ la saman modelon al ĉiuj. (trud-)",
+   "answer": "trudi",
+   "hint": "i-formo"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-argumento-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Ĉu kvar labortagoj sufiĉas?",
+  "series_parent": "ciutage-argumento"
+ },
+ {
+  "slug": "ciutage-argumento-ekz-09",
+  "type": "fillin",
+  "rating": 1740,
+  "content": {
+   "question": "Ili malpli ofte malsaniĝas, kaj ___ ili malpli ofte forestas de la laboro.",
+   "answer": "tial",
+   "hint": "TI-vorto pri kaŭzo"
+  },
+  "tags": [
+   "ĉiutaga-vivo",
+   "kompreno",
+   "diskuto",
+   "argumentado",
+   "laboro",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "ciutage-argumento-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: Ĉu kvar labortagoj sufiĉas?",
+  "series_parent": "ciutage-argumento"
+ }
+]

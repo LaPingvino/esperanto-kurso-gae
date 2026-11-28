@@ -71,8 +71,8 @@ excerpts (8, B1–C1), Mazi and Pasporto videos, two articles (C1).
    (Romanian and Swahili = French, Belarusian = Russian, Kurdish = Persian,
    Hindi, Lao, Burmese, Yoruba, Toki Pona… = English); the site now treats
    those as missing and shows ReVo's translation instead.
-7. **Topics:** no everyday-situation series past A2 (health, work, travel,
-   official letters, discussion and argument), no Esperanto culture/history
+7. **Topics:** ~~no everyday-situation series past A2~~ (closed 2026-11-28:
+   *Ĉiutagaj situacioj*, below); still no Esperanto culture/history
    series beyond a few readings.
 
 ## Prerequisites of the English course (2026-11-26)
@@ -208,6 +208,38 @@ has a one-line introduction and the Letter a note on the two Russian shop
 signs, both marked as the site's own. (Grabowski died in 1921, not 1930 as the
 brief had it; PD either way. Death dates checked on Esperanto Wikipedia. Hamlet, transl. Zamenhof, would have been a good
 C2 text but Wikisource has act III untranscribed.)
+
+## Everyday situations past A2 (2026-11-28, gap 7)
+
+`content/builder/80-ciutage.json`, made by `content/builder/ciutage.py`
+(self-written, no copied text), 114 items. The readings are one series,
+`ciutagaj-situacioj` ("Ĉiutagaj situacioj (B1–B2)"). Each reading has its
+own exercise series, `<slug>-ekz`, hung under it with `series_parent`. These
+are fill-ins and multiple choice: comprehension, the words of the situation,
+and register (polite and blunt, formal and friendly).
+
+| Topic | Reading (start) | Exercises |
+|---|---|---:|
+| Health | `ciutage-kuracisto` at the doctor (B1) | 8 |
+| | `ciutage-apoteko` pharmacy (B1) | 8 |
+| Work | `ciutage-laborintervjuo` job interview (B2) | 9 |
+| | `ciutage-oficejo` at the office (B1) | 8 |
+| | `ciutage-retletero-kolego` email to a colleague, and the reply (B1) | 8 |
+| Travel | `ciutage-stacidomo` station, cancelled train (B1) | 8 |
+| | `ciutage-hotelo` hotel (B1) | 8 |
+| | `ciutage-perdita-pakajxo` lost luggage (B2) | 9 |
+| Official letters | `ciutage-plendo` complaint (B2) | 9 |
+| | `ciutage-formala-peto` formal request to the city (B2) | 9 |
+| Discussion | `ciutage-diskuto` agreeing and disagreeing politely (B2) | 9 |
+| | `ciutage-argumento` an argued opinion: reasons, counter-argument, conclusion (B2) | 9 |
+
+The starting ratings are the middle of B1 (1500) or B2 (1700), and each
+series opens at its level. Glicko settles them. Every word was checked with
+`legvortoj.Valid` (ReVo). An independent review checked the Esperanto, answer
+ambiguity and the answer keys, and its fixes are in. Among them: pagas la
+kostojn, pruntedoni (not the two-way prunti), mezgranda, "Mi esperas baldaŭ
+ricevi vian respondon" (not the "aŭdi de vi" calque), the formal request kept
+in -us throughout, and four A1–A2 items lifted to B1.
 
 ## Modern C1–C2 vocabulary: Esperanto Wikipedia
 
