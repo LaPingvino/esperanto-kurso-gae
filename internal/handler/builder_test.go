@@ -240,6 +240,11 @@ func TestBuilderValidation(t *testing.T) {
 		"missing parent":   `{"slug":"x","type":"fillin","series_parent":"nenio","content":{"question":"a ___","answer":"b"}}`,
 		"bad level":        `{"slug":"x","type":"reading","level":"D1","content":{"title":"a","text":"b"}}`,
 		"one bad in batch": `[` + readingJSON + `,{"slug":"y","type":"vocab","content":{}}]`,
+		"image no picture": `{"slug":"x","type":"image","content":{"question":"q","answer":"a"}}`,
+		"image bad word":   `{"slug":"x","type":"image","content":{"question":"q","bildo":"nenioajxo","answer":"a"}}`,
+		"image option":     `{"slug":"x","type":"image","content":{"question":"q","options":["hundo","nenioajxo"],"correct_index":0,"answer":"hundo"}}`,
+		"phrase answer":    `{"slug":"x","type":"phrasebook","content":{"question":"q","options":["Saluton!","Dankon!"],"correct_index":0,"answer":"Dankon!"}}`,
+		"phrase index":     `{"slug":"x","type":"phrasebook","content":{"question":"q","options":["Saluton!","Dankon!"],"correct_index":5,"answer":"Saluton!"}}`,
 	} {
 		if w := call(mux, "POST", "/builder-api/content", testKey, body); w.Code != 400 {
 			t.Errorf("%s: %d %s", name, w.Code, w.Body)
@@ -247,5 +252,47 @@ func TestBuilderValidation(t *testing.T) {
 	}
 	if len(fc.m) != 1 {
 		t.Errorf("a refused batch wrote items: %d", len(fc.m))
+	}
+}
+
+// TestChoiceKinds: a phrasebook or image item with options is judged as a
+// multiple choice (the right option, case aside); an image item without
+// them by its answer and alternatives; a phrasebook without them stays a
+// flip card.
+func TestChoiceKinds(t *testing.T) {
+	phrase := &model.ContentItem{Type: "phrasebook", Content: map[string]interface{}{
+		"question": "Vi foriras. Kion vi diras?", "options": []interface{}{"Bonan matenon!", "Ĝis revido!"}, "correct_index": 1.0, "answer": "Ĝis revido!"}}
+	pics := &model.ContentItem{Type: "image", Content: map[string]interface{}{
+		"question": "Kiu bildo estas „kato“?", "options": []interface{}{"hundo", "kato", "muso"}, "correct_index": 1.0, "answer": "kato"}}
+	typed := &model.ContentItem{Type: "image", Content: map[string]interface{}{
+		"question": "Mi vidas ___.", "bildo": "hundo", "answer": "hundon", "alternatives": []interface{}{"la hundon"}}}
+	card := &model.ContentItem{Type: "phrasebook", Content: map[string]interface{}{"question": "q", "answer": "dankon"}}
+	for _, c := range []struct {
+		it     *model.ContentItem
+		answer string
+		choice bool
+		want   bool
+	}{
+		{phrase, "Ĝis revido!", true, true}, {phrase, "ĝis revido!", true, true}, {phrase, "Bonan matenon!", true, false},
+		{pics, "kato", true, true}, {pics, "hundo", true, false},
+		{typed, "hundon", false, true}, {typed, "la hundon", false, true}, {typed, "hundo", false, false},
+		{card, "dankon", false, true},
+	} {
+		if c.it.IsChoice() != c.choice {
+			t.Errorf("%s %v: IsChoice %v", c.it.Type, c.it.Content["question"], !c.choice)
+		}
+		if got := checkAnswer(c.it, []string{c.answer}); got != c.want {
+			t.Errorf("%s %q: %v, want %v", c.it.Type, c.answer, got, c.want)
+		}
+	}
+	for _, body := range []BuilderItem{
+		{Slug: "x", Type: "image", Content: map[string]any{"question": "q", "bildo": "hundo", "answer": "hundo"}},
+		{Slug: "x", Type: "image", Content: map[string]any{"question": "q", "options": []any{"hundo", "kato"}, "correct_index": 1.0, "answer": "kato"}},
+		{Slug: "x", Type: "image", ImageURL: "/static/x.png", Content: map[string]any{"question": "q", "answer": "a"}},
+		{Slug: "x", Type: "phrasebook", Content: map[string]any{"question": "q", "options": []any{"Saluton!", "Dankon!"}, "correct_index": 0.0, "answer": "Saluton!"}},
+	} {
+		if p := ValidateBuilderItem(&body); p != "" {
+			t.Errorf("%v: %s", body.Content, p)
+		}
 	}
 }

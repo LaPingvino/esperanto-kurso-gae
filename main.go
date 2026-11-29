@@ -359,13 +359,15 @@ func templateFuncs() template.FuncMap {
 			switch item.Type {
 			case "vocab":
 				return bildoj.ForVocab(item.Word(), handler.VocabKind(item))
-			case "multiplechoice":
+			case "multiplechoice", "image":
 				if w, _ := item.Content["bildo"].(string); w != "" {
 					return bildoj.ForVocab(w, "")
 				}
 			}
 			return nil
 		},
+		// bildoDe: a word's picture (an image item's options), nil when none.
+		"bildoDe": func(word string) *bildoj.Picture { return bildoj.ForVocab(word, "") },
 		"tekstBildoj": bildoj.InText,
 		"hasTag": func(item *model.ContentItem, tag string) bool {
 			for _, t := range item.Tags {

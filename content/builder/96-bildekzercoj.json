@@ -1,0 +1,4492 @@
+[
+ {
+  "slug": "bildoj-skribi-a1-01",
+  "type": "image",
+  "rating": 1100,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "seĝo",
+   "answer": "seĝo",
+   "alternatives": [
+    "la seĝo"
+   ],
+   "definitions": {
+    "en": "chair"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 1,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-02",
+  "type": "image",
+  "rating": 1120,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "fenestro",
+   "answer": "fenestro",
+   "alternatives": [
+    "la fenestro"
+   ],
+   "definitions": {
+    "en": "window"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 2,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-03",
+  "type": "image",
+  "rating": 1140,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "pordo",
+   "answer": "pordo",
+   "alternatives": [
+    "la pordo"
+   ],
+   "definitions": {
+    "en": "door"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 3,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-04",
+  "type": "image",
+  "rating": 1160,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "horloĝo",
+   "answer": "horloĝo",
+   "alternatives": [
+    "la horloĝo",
+    "vekhorloĝo",
+    "vekilo",
+    "la vekhorloĝo",
+    "la vekilo"
+   ],
+   "definitions": {
+    "en": "clock"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 4,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-05",
+  "type": "image",
+  "rating": 1080,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "ŝlosilo",
+   "answer": "ŝlosilo",
+   "alternatives": [
+    "la ŝlosilo"
+   ],
+   "definitions": {
+    "en": "key"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 5,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-06",
+  "type": "image",
+  "rating": 1100,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "aŭto",
+   "answer": "aŭto",
+   "alternatives": [
+    "la aŭto",
+    "aŭtomobilo",
+    "la aŭtomobilo"
+   ],
+   "definitions": {
+    "ar": "سيارة",
+    "be": "машина; автомобиль",
+    "ca": "cotxe",
+    "cs": "auto",
+    "da": "bil",
+    "de": "Auto",
+    "el": "αυτοκίνητο",
+    "en": "car",
+    "es": "coche",
+    "fa": "خودرو",
+    "fr": "voiture",
+    "frp": "voiture",
+    "ga": "carr",
+    "he": "מכונית",
+    "hi": "car",
+    "hr": "auto",
+    "hu": "autó",
+    "id": "mobil",
+    "it": "automobile",
+    "ja": "車",
+    "kk": "car",
+    "km": "ឡាន",
+    "ko": "자동차",
+    "ku": "خودرو",
+    "lo": "car",
+    "mg": "fiara",
+    "ms": "kereta",
+    "my": "car",
+    "nl": "auto",
+    "pl": "samochód",
+    "pt": "carro",
+    "ro": "voiture",
+    "ru": "машина; автомобиль",
+    "sk": "auto",
+    "sl": "avto",
+    "sv": "bil",
+    "sw": "voiture",
+    "th": "รถ",
+    "tok": "car",
+    "tr": "araba",
+    "uk": "автомобіль",
+    "ur": "کار",
+    "vi": "xe hơi",
+    "yo": "car",
+    "zh": "汽车",
+    "zh-tw": "汽車"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 6,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-07",
+  "type": "image",
+  "rating": 1120,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "biciklo",
+   "answer": "biciklo",
+   "alternatives": [
+    "la biciklo"
+   ],
+   "definitions": {
+    "en": "bicycle"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 7,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-08",
+  "type": "image",
+  "rating": 1140,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "ŝipo",
+   "answer": "ŝipo",
+   "alternatives": [
+    "la ŝipo"
+   ],
+   "definitions": {
+    "ar": "سفينة",
+    "be": "корабль; судно",
+    "ca": "vaixell",
+    "cs": "loď",
+    "da": "skib",
+    "de": "Schiff",
+    "el": "πλοίο",
+    "en": "ship",
+    "es": "barco",
+    "fa": "کِشتی",
+    "fr": "navire; bateau",
+    "frp": "navire; bateau",
+    "ga": "long",
+    "he": "אניה",
+    "hi": "ship",
+    "hr": "brod",
+    "hu": "hajó",
+    "id": "kapal",
+    "it": "nave",
+    "ja": "船",
+    "kk": "кеме",
+    "km": "ship",
+    "ko": "배",
+    "ku": "کِشتی",
+    "lo": "ship",
+    "mg": "sambo be; sambo",
+    "ms": "kapal laut",
+    "my": "ship",
+    "nl": "schip",
+    "pl": "statek",
+    "pt": "navio",
+    "ro": "navire; bateau",
+    "ru": "корабль; судно",
+    "sk": "loď",
+    "sl": "ladja",
+    "sv": "båt; fartyg",
+    "sw": "navire; bateau",
+    "th": "เรือ",
+    "tok": "ship",
+    "tr": "gemi",
+    "uk": "корабель",
+    "ur": "بحری جہاز",
+    "vi": "thuyền; tàu thuỷ",
+    "yo": "ship",
+    "zh": "船",
+    "zh-tw": "船"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 8,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-09",
+  "type": "image",
+  "rating": 1160,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "trajno",
+   "answer": "trajno",
+   "alternatives": [
+    "la trajno"
+   ],
+   "definitions": {
+    "en": "train"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 9,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-10",
+  "type": "image",
+  "rating": 1080,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "aviadilo",
+   "answer": "aviadilo",
+   "alternatives": [
+    "la aviadilo"
+   ],
+   "definitions": {
+    "en": "aeroplane"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 10,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-11",
+  "type": "image",
+  "rating": 1100,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "buso",
+   "answer": "buso",
+   "alternatives": [
+    "la buso",
+    "aŭtobuso",
+    "la aŭtobuso"
+   ],
+   "definitions": {
+    "en": "bus"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 11,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-12",
+  "type": "image",
+  "rating": 1120,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "ŝuo",
+   "answer": "ŝuo",
+   "alternatives": [
+    "la ŝuo"
+   ],
+   "definitions": {
+    "en": "shoe"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 12,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-13",
+  "type": "image",
+  "rating": 1140,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "ĉapelo",
+   "answer": "ĉapelo",
+   "alternatives": [
+    "la ĉapelo"
+   ],
+   "definitions": {
+    "en": "hat"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 13,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-14",
+  "type": "image",
+  "rating": 1160,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "pilko",
+   "answer": "pilko",
+   "alternatives": [
+    "la pilko",
+    "piedpilko",
+    "futbalpilko",
+    "la piedpilko",
+    "la futbalpilko"
+   ],
+   "definitions": {
+    "en": "ball"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 14,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-15",
+  "type": "image",
+  "rating": 1080,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "kulero",
+   "answer": "kulero",
+   "alternatives": [
+    "la kulero"
+   ],
+   "definitions": {
+    "en": "spoon"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 15,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-16",
+  "type": "image",
+  "rating": 1100,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "tranĉilo",
+   "answer": "tranĉilo",
+   "alternatives": [
+    "la tranĉilo"
+   ],
+   "definitions": {
+    "en": "knife"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 16,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-17",
+  "type": "image",
+  "rating": 1120,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "hundo",
+   "answer": "hundo",
+   "alternatives": [
+    "la hundo"
+   ],
+   "definitions": {
+    "en": "dog"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 17,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-18",
+  "type": "image",
+  "rating": 1140,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "kato",
+   "answer": "kato",
+   "alternatives": [
+    "la kato"
+   ],
+   "definitions": {
+    "en": "cat"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 18,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-19",
+  "type": "image",
+  "rating": 1160,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "ĉevalo",
+   "answer": "ĉevalo",
+   "alternatives": [
+    "la ĉevalo"
+   ],
+   "definitions": {
+    "en": "horse"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 19,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-20",
+  "type": "image",
+  "rating": 1080,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "ŝafo",
+   "answer": "ŝafo",
+   "alternatives": [
+    "la ŝafo",
+    "ŝafino",
+    "la ŝafino"
+   ],
+   "definitions": {
+    "en": "sheep"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 20,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-21",
+  "type": "image",
+  "rating": 1100,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "porko",
+   "answer": "porko",
+   "alternatives": [
+    "la porko"
+   ],
+   "definitions": {
+    "en": "pig"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 21,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-22",
+  "type": "image",
+  "rating": 1120,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "muso",
+   "answer": "muso",
+   "alternatives": [
+    "la muso"
+   ],
+   "definitions": {
+    "en": "mouse"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 22,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-23",
+  "type": "image",
+  "rating": 1140,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "urso",
+   "answer": "urso",
+   "alternatives": [
+    "la urso"
+   ],
+   "definitions": {
+    "en": "bear"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 23,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-24",
+  "type": "image",
+  "rating": 1160,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "fiŝo",
+   "answer": "fiŝo",
+   "alternatives": [
+    "la fiŝo"
+   ],
+   "definitions": {
+    "en": "fish"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 24,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-25",
+  "type": "image",
+  "rating": 1080,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "pomo",
+   "answer": "pomo",
+   "alternatives": [
+    "la pomo"
+   ],
+   "definitions": {
+    "en": "apple"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 25,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-26",
+  "type": "image",
+  "rating": 1100,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "banano",
+   "answer": "banano",
+   "alternatives": [
+    "la banano"
+   ],
+   "definitions": {
+    "en": "banana"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 26,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-27",
+  "type": "image",
+  "rating": 1120,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "fromaĝo",
+   "answer": "fromaĝo",
+   "alternatives": [
+    "la fromaĝo"
+   ],
+   "definitions": {
+    "en": "cheese"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 27,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-28",
+  "type": "image",
+  "rating": 1140,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "ovo",
+   "answer": "ovo",
+   "alternatives": [
+    "la ovo"
+   ],
+   "definitions": {
+    "en": "egg"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 28,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-29",
+  "type": "image",
+  "rating": 1160,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "kuko",
+   "answer": "kuko",
+   "alternatives": [
+    "la kuko",
+    "torto",
+    "la torto"
+   ],
+   "definitions": {
+    "ar": "كعكة",
+    "be": "торт",
+    "ca": "pastís",
+    "cs": "koláč",
+    "da": "kage",
+    "de": "Kuchen",
+    "el": "γλύκισμα",
+    "en": "cake",
+    "es": "pastel; torta",
+    "fa": "کیک",
+    "fr": "gâteau",
+    "frp": "gâteau",
+    "ga": "císte",
+    "he": "עוגה",
+    "hi": "cake",
+    "hr": "kolač",
+    "hu": "süti",
+    "id": "kue",
+    "it": "torta",
+    "ja": "菓子",
+    "kk": "cake",
+    "km": "នំ",
+    "ko": "과자",
+    "ku": "کیک",
+    "lo": "cake",
+    "mg": "mofo mamy",
+    "ms": "kek",
+    "my": "cake",
+    "nl": "koek; cake",
+    "pl": "ciasto",
+    "pt": "bolo",
+    "ro": "gâteau",
+    "ru": "торт",
+    "sk": "koláč",
+    "sl": "pecivo",
+    "sv": "kaka",
+    "sw": "gâteau",
+    "th": "เค้ก",
+    "tok": "cake",
+    "tr": "kek",
+    "uk": "пиріг",
+    "ur": "cake",
+    "vi": "bánh kem",
+    "yo": "cake",
+    "zh": "蛋糕",
+    "zh-tw": "蛋糕"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 29,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-30",
+  "type": "image",
+  "rating": 1080,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "glaciaĵo",
+   "answer": "glaciaĵo",
+   "alternatives": [
+    "la glaciaĵo"
+   ],
+   "definitions": {
+    "en": "ice cream"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 30,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-31",
+  "type": "image",
+  "rating": 1100,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "arbo",
+   "answer": "arbo",
+   "alternatives": [
+    "la arbo"
+   ],
+   "definitions": {
+    "ar": "شجرة",
+    "be": "дерево",
+    "ca": "arbre",
+    "cs": "strom",
+    "da": "træ",
+    "de": "Baum",
+    "el": "δέντρο",
+    "en": "tree",
+    "es": "árbol",
+    "fa": "درخت",
+    "fr": "arbre",
+    "frp": "arbre",
+    "ga": "crann",
+    "he": "עץ",
+    "hi": "tree",
+    "hr": "stablo",
+    "hu": "fa",
+    "id": "pohon",
+    "it": "albero",
+    "ja": "木",
+    "kk": "ағаш",
+    "km": "ដើមឈើ",
+    "ko": "나무",
+    "ku": "درخت",
+    "lo": "tree",
+    "mg": "hazo",
+    "ms": "pokok",
+    "my": "tree",
+    "nl": "boom",
+    "pl": "drzewo",
+    "pt": "árvore",
+    "ro": "arbre",
+    "ru": "дерево",
+    "sk": "strom",
+    "sl": "drevo",
+    "sv": "träd",
+    "sw": "arbre",
+    "th": "ต้นไม้",
+    "tok": "tree",
+    "tr": "ağaç",
+    "uk": "дерево",
+    "ur": "درخت",
+    "vi": "cây cối",
+    "yo": "tree",
+    "zh": "树",
+    "zh-tw": "樹"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 31,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-32",
+  "type": "image",
+  "rating": 1120,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "nubo",
+   "answer": "nubo",
+   "alternatives": [
+    "la nubo"
+   ],
+   "definitions": {
+    "en": "cloud"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 32,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-33",
+  "type": "image",
+  "rating": 1140,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "luno",
+   "answer": "luno",
+   "alternatives": [
+    "la luno",
+    "duonluno",
+    "la duonluno"
+   ],
+   "definitions": {
+    "en": "moon"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 33,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-34",
+  "type": "image",
+  "rating": 1160,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "stelo",
+   "answer": "stelo",
+   "alternatives": [
+    "la stelo"
+   ],
+   "definitions": {
+    "en": "star"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 34,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-35",
+  "type": "image",
+  "rating": 1080,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "fajro",
+   "answer": "fajro",
+   "alternatives": [
+    "la fajro",
+    "flamo",
+    "la flamo"
+   ],
+   "definitions": {
+    "en": "fire"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 35,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-36",
+  "type": "image",
+  "rating": 1100,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "ŝtono",
+   "answer": "ŝtono",
+   "alternatives": [
+    "la ŝtono",
+    "roko",
+    "la roko"
+   ],
+   "definitions": {
+    "en": "stone"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 36,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-37",
+  "type": "image",
+  "rating": 1120,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "nazo",
+   "answer": "nazo",
+   "alternatives": [
+    "la nazo"
+   ],
+   "definitions": {
+    "en": "nose"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "korpo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 37,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-38",
+  "type": "image",
+  "rating": 1140,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "buŝo",
+   "answer": "buŝo",
+   "alternatives": [
+    "la buŝo",
+    "lipoj",
+    "la lipoj"
+   ],
+   "definitions": {
+    "ar": "فم",
+    "be": "морда",
+    "ca": "boca",
+    "cs": "ústa",
+    "da": "mund",
+    "de": "Mund",
+    "el": "στόμα",
+    "en": "mouth",
+    "es": "boca",
+    "fa": "دهان",
+    "fr": "bouche",
+    "frp": "bouche",
+    "ga": "béal",
+    "he": "פה",
+    "hi": "mouth",
+    "hr": "usta",
+    "hu": "száj",
+    "id": "mulut",
+    "it": "bocca",
+    "ja": "口",
+    "kk": "ауыз",
+    "km": "មាត់",
+    "ko": "입",
+    "ku": "دهان",
+    "lo": "mouth",
+    "mg": "vava",
+    "ms": "mulut",
+    "my": "mouth",
+    "nl": "mond",
+    "pl": "usta",
+    "pt": "boca",
+    "ro": "bouche",
+    "ru": "морда",
+    "sk": "ústa",
+    "sl": "usta",
+    "sv": "mun",
+    "sw": "bouche",
+    "th": "ปาก",
+    "tok": "mouth",
+    "tr": "ağız",
+    "uk": "рот",
+    "ur": "منہ",
+    "vi": "miệng",
+    "yo": "mouth",
+    "zh": "嘴",
+    "zh-tw": "嘴"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "korpo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 38,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-39",
+  "type": "image",
+  "rating": 1160,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "dento",
+   "answer": "dento",
+   "alternatives": [
+    "la dento"
+   ],
+   "definitions": {
+    "en": "tooth"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "korpo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 39,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-skribi-a1-40",
+  "type": "image",
+  "rating": 1080,
+  "content": {
+   "question": "Kio estas sur la bildo? Skribu la vorton.",
+   "bildo": "piedo",
+   "answer": "piedo",
+   "alternatives": [
+    "la piedo"
+   ],
+   "definitions": {
+    "ar": "قدم",
+    "be": "нога; стопа; лапа",
+    "ca": "peu",
+    "cs": "noha",
+    "da": "fod",
+    "de": "Fuß",
+    "el": "πόδι",
+    "en": "foot",
+    "es": "pie",
+    "fa": "پا",
+    "fr": "pied",
+    "frp": "pied",
+    "ga": "cos",
+    "he": "רגל",
+    "hi": "foot",
+    "hr": "stopalo",
+    "hu": "láb",
+    "id": "kaki",
+    "it": "piede",
+    "ja": "足",
+    "kk": "foot",
+    "km": "foot",
+    "ko": "발",
+    "ku": "پا",
+    "lo": "foot",
+    "mg": "tongotra",
+    "ms": "kaki",
+    "my": "foot",
+    "nl": "voet",
+    "pl": "piedo",
+    "pt": "pé",
+    "ro": "pied",
+    "ru": "нога; стопа; лапа",
+    "sk": "noha",
+    "sl": "noga, stopalo",
+    "sv": "fot",
+    "sw": "pied",
+    "th": "เท้า",
+    "tok": "foot",
+    "tr": "ayak",
+    "uk": "нога; ступня",
+    "ur": "پاؤں",
+    "vi": "chân",
+    "yo": "foot",
+    "zh": "脚",
+    "zh-tw": "腳"
+   }
+  },
+  "tags": [
+   "bildo",
+   "skribi",
+   "korpo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-skribi-a1",
+  "series_order": 40,
+  "series_label": "Bildoj: skribu la vorton (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-01",
+  "type": "image",
+  "rating": 1050,
+  "content": {
+   "question": "Kiu bildo estas „kato“?",
+   "options": [
+    "hundo",
+    "muso",
+    "kato",
+    "kuniklo"
+   ],
+   "correct_index": 2,
+   "answer": "kato",
+   "definitions": {
+    "en": "cat"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 1,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-02",
+  "type": "image",
+  "rating": 1070,
+  "content": {
+   "question": "Kiu bildo estas „birdo“?",
+   "options": [
+    "fiŝo",
+    "abelo",
+    "birdo",
+    "rano"
+   ],
+   "correct_index": 2,
+   "answer": "birdo",
+   "definitions": {
+    "en": "bird"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 2,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-03",
+  "type": "image",
+  "rating": 1090,
+  "content": {
+   "question": "Kiu bildo estas „bovino“?",
+   "options": [
+    "ĉevalo",
+    "porko",
+    "ŝafo",
+    "bovino"
+   ],
+   "correct_index": 3,
+   "answer": "bovino",
+   "definitions": {
+    "en": "cow"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 3,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-04",
+  "type": "image",
+  "rating": 1110,
+  "content": {
+   "question": "Kiu bildo estas „leono“?",
+   "options": [
+    "urso",
+    "simio",
+    "elefanto",
+    "leono"
+   ],
+   "correct_index": 3,
+   "answer": "leono",
+   "definitions": {
+    "en": "lion"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 4,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-05",
+  "type": "image",
+  "rating": 1030,
+  "content": {
+   "question": "Kiu bildo estas „serpento“?",
+   "options": [
+    "testudo",
+    "rano",
+    "serpento",
+    "papilio"
+   ],
+   "correct_index": 2,
+   "answer": "serpento",
+   "definitions": {
+    "en": "snake"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 5,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-06",
+  "type": "image",
+  "rating": 1050,
+  "content": {
+   "question": "Kiu bildo estas „kokino“?",
+   "options": [
+    "porko",
+    "kokino",
+    "ŝafo",
+    "kato"
+   ],
+   "correct_index": 1,
+   "answer": "kokino",
+   "definitions": {
+    "en": "hen"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 6,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-07",
+  "type": "image",
+  "rating": 1070,
+  "content": {
+   "question": "Kiu bildo estas „pano“?",
+   "options": [
+    "kuko",
+    "fromaĝo",
+    "pano",
+    "ovo"
+   ],
+   "correct_index": 2,
+   "answer": "pano",
+   "definitions": {
+    "en": "bread"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 7,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-08",
+  "type": "image",
+  "rating": 1090,
+  "content": {
+   "question": "Kiu bildo estas „frago“?",
+   "options": [
+    "tomato",
+    "pomo",
+    "frago",
+    "vinbero"
+   ],
+   "correct_index": 2,
+   "answer": "frago",
+   "definitions": {
+    "en": "strawberry"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 8,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-09",
+  "type": "image",
+  "rating": 1110,
+  "content": {
+   "question": "Kiu bildo estas „citrono“?",
+   "options": [
+    "banano",
+    "citrono",
+    "oranĝo",
+    "pomo"
+   ],
+   "correct_index": 1,
+   "answer": "citrono",
+   "definitions": {
+    "en": "lemon"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 9,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-10",
+  "type": "image",
+  "rating": 1030,
+  "content": {
+   "question": "Kiu bildo estas „karoto“?",
+   "options": [
+    "terpomo",
+    "karoto",
+    "tomato",
+    "banano"
+   ],
+   "correct_index": 1,
+   "answer": "karoto",
+   "definitions": {
+    "en": "carrot"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 10,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-11",
+  "type": "image",
+  "rating": 1050,
+  "content": {
+   "question": "Kiu bildo estas „viando“?",
+   "options": [
+    "fromaĝo",
+    "pano",
+    "viando",
+    "ovo"
+   ],
+   "correct_index": 2,
+   "answer": "viando",
+   "definitions": {
+    "en": "meat"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 11,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-12",
+  "type": "image",
+  "rating": 1070,
+  "content": {
+   "question": "Kiu bildo estas „libro“?",
+   "options": [
+    "libro",
+    "letero",
+    "komputilo",
+    "telefono"
+   ],
+   "correct_index": 0,
+   "answer": "libro",
+   "definitions": {
+    "en": "book"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 12,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-13",
+  "type": "image",
+  "rating": 1090,
+  "content": {
+   "question": "Kiu bildo estas „domo“?",
+   "options": [
+    "pordo",
+    "domo",
+    "arbo",
+    "aŭto"
+   ],
+   "correct_index": 1,
+   "answer": "domo",
+   "definitions": {
+    "ar": "منزل; بيت",
+    "be": "дом",
+    "ca": "casa; edifici",
+    "cs": "dům",
+    "da": "hus",
+    "de": "Haus",
+    "el": "σπίτι",
+    "en": "house",
+    "es": "casa",
+    "fa": "خانه (ساختمان)",
+    "fr": "maison",
+    "frp": "maison",
+    "ga": "teach",
+    "he": "בית",
+    "hi": "house",
+    "hr": "kuća",
+    "hu": "ház",
+    "id": "rumah",
+    "it": "casa",
+    "ja": "家",
+    "kk": "house",
+    "km": "house",
+    "ko": "집",
+    "ku": "خانه (ساختمان)",
+    "lo": "house",
+    "mg": "trano",
+    "ms": "rumah",
+    "my": "house",
+    "nl": "huis",
+    "pl": "dom (budynek)",
+    "pt": "casa",
+    "ro": "maison",
+    "ru": "дом",
+    "sk": "dom",
+    "sl": "hiša",
+    "sv": "hus",
+    "sw": "maison",
+    "th": "บ้าน",
+    "tok": "house",
+    "tr": "ev",
+    "uk": "дім",
+    "ur": "گھر",
+    "vi": "ngôi nhà",
+    "yo": "house",
+    "zh": "房子",
+    "zh-tw": "房子"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 13,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-14",
+  "type": "image",
+  "rating": 1110,
+  "content": {
+   "question": "Kiu bildo estas „ombrelo“?",
+   "options": [
+    "ĉapelo",
+    "ŝuo",
+    "robo",
+    "ombrelo"
+   ],
+   "correct_index": 3,
+   "answer": "ombrelo",
+   "definitions": {
+    "en": "umbrella"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 14,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-15",
+  "type": "image",
+  "rating": 1030,
+  "content": {
+   "question": "Kiu bildo estas „ĉemizo“?",
+   "options": [
+    "ĉemizo",
+    "robo",
+    "ĉapelo",
+    "ŝuo"
+   ],
+   "correct_index": 0,
+   "answer": "ĉemizo",
+   "definitions": {
+    "en": "shirt"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 15,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-16",
+  "type": "image",
+  "rating": 1050,
+  "content": {
+   "question": "Kiu bildo estas „krajono“?",
+   "options": [
+    "kulero",
+    "krajono",
+    "tranĉilo",
+    "ŝlosilo"
+   ],
+   "correct_index": 1,
+   "answer": "krajono",
+   "definitions": {
+    "en": "pencil"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 16,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-17",
+  "type": "image",
+  "rating": 1070,
+  "content": {
+   "question": "Kiu bildo estas „mano“?",
+   "options": [
+    "piedo",
+    "mano",
+    "kruro",
+    "nazo"
+   ],
+   "correct_index": 1,
+   "answer": "mano",
+   "definitions": {
+    "ar": "يد",
+    "be": "рука",
+    "ca": "mà",
+    "cs": "ruka",
+    "da": "hånd",
+    "de": "Hand",
+    "el": "χέρι",
+    "en": "hand",
+    "es": "mano",
+    "fa": "دست",
+    "fr": "main",
+    "frp": "main",
+    "ga": "lámh",
+    "he": "יד",
+    "hi": "hand",
+    "hr": "ruka",
+    "hu": "kéz",
+    "id": "tangan",
+    "it": "mano",
+    "ja": "手",
+    "kk": "қол",
+    "km": "hand",
+    "ko": "손",
+    "ku": "دست",
+    "lo": "hand",
+    "mg": "tànana",
+    "ms": "tangan",
+    "my": "hand",
+    "nl": "hand",
+    "pl": "ręka",
+    "pt": "mão",
+    "ro": "main",
+    "ru": "рука",
+    "sk": "ruka",
+    "sl": "roka",
+    "sv": "hand",
+    "sw": "main",
+    "th": "มือ",
+    "tok": "hand",
+    "tr": "el",
+    "uk": "рука",
+    "ur": "ہاتھ",
+    "vi": "bàn tay",
+    "yo": "hand",
+    "zh": "手",
+    "zh-tw": "手"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "korpo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 17,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-18",
+  "type": "image",
+  "rating": 1090,
+  "content": {
+   "question": "Kiu bildo estas „okulo“?",
+   "options": [
+    "orelo",
+    "buŝo",
+    "okulo",
+    "nazo"
+   ],
+   "correct_index": 2,
+   "answer": "okulo",
+   "definitions": {
+    "ar": "عين",
+    "be": "око; глаз",
+    "ca": "ull",
+    "cs": "oko",
+    "da": "øje",
+    "de": "Auge",
+    "el": "μάτι",
+    "en": "eye",
+    "es": "ojo",
+    "fa": "چشم",
+    "fr": "oeil",
+    "frp": "oeil",
+    "ga": "súil",
+    "he": "עין",
+    "hi": "eye",
+    "hr": "oko",
+    "hu": "szem",
+    "id": "mata",
+    "it": "occhio",
+    "ja": "eye",
+    "kk": "көз",
+    "km": "eye",
+    "ko": "눈",
+    "ku": "چشم",
+    "lo": "eye",
+    "mg": "maso",
+    "ms": "mata",
+    "my": "eye",
+    "nl": "oog",
+    "pl": "oko",
+    "pt": "olho",
+    "ro": "oeil",
+    "ru": "око; глаз",
+    "sk": "oko",
+    "sl": "oko",
+    "sv": "öga",
+    "sw": "oeil",
+    "th": "ดวงตา",
+    "tok": "eye",
+    "tr": "göz",
+    "uk": "око",
+    "ur": "آنکھ",
+    "vi": "con mắt",
+    "yo": "eye",
+    "zh": "眼睛",
+    "zh-tw": "眼睛"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "korpo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 18,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-19",
+  "type": "image",
+  "rating": 1110,
+  "content": {
+   "question": "Kiu bildo estas „suno“?",
+   "options": [
+    "suno",
+    "luno",
+    "stelo",
+    "nubo"
+   ],
+   "correct_index": 0,
+   "answer": "suno",
+   "definitions": {
+    "ar": "شمس",
+    "be": "солнце",
+    "ca": "sol (astre)",
+    "cs": "slunce",
+    "da": "sol",
+    "de": "Sonne",
+    "el": "ήλιος",
+    "en": "sun",
+    "es": "sol",
+    "fa": "خورشید",
+    "fr": "soleil",
+    "frp": "soleil",
+    "ga": "grian",
+    "he": "שמש",
+    "hi": "sun",
+    "hr": "sunce",
+    "hu": "nap",
+    "id": "matahari",
+    "it": "sole",
+    "ja": "太陽",
+    "kk": "күн",
+    "km": "ព្រះអាទិត្យ",
+    "ko": "태양",
+    "ku": "خورشید",
+    "lo": "sun",
+    "mg": "masoandro",
+    "ms": "matahari",
+    "my": "sun",
+    "nl": "zon",
+    "pl": "słońce",
+    "pt": "sol",
+    "ro": "soleil",
+    "ru": "солнце",
+    "sk": "slnko",
+    "sl": "sonce",
+    "sv": "sol",
+    "sw": "soleil",
+    "th": "ดวงอาทิตย์",
+    "tok": "sun",
+    "tr": "güneş",
+    "uk": "сонце",
+    "ur": "سورج",
+    "vi": "mặt trời",
+    "yo": "sun",
+    "zh": "太阳",
+    "zh-tw": "太陽"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 19,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-20",
+  "type": "image",
+  "rating": 1030,
+  "content": {
+   "question": "Kiu bildo estas „monto“?",
+   "options": [
+    "monto",
+    "maro",
+    "arbo",
+    "ŝtono"
+   ],
+   "correct_index": 0,
+   "answer": "monto",
+   "definitions": {
+    "ar": "جبل",
+    "be": "гора",
+    "ca": "muntanya",
+    "cs": "hora",
+    "da": "bjerg",
+    "de": "Berg",
+    "el": "βουνό",
+    "en": "mountain",
+    "es": "montaña",
+    "fa": "کوه",
+    "fr": "montagne",
+    "frp": "montagne",
+    "ga": "sliabh",
+    "he": "הר",
+    "hi": "mountain",
+    "hr": "planina",
+    "hu": "hegy",
+    "id": "gunung",
+    "it": "montagna",
+    "ja": "山",
+    "kk": "тау",
+    "km": "ភ្នំ",
+    "ko": "산",
+    "ku": "کوه",
+    "lo": "mountain",
+    "mg": "tendrombohitra",
+    "ms": "gunung",
+    "my": "mountain",
+    "nl": "berg",
+    "pl": "góra",
+    "pt": "montanha",
+    "ro": "montagne",
+    "ru": "гора",
+    "sk": "hora",
+    "sl": "gora",
+    "sv": "berg",
+    "sw": "montagne",
+    "th": "ภูเขา",
+    "tok": "mountain",
+    "tr": "dağ",
+    "uk": "гора",
+    "ur": "پہاڑ",
+    "vi": "ngọn núi",
+    "yo": "mountain",
+    "zh": "山",
+    "zh-tw": "山"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 20,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-21",
+  "type": "image",
+  "rating": 1050,
+  "content": {
+   "question": "Kiu bildo estas „ruĝa“?",
+   "options": [
+    "blua",
+    "verda",
+    "flava",
+    "ruĝa"
+   ],
+   "correct_index": 3,
+   "answer": "ruĝa",
+   "definitions": {
+    "ar": "أحمر",
+    "be": "красный",
+    "ca": "roig/roja",
+    "cs": "červená",
+    "da": "rød",
+    "de": "rot",
+    "el": "κόκκινος-η-ο",
+    "en": "red",
+    "es": "rojo/a",
+    "fa": "سرخ; قرمز",
+    "fr": "rouge",
+    "frp": "rojo",
+    "ga": "dearg",
+    "he": "אדום",
+    "hi": "red",
+    "hr": "crvena",
+    "hu": "piros",
+    "id": "merah",
+    "it": "rosso",
+    "ja": "赤",
+    "kk": "қызыл",
+    "km": "ក្រហម",
+    "ko": "붉은",
+    "ku": "سرخ; قرمز",
+    "lo": "red",
+    "mg": "mena",
+    "ms": "merah",
+    "my": "red",
+    "nl": "rood; rode",
+    "pl": "czerwony",
+    "pt": "vermelho",
+    "ro": "rouge",
+    "ru": "красный",
+    "sk": "červená",
+    "sl": "rdeča",
+    "sv": "röd",
+    "sw": "rouge",
+    "th": "สีแดง",
+    "tok": "loje",
+    "tr": "kırmızı",
+    "uk": "червоний",
+    "ur": "سرخ/لال",
+    "vi": "màu đỏ",
+    "yo": "red",
+    "zh": "红",
+    "zh-tw": "紅"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "koloroj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 21,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-22",
+  "type": "image",
+  "rating": 1070,
+  "content": {
+   "question": "Kiu bildo estas „verda“?",
+   "options": [
+    "verda",
+    "bruna",
+    "viola",
+    "griza"
+   ],
+   "correct_index": 0,
+   "answer": "verda",
+   "definitions": {
+    "ar": "أخضر",
+    "be": "зелёный",
+    "ca": "verd/a",
+    "cs": "zelená",
+    "da": "grøn",
+    "de": "grün",
+    "el": "πράσινος-η-ο",
+    "en": "green",
+    "es": "verde",
+    "fa": "سبز",
+    "fr": "vert",
+    "frp": "vèrt",
+    "ga": "glas - uaine",
+    "he": "ירוק",
+    "hi": "green",
+    "hr": "zelena",
+    "hu": "zöld",
+    "id": "hijau",
+    "it": "verde",
+    "ja": "緑",
+    "kk": "жасыл",
+    "km": "បៃតង",
+    "ko": "녹색의",
+    "ku": "سبز",
+    "lo": "green",
+    "mg": "maintso",
+    "ms": "hijau",
+    "my": "green",
+    "nl": "groen; groene",
+    "pl": "zielony",
+    "pt": "verde",
+    "ro": "vert",
+    "ru": "зелёный",
+    "sk": "zelená",
+    "sl": "zelena",
+    "sv": "grön",
+    "sw": "vert",
+    "th": "สีเขียว",
+    "tok": "laso kasi",
+    "tr": "yeşil",
+    "uk": "зелений",
+    "ur": "سبز",
+    "vi": "màu xanh lá",
+    "yo": "green",
+    "zh": "青",
+    "zh-tw": "綠"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "koloroj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 22,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-23",
+  "type": "image",
+  "rating": 1090,
+  "content": {
+   "question": "Kiu bildo estas „naĝi“?",
+   "options": [
+    "naĝi",
+    "kuri",
+    "danci",
+    "kuiri"
+   ],
+   "correct_index": 0,
+   "answer": "naĝi",
+   "definitions": {
+    "en": "to swim"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "agoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 23,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-elekti-a1-24",
+  "type": "image",
+  "rating": 1110,
+  "content": {
+   "question": "Kiu bildo estas „plori“?",
+   "options": [
+    "dormi",
+    "pensi",
+    "kanti",
+    "plori"
+   ],
+   "correct_index": 3,
+   "answer": "plori",
+   "definitions": {
+    "en": "to cry"
+   }
+  },
+  "tags": [
+   "bildo",
+   "elekti",
+   "agoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-elekti-a1",
+  "series_order": 24,
+  "series_label": "Bildoj: elektu la bildon (A1)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-01",
+  "type": "image",
+  "rating": 1280,
+  "content": {
+   "question": "Mi vidas ___.",
+   "bildo": "hundo",
+   "answer": "hundon",
+   "hint": "objekto: -n",
+   "alternatives": [
+    "la hundon"
+   ],
+   "definitions": {
+    "en": "dog"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 1,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-02",
+  "type": "image",
+  "rating": 1300,
+  "content": {
+   "question": "Mi manĝas ___.",
+   "bildo": "pomo",
+   "answer": "pomon",
+   "hint": "objekto: -n",
+   "alternatives": [
+    "la pomon"
+   ],
+   "definitions": {
+    "en": "apple"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 2,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-03",
+  "type": "image",
+  "rating": 1320,
+  "content": {
+   "question": "Matene mi trinkas ___.",
+   "bildo": "kafo",
+   "answer": "kafon",
+   "hint": "objekto: -n",
+   "alternatives": [
+    "teon"
+   ],
+   "definitions": {
+    "ar": "قهوة",
+    "be": "кофе",
+    "ca": "cafè",
+    "cs": "káva",
+    "da": "kaffe",
+    "de": "Kaffee",
+    "el": "καφές",
+    "en": "coffee",
+    "es": "café",
+    "fa": "قهوه",
+    "fr": "café",
+    "frp": "café",
+    "ga": "caife",
+    "he": "קפה",
+    "hi": "coffee",
+    "hr": "kava",
+    "hu": "kávé",
+    "id": "kopi",
+    "it": "caffè",
+    "ja": "コーヒー",
+    "kk": "кофе",
+    "km": "កាហ្វេ",
+    "ko": "커피",
+    "ku": "قهوه",
+    "lo": "coffee",
+    "mg": "kafé",
+    "ms": "kopi",
+    "my": "coffee",
+    "nl": "koffie",
+    "pl": "kawa",
+    "pt": "café",
+    "ro": "café",
+    "ru": "кофе",
+    "sk": "káva",
+    "sl": "kava",
+    "sv": "kaffe",
+    "sw": "café",
+    "th": "กาแฟ",
+    "tok": "coffee",
+    "tr": "kahve",
+    "uk": "кава",
+    "ur": "coffee",
+    "vi": "cà phê",
+    "yo": "coffee",
+    "zh": "咖啡",
+    "zh-tw": "咖啡"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 3,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-04",
+  "type": "image",
+  "rating": 1340,
+  "content": {
+   "question": "Mia frato havas novan ___.",
+   "bildo": "biciklo",
+   "answer": "biciklon",
+   "hint": "objekto: -n, kiel „novan“",
+   "definitions": {
+    "en": "bicycle"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 4,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-05",
+  "type": "image",
+  "rating": 1260,
+  "content": {
+   "question": "Mi ne trovas mian ___!",
+   "bildo": "ŝlosilo",
+   "answer": "ŝlosilon",
+   "hint": "objekto: -n, kiel „mian“",
+   "definitions": {
+    "en": "key"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 5,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-06",
+  "type": "image",
+  "rating": 1280,
+  "content": {
+   "question": "Ŝi legas interesan ___.",
+   "bildo": "libro",
+   "answer": "libron",
+   "hint": "objekto: -n, kiel „interesan“",
+   "definitions": {
+    "en": "book"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 6,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-07",
+  "type": "image",
+  "rating": 1300,
+  "content": {
+   "question": "En la ĝardeno estas multaj ___.",
+   "bildo": "floro",
+   "answer": "floroj",
+   "hint": "pluralo: -j",
+   "definitions": {
+    "en": "flower"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 7,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-08",
+  "type": "image",
+  "rating": 1320,
+  "content": {
+   "question": "Nokte oni vidas multajn ___.",
+   "bildo": "stelo",
+   "answer": "stelojn",
+   "hint": "pluralo kaj objekto: -jn",
+   "definitions": {
+    "en": "star"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 8,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-09",
+  "type": "image",
+  "rating": 1340,
+  "content": {
+   "question": "Por la kuko mi bezonas tri ___.",
+   "bildo": "ovo",
+   "answer": "ovojn",
+   "hint": "pluralo kaj objekto: -jn",
+   "definitions": {
+    "en": "egg"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 9,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-10",
+  "type": "image",
+  "rating": 1260,
+  "content": {
+   "question": "La simio manĝas du ___.",
+   "bildo": "banano",
+   "answer": "bananojn",
+   "hint": "pluralo kaj objekto: -jn",
+   "definitions": {
+    "en": "banana"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 10,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-11",
+  "type": "image",
+  "rating": 1280,
+  "content": {
+   "question": "Apud nia domo kreskas du altaj ___.",
+   "bildo": "arbo",
+   "answer": "arboj",
+   "hint": "pluralo: -j (subjekto, sen -n)",
+   "definitions": {
+    "ar": "شجرة",
+    "be": "дерево",
+    "ca": "arbre",
+    "cs": "strom",
+    "da": "træ",
+    "de": "Baum",
+    "el": "δέντρο",
+    "en": "tree",
+    "es": "árbol",
+    "fa": "درخت",
+    "fr": "arbre",
+    "frp": "arbre",
+    "ga": "crann",
+    "he": "עץ",
+    "hi": "tree",
+    "hr": "stablo",
+    "hu": "fa",
+    "id": "pohon",
+    "it": "albero",
+    "ja": "木",
+    "kk": "ағаш",
+    "km": "ដើមឈើ",
+    "ko": "나무",
+    "ku": "درخت",
+    "lo": "tree",
+    "mg": "hazo",
+    "ms": "pokok",
+    "my": "tree",
+    "nl": "boom",
+    "pl": "drzewo",
+    "pt": "árvore",
+    "ro": "arbre",
+    "ru": "дерево",
+    "sk": "strom",
+    "sl": "drevo",
+    "sv": "träd",
+    "sw": "arbre",
+    "th": "ต้นไม้",
+    "tok": "tree",
+    "tr": "ağaç",
+    "uk": "дерево",
+    "ur": "درخت",
+    "vi": "cây cối",
+    "yo": "tree",
+    "zh": "树",
+    "zh-tw": "樹"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 11,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-12",
+  "type": "image",
+  "rating": 1300,
+  "content": {
+   "question": "Miaj ___ estas malpuraj.",
+   "bildo": "ŝuo",
+   "answer": "ŝuoj",
+   "hint": "pluralo: -j, kiel „miaj“",
+   "definitions": {
+    "en": "shoe"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 12,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-13",
+  "type": "image",
+  "rating": 1320,
+  "content": {
+   "question": "Nun, somere, mi ofte ___ en la maro.",
+   "bildo": "naĝi",
+   "answer": "naĝas",
+   "hint": "kutimo, nun: -as",
+   "definitions": {
+    "en": "to swim"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "agoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 13,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-14",
+  "type": "image",
+  "rating": 1340,
+  "content": {
+   "question": "Li ___ al la buso, ĉar li malfruas.",
+   "bildo": "kuri",
+   "answer": "kuras",
+   "hint": "nun: -as",
+   "definitions": {
+    "ar": "جري",
+    "be": "бегать",
+    "ca": "córrer",
+    "cs": "běžet",
+    "da": "løbe",
+    "de": "laufen",
+    "el": "το να τρέχω",
+    "en": "to run",
+    "es": "correr",
+    "fa": "دویدن",
+    "fr": "courir",
+    "frp": "courir",
+    "ga": "rith",
+    "he": "לרוץ",
+    "hi": "to run",
+    "hr": "trčati",
+    "hu": "fut",
+    "id": "lari",
+    "it": "correre",
+    "ja": "走る",
+    "kk": "to run",
+    "km": "to run",
+    "ko": "달리다",
+    "ku": "دویدن",
+    "lo": "to run",
+    "mg": "mihazakazaka",
+    "ms": "lari",
+    "my": "to run",
+    "nl": "lopen; rennen; hardlopen",
+    "pl": "biec",
+    "pt": "correr",
+    "ro": "courir",
+    "ru": "бегать",
+    "sk": "bežať",
+    "sl": "teči",
+    "sv": "springa",
+    "sw": "courir",
+    "th": "วิ่ง",
+    "tok": "to run",
+    "tr": "koşmak",
+    "uk": "бігти",
+    "ur": "دوڑنا",
+    "vi": "chạy",
+    "yo": "to run",
+    "zh": "跑",
+    "zh-tw": "跑"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "agoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 14,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-15",
+  "type": "image",
+  "rating": 1260,
+  "content": {
+   "question": "Silentu! La bebo nun ___.",
+   "bildo": "dormi",
+   "answer": "dormas",
+   "hint": "nun: -as",
+   "definitions": {
+    "ar": "نوم",
+    "be": "спать",
+    "ca": "dormir",
+    "cs": "spát",
+    "da": "sove",
+    "de": "schlafen",
+    "el": "το να κοιμάμαι",
+    "en": "to sleep",
+    "es": "dormir",
+    "fa": "خوابیده بودن; خوابیدن",
+    "fr": "dormir",
+    "frp": "dormir",
+    "ga": "codladh",
+    "he": "לישון",
+    "hi": "sleep",
+    "hr": "spavati",
+    "hu": "alszik",
+    "id": "tidur",
+    "it": "dormire",
+    "ja": "眠る",
+    "kk": "sleep",
+    "km": "sleep",
+    "ko": "자다",
+    "ku": "خوابیده بودن; خوابیدن",
+    "lo": "sleep",
+    "mg": "matory",
+    "ms": "tidur",
+    "my": "sleep",
+    "nl": "slapen",
+    "pl": "spać",
+    "pt": "dormir",
+    "ro": "dormir",
+    "ru": "спать",
+    "sk": "spať",
+    "sl": "spati",
+    "sv": "sova",
+    "sw": "dormir",
+    "th": "นอนหลับ",
+    "tok": "to sleep",
+    "tr": "uyku",
+    "uk": "спати",
+    "ur": "sleep",
+    "vi": "đi ngủ",
+    "yo": "to sleep",
+    "zh": "睡",
+    "zh-tw": "睡"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "agoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 15,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-16",
+  "type": "image",
+  "rating": 1280,
+  "content": {
+   "question": "Hieraŭ ŝi ___ en la koncerto.",
+   "bildo": "kanti",
+   "answer": "kantis",
+   "hint": "pasinteco: -is",
+   "definitions": {
+    "sl": "pesem",
+    "zh-tw": "唱; 歌",
+    "en": "to sing"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "agoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 16,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-17",
+  "type": "image",
+  "rating": 1300,
+  "content": {
+   "question": "Ĉe la festo hieraŭ ni ___ la tutan nokton.",
+   "bildo": "danci",
+   "answer": "dancis",
+   "hint": "pasinteco: -is",
+   "definitions": {
+    "en": "to dance"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "agoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 17,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-18",
+  "type": "image",
+  "rating": 1320,
+  "content": {
+   "question": "Morgaŭ mi ___ la vespermanĝon.",
+   "bildo": "kuiri",
+   "answer": "kuiros",
+   "hint": "estonteco: -os",
+   "alternatives": [
+    "preparos"
+   ],
+   "definitions": {
+    "ar": "طبخ",
+    "be": "готовить (пищу)",
+    "ca": "cuinar",
+    "cs": "vařit",
+    "da": "tilberede mad; lave mad",
+    "de": "kochen",
+    "el": "το να μαγειρεύω",
+    "en": "to cook",
+    "es": "cocinar",
+    "fa": "پختن",
+    "fr": "cuisiner",
+    "frp": "cuisiner",
+    "ga": "cócaireacht",
+    "he": "לבשל",
+    "hi": "to cook",
+    "hr": "kuhati",
+    "hu": "főz",
+    "id": "masak",
+    "it": "cucinare",
+    "ja": "料理をする",
+    "kk": "to cook",
+    "km": "to cook",
+    "ko": "요리하다",
+    "ku": "پختن",
+    "lo": "to cook",
+    "mg": "mahandro",
+    "ms": "memasak",
+    "my": "to cook",
+    "nl": "koken",
+    "pl": "gotować",
+    "pt": "cozinhar",
+    "ro": "cuisiner",
+    "ru": "готовить (пищу)",
+    "sk": "variť",
+    "sl": "kuhati",
+    "sv": "laga (mat)",
+    "sw": "cuisiner",
+    "th": "ทำอาหาร, ปรุง, ชง",
+    "tok": "to cook",
+    "tr": "yemek yapmak; pişirmek",
+    "uk": "варити",
+    "ur": "پکانا",
+    "vi": "nấu",
+    "yo": "to cook",
+    "zh": "煮",
+    "zh-tw": "煮"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "agoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 18,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-19",
+  "type": "image",
+  "rating": 1340,
+  "content": {
+   "question": "Kial la infano ___ nun?",
+   "bildo": "plori",
+   "answer": "ploras",
+   "hint": "nun: -as",
+   "definitions": {
+    "en": "to cry"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "agoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 19,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-20",
+  "type": "image",
+  "rating": 1260,
+  "content": {
+   "question": "La ŝerco estis tre amuza, kaj ĉiuj ___.",
+   "bildo": "ridi",
+   "answer": "ridis",
+   "hint": "pasinteco: -is",
+   "alternatives": [
+    "ridegis"
+   ],
+   "definitions": {
+    "ar": "ضحك",
+    "be": "смеяться",
+    "ca": "riure",
+    "cs": "smát se",
+    "da": "grine",
+    "de": "lachen",
+    "el": "το να γελώ",
+    "en": "to laugh",
+    "es": "reír",
+    "fa": "خندیدن",
+    "fr": "rire",
+    "frp": "rire",
+    "ga": "gáir",
+    "he": "לצחוק",
+    "hi": "to laugh",
+    "hr": "smijati se",
+    "hu": "nevet",
+    "id": "tawa",
+    "it": "ridere",
+    "ja": "笑う",
+    "kk": "to laugh",
+    "km": "to laugh",
+    "ko": "웃다",
+    "ku": "خندیدن",
+    "lo": "to laugh",
+    "mg": "hehy",
+    "ms": "ketawa",
+    "my": "to laugh",
+    "nl": "lachen",
+    "pl": "śmiać się",
+    "pt": "rir",
+    "ro": "rire",
+    "ru": "смеяться",
+    "sk": "smiať sa",
+    "sl": "smejati se",
+    "sv": "skratta",
+    "sw": "rire",
+    "th": "หัวเราะ",
+    "tok": "to laugh",
+    "tr": "gülmek",
+    "uk": "сміятись",
+    "ur": "مسکرانا",
+    "vi": "cười lên",
+    "yo": "to laugh",
+    "zh": "笑",
+    "zh-tw": "笑"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "agoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 20,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-21",
+  "type": "image",
+  "rating": 1280,
+  "content": {
+   "question": "Nun mi ___ leteron al mia avino.",
+   "bildo": "skribi",
+   "answer": "skribas",
+   "hint": "nun: -as",
+   "definitions": {
+    "ar": "يكتب",
+    "be": "писать",
+    "ca": "escriure",
+    "cs": "psát",
+    "da": "skrive",
+    "de": "schreiben",
+    "el": "το να γράφω",
+    "en": "to write",
+    "es": "escribir",
+    "fa": "نوشتن",
+    "fr": "écrire",
+    "frp": "écrire",
+    "ga": "scríobh",
+    "he": "לכתוב",
+    "hi": "to write",
+    "hr": "pisati",
+    "hu": "ír",
+    "id": "tulis",
+    "it": "scrivere",
+    "ja": "書く",
+    "kk": "to write",
+    "km": "to write",
+    "ko": "쓰다",
+    "ku": "نوشتن",
+    "lo": "to write",
+    "mg": "manoratra",
+    "ms": "tulis",
+    "my": "to write",
+    "nl": "schrijven",
+    "pl": "pisać",
+    "pt": "escrever",
+    "ro": "écrire",
+    "ru": "писать",
+    "sk": "písať",
+    "sl": "pisati",
+    "sv": "skriva",
+    "sw": "écrire",
+    "th": "เขียน",
+    "tok": "to write",
+    "tr": "yazmak",
+    "uk": "писати",
+    "ur": "لکھنا",
+    "vi": "viết",
+    "yo": "to write",
+    "zh": "写",
+    "zh-tw": "寫"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "agoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 21,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-22",
+  "type": "image",
+  "rating": 1300,
+  "content": {
+   "question": "Hodiaŭ ___, do prenu ombrelon!",
+   "bildo": "pluvo",
+   "answer": "pluvas",
+   "hint": "verbo el pluv-: -as",
+   "alternatives": [
+    "pluvos"
+   ],
+   "definitions": {
+    "en": "rain"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 22,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-23",
+  "type": "image",
+  "rating": 1320,
+  "content": {
+   "question": "Vintre en Finnlando ofte ___.",
+   "bildo": "neĝo",
+   "answer": "neĝas",
+   "hint": "verbo el neĝ-: -as",
+   "alternatives": [
+    "neĝis"
+   ],
+   "definitions": {
+    "en": "snow"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 23,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-24",
+  "type": "image",
+  "rating": 1340,
+  "content": {
+   "question": "Mi aĉetis ___ ĉemizon.",
+   "bildo": "ruĝa",
+   "answer": "ruĝan",
+   "hint": "a-vorto kiel „ĉemizon“: -n",
+   "definitions": {
+    "ar": "أحمر",
+    "be": "красный",
+    "ca": "roig/roja",
+    "cs": "červená",
+    "da": "rød",
+    "de": "rot",
+    "el": "κόκκινος-η-ο",
+    "en": "red",
+    "es": "rojo/a",
+    "fa": "سرخ; قرمز",
+    "fr": "rouge",
+    "frp": "rojo",
+    "ga": "dearg",
+    "he": "אדום",
+    "hi": "red",
+    "hr": "crvena",
+    "hu": "piros",
+    "id": "merah",
+    "it": "rosso",
+    "ja": "赤",
+    "kk": "қызыл",
+    "km": "ក្រហម",
+    "ko": "붉은",
+    "ku": "سرخ; قرمز",
+    "lo": "red",
+    "mg": "mena",
+    "ms": "merah",
+    "my": "red",
+    "nl": "rood; rode",
+    "pl": "czerwony",
+    "pt": "vermelho",
+    "ro": "rouge",
+    "ru": "красный",
+    "sk": "červená",
+    "sl": "rdeča",
+    "sv": "röd",
+    "sw": "rouge",
+    "th": "สีแดง",
+    "tok": "loje",
+    "tr": "kırmızı",
+    "uk": "червоний",
+    "ur": "سرخ/لال",
+    "vi": "màu đỏ",
+    "yo": "red",
+    "zh": "红",
+    "zh-tw": "紅"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "koloroj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 24,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-25",
+  "type": "image",
+  "rating": 1260,
+  "content": {
+   "question": "Printempe la arboj estas ___.",
+   "bildo": "verda",
+   "answer": "verdaj",
+   "hint": "a-vorto kiel „arboj“: -j",
+   "definitions": {
+    "ar": "أخضر",
+    "be": "зелёный",
+    "ca": "verd/a",
+    "cs": "zelená",
+    "da": "grøn",
+    "de": "grün",
+    "el": "πράσινος-η-ο",
+    "en": "green",
+    "es": "verde",
+    "fa": "سبز",
+    "fr": "vert",
+    "frp": "vèrt",
+    "ga": "glas - uaine",
+    "he": "ירוק",
+    "hi": "green",
+    "hr": "zelena",
+    "hu": "zöld",
+    "id": "hijau",
+    "it": "verde",
+    "ja": "緑",
+    "kk": "жасыл",
+    "km": "បៃតង",
+    "ko": "녹색의",
+    "ku": "سبز",
+    "lo": "green",
+    "mg": "maintso",
+    "ms": "hijau",
+    "my": "green",
+    "nl": "groen; groene",
+    "pl": "zielony",
+    "pt": "verde",
+    "ro": "vert",
+    "ru": "зелёный",
+    "sk": "zelená",
+    "sl": "zelena",
+    "sv": "grön",
+    "sw": "vert",
+    "th": "สีเขียว",
+    "tok": "laso kasi",
+    "tr": "yeşil",
+    "uk": "зелений",
+    "ur": "سبز",
+    "vi": "màu xanh lá",
+    "yo": "green",
+    "zh": "青",
+    "zh-tw": "綠"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "koloroj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 25,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-26",
+  "type": "image",
+  "rating": 1280,
+  "content": {
+   "question": "Ŝi havas ___ okulojn.",
+   "bildo": "blua",
+   "answer": "bluajn",
+   "hint": "a-vorto kiel „okulojn“: -jn",
+   "definitions": {
+    "ar": "أزرق",
+    "be": "синий",
+    "ca": "blau/blava",
+    "cs": "modrá",
+    "da": "blå",
+    "de": "blau",
+    "el": "(ο,η,το) μπλε",
+    "en": "blue",
+    "es": "azul",
+    "fa": "آبی",
+    "fr": "bleu",
+    "frp": "blu",
+    "ga": "gorm",
+    "he": "כחול",
+    "hi": "blue",
+    "hr": "plava",
+    "hu": "kék",
+    "id": "biru",
+    "it": "blu",
+    "ja": "青",
+    "kk": "көк",
+    "km": "ខៀវ",
+    "ko": "푸른",
+    "ku": "آبی",
+    "lo": "blue",
+    "mg": "manga",
+    "ms": "biru",
+    "my": "blue",
+    "nl": "blauw; blauwe",
+    "pl": "niebieski",
+    "pt": "azul",
+    "ro": "bleu",
+    "ru": "синий",
+    "sk": "modrá",
+    "sl": "modra",
+    "sv": "blå",
+    "sw": "bleu",
+    "th": "สีน้ำเงิน",
+    "tok": "laso sewi",
+    "tr": "mavi",
+    "uk": "синій",
+    "ur": "نیلا",
+    "vi": "màu xanh dương",
+    "yo": "blue",
+    "zh": "蓝",
+    "zh-tw": "藍"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "koloroj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 26,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-27",
+  "type": "image",
+  "rating": 1300,
+  "content": {
+   "question": "La citrono estas ___.",
+   "bildo": "flava",
+   "answer": "flava",
+   "hint": "a-vorto post „estas“: sen -n",
+   "definitions": {
+    "ar": "أصفر",
+    "be": "жёлтый",
+    "ca": "groc/groga",
+    "cs": "žlutá",
+    "da": "gul",
+    "de": "gelb",
+    "el": "κίτρινος-η-ο",
+    "en": "yellow",
+    "es": "amarillo/a",
+    "fa": "زرد",
+    "fr": "jaune",
+    "frp": "jôno",
+    "ga": "buí",
+    "he": "צהוב",
+    "hi": "yellow",
+    "hr": "žuta",
+    "hu": "sárga",
+    "id": "kuning",
+    "it": "giallo",
+    "ja": "黄色",
+    "kk": "сары",
+    "km": "លឿង",
+    "ko": "노란",
+    "ku": "زرد",
+    "lo": "yellow",
+    "mg": "mavo",
+    "ms": "kuning",
+    "my": "yellow",
+    "nl": "geel; gele",
+    "pl": "żółty",
+    "pt": "amarelo",
+    "ro": "jaune",
+    "ru": "жёлтый",
+    "sk": "žltá",
+    "sl": "rumena",
+    "sv": "gul",
+    "sw": "jaune",
+    "th": "สีเหลือง",
+    "tok": "jelo",
+    "tr": "sarı",
+    "uk": "жовтий",
+    "ur": "پیلا/زرد",
+    "vi": "màu vàng",
+    "yo": "yellow",
+    "zh": "黄",
+    "zh-tw": "黄"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "koloroj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 27,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-28",
+  "type": "image",
+  "rating": 1320,
+  "content": {
+   "question": "Mia kato estas tute ___.",
+   "bildo": "nigra",
+   "answer": "nigra",
+   "hint": "a-vorto post „estas“: sen -n",
+   "definitions": {
+    "ar": "أسود",
+    "be": "чёрный",
+    "ca": "negre/a",
+    "cs": "černá",
+    "da": "sort",
+    "de": "schwarz",
+    "el": "μαύρος-η-ο",
+    "en": "black",
+    "es": "negro/a",
+    "fa": "سیاه; مشکی",
+    "fr": "noir",
+    "frp": "nêr",
+    "ga": "dubh",
+    "he": "שחור",
+    "hi": "black",
+    "hr": "crna",
+    "hu": "fekete",
+    "id": "hitam",
+    "it": "nero",
+    "ja": "黒",
+    "kk": "қара",
+    "km": "ខ្មៅ",
+    "ko": "검은",
+    "ku": "سیاه; مشکی",
+    "lo": "black",
+    "mg": "mainty",
+    "ms": "hitam",
+    "my": "black",
+    "nl": "zwart; zwarte",
+    "pl": "czarny",
+    "pt": "preto",
+    "ro": "noir",
+    "ru": "чёрный",
+    "sk": "čierna",
+    "sl": "črna",
+    "sv": "svart",
+    "sw": "noir",
+    "th": "สีดำ",
+    "tok": "pimeja",
+    "tr": "siyah",
+    "uk": "чорний",
+    "ur": "سیاہ/کالا",
+    "vi": "màu đen",
+    "yo": "black",
+    "zh": "黑",
+    "zh-tw": "黑"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "koloroj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 28,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-29",
+  "type": "image",
+  "rating": 1340,
+  "content": {
+   "question": "En la ĉambro estas ___ seĝoj.",
+   "bildo": "tri",
+   "answer": "tri",
+   "hint": "nombro: sen finaĵo",
+   "alternatives": [
+    "3"
+   ],
+   "definitions": {
+    "ar": "ثلاثة",
+    "be": "три",
+    "ca": "tres",
+    "cs": "tři",
+    "da": "tre",
+    "de": "drei",
+    "el": "τρείς, τρία",
+    "en": "three",
+    "es": "tres",
+    "fa": "سه",
+    "fr": "trois",
+    "frp": "três",
+    "ga": "trí",
+    "he": "שלוש",
+    "hi": "three",
+    "hr": "tri",
+    "hu": "három",
+    "id": "tiga",
+    "it": "tre",
+    "ja": "三",
+    "kk": "үш",
+    "km": "បី",
+    "ko": "셋; 삼(3)",
+    "ku": "سه",
+    "lo": "three",
+    "mg": "telo",
+    "ms": "tiga",
+    "my": "three",
+    "nl": "drie",
+    "pl": "trzy",
+    "pt": "três",
+    "ro": "trois",
+    "ru": "три",
+    "sk": "tri",
+    "sl": "tri",
+    "sv": "tre",
+    "sw": "trois",
+    "th": "สาม",
+    "tok": "tu wan",
+    "tr": "üç",
+    "uk": "три",
+    "ur": "تین",
+    "vi": "ba",
+    "yo": "three",
+    "zh": "三",
+    "zh-tw": "三"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "nombroj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 29,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-30",
+  "type": "image",
+  "rating": 1260,
+  "content": {
+   "question": "Ĉiu mano havas ___ fingrojn.",
+   "bildo": "kvin",
+   "answer": "kvin",
+   "hint": "nombro: sen finaĵo",
+   "alternatives": [
+    "5"
+   ],
+   "definitions": {
+    "ar": "خمسة",
+    "be": "пять",
+    "ca": "cinc",
+    "cs": "pět",
+    "da": "fem",
+    "de": "fünf",
+    "el": "πέντε",
+    "en": "five",
+    "es": "cinco",
+    "fa": "پنج",
+    "fr": "cinq",
+    "frp": "cinc",
+    "ga": "cúig",
+    "he": "חמש",
+    "hi": "five",
+    "hr": "pet",
+    "hu": "öt",
+    "id": "lima",
+    "it": "cinque",
+    "ja": "五",
+    "kk": "бес",
+    "km": "ប្រាំនាក់",
+    "ko": "다섯; 오(5)",
+    "ku": "پنج",
+    "lo": "five",
+    "mg": "dimy",
+    "ms": "lima",
+    "my": "five",
+    "nl": "vijf",
+    "pl": "pięć",
+    "pt": "cinco",
+    "ro": "cinq",
+    "ru": "пять",
+    "sk": "päť",
+    "sl": "pet",
+    "sv": "fem",
+    "sw": "cinq",
+    "th": "ห้า",
+    "tok": "luka (nanpa)",
+    "tr": "beş",
+    "uk": "п'ять",
+    "ur": "پانچ",
+    "vi": "năm",
+    "yo": "five",
+    "zh": "五",
+    "zh-tw": "五"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "nombroj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 30,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-31",
+  "type": "image",
+  "rating": 1280,
+  "content": {
+   "question": "Ni veturas al la maro per ___.",
+   "bildo": "aŭto",
+   "answer": "aŭto",
+   "hint": "post prepozicio: sen -n",
+   "alternatives": [
+    "la aŭto",
+    "aŭtomobilo",
+    "la aŭtomobilo"
+   ],
+   "definitions": {
+    "ar": "سيارة",
+    "be": "машина; автомобиль",
+    "ca": "cotxe",
+    "cs": "auto",
+    "da": "bil",
+    "de": "Auto",
+    "el": "αυτοκίνητο",
+    "en": "car",
+    "es": "coche",
+    "fa": "خودرو",
+    "fr": "voiture",
+    "frp": "voiture",
+    "ga": "carr",
+    "he": "מכונית",
+    "hi": "car",
+    "hr": "auto",
+    "hu": "autó",
+    "id": "mobil",
+    "it": "automobile",
+    "ja": "車",
+    "kk": "car",
+    "km": "ឡាន",
+    "ko": "자동차",
+    "ku": "خودرو",
+    "lo": "car",
+    "mg": "fiara",
+    "ms": "kereta",
+    "my": "car",
+    "nl": "auto",
+    "pl": "samochód",
+    "pt": "carro",
+    "ro": "voiture",
+    "ru": "машина; автомобиль",
+    "sk": "auto",
+    "sl": "avto",
+    "sv": "bil",
+    "sw": "voiture",
+    "th": "รถ",
+    "tok": "car",
+    "tr": "araba",
+    "uk": "автомобіль",
+    "ur": "کار",
+    "vi": "xe hơi",
+    "yo": "car",
+    "zh": "汽车",
+    "zh-tw": "汽車"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 31,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-32",
+  "type": "image",
+  "rating": 1300,
+  "content": {
+   "question": "Mi vojaĝas al Berlino per ___.",
+   "bildo": "trajno",
+   "answer": "trajno",
+   "hint": "post prepozicio: sen -n",
+   "alternatives": [
+    "la trajno"
+   ],
+   "definitions": {
+    "en": "train"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 32,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-33",
+  "type": "image",
+  "rating": 1320,
+  "content": {
+   "question": "La kato dormas sur la ___.",
+   "bildo": "lito",
+   "answer": "lito",
+   "hint": "loko: sen -n",
+   "definitions": {
+    "en": "bed"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 33,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-frazoj-a2-34",
+  "type": "image",
+  "rating": 1340,
+  "content": {
+   "question": "De la planko la kato saltas sur la ___.",
+   "bildo": "seĝo",
+   "answer": "seĝon",
+   "hint": "direkto: -n",
+   "definitions": {
+    "en": "chair"
+   }
+  },
+  "tags": [
+   "bildo",
+   "gramatiko",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-frazoj-a2",
+  "series_order": 34,
+  "series_label": "Bildoj en frazoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-01",
+  "type": "image",
+  "rating": 1280,
+  "content": {
+   "question": "Ĝi estas besto. Ĝi diras „miaŭ“ kaj ŝatas lakton.",
+   "options": [
+    "hundo",
+    "kato",
+    "muso",
+    "birdo"
+   ],
+   "correct_index": 1,
+   "answer": "kato",
+   "definitions": {
+    "en": "cat"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 1,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-02",
+  "type": "image",
+  "rating": 1300,
+  "content": {
+   "question": "Ĝi estas granda griza besto kun tre longa nazo.",
+   "options": [
+    "urso",
+    "elefanto",
+    "ĉevalo",
+    "porko"
+   ],
+   "correct_index": 1,
+   "answer": "elefanto",
+   "definitions": {
+    "en": "elephant"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 2,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-03",
+  "type": "image",
+  "rating": 1320,
+  "content": {
+   "question": "Ĝi estas flava kaj longa frukto. Simioj ŝatas ĝin.",
+   "options": [
+    "citrono",
+    "pomo",
+    "frago",
+    "banano"
+   ],
+   "correct_index": 3,
+   "answer": "banano",
+   "definitions": {
+    "en": "banana"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 3,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-04",
+  "type": "image",
+  "rating": 1340,
+  "content": {
+   "question": "Per ĝi oni malfermas kaj ŝlosas pordon.",
+   "options": [
+    "kulero",
+    "ŝlosilo",
+    "krajono",
+    "telefono"
+   ],
+   "correct_index": 1,
+   "answer": "ŝlosilo",
+   "definitions": {
+    "en": "key"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 4,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-05",
+  "type": "image",
+  "rating": 1260,
+  "content": {
+   "question": "Ĝi estas blanka kaj falas el la ĉielo, kiam estas tre malvarme.",
+   "options": [
+    "pluvo",
+    "suno",
+    "neĝo",
+    "stelo"
+   ],
+   "correct_index": 2,
+   "answer": "neĝo",
+   "definitions": {
+    "en": "snow"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 5,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-06",
+  "type": "image",
+  "rating": 1280,
+  "content": {
+   "question": "Per ĝi oni manĝas supon.",
+   "options": [
+    "kulero",
+    "tranĉilo",
+    "krajono",
+    "ŝlosilo"
+   ],
+   "correct_index": 0,
+   "answer": "kulero",
+   "definitions": {
+    "en": "spoon"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 6,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-07",
+  "type": "image",
+  "rating": 1300,
+  "content": {
+   "question": "Ĝi havas du radojn, kaj oni veturas per ĝi sen motoro.",
+   "options": [
+    "aŭto",
+    "buso",
+    "trajno",
+    "biciklo"
+   ],
+   "correct_index": 3,
+   "answer": "biciklo",
+   "definitions": {
+    "en": "bicycle"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 7,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-08",
+  "type": "image",
+  "rating": 1320,
+  "content": {
+   "question": "Ĝi flugas alte en la ĉielo kaj portas homojn al aliaj landoj.",
+   "options": [
+    "aviadilo",
+    "ŝipo",
+    "trajno",
+    "buso"
+   ],
+   "correct_index": 0,
+   "answer": "aviadilo",
+   "definitions": {
+    "en": "aeroplane"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 8,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-09",
+  "type": "image",
+  "rating": 1340,
+  "content": {
+   "question": "Ĝi brilas nokte en la ĉielo. Foje ĝi estas ronda, foje ne.",
+   "options": [
+    "suno",
+    "fajro",
+    "luno",
+    "nubo"
+   ],
+   "correct_index": 2,
+   "answer": "luno",
+   "definitions": {
+    "en": "moon"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 9,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-10",
+  "type": "image",
+  "rating": 1260,
+  "content": {
+   "question": "Per ĝi oni aŭdas.",
+   "options": [
+    "orelo",
+    "okulo",
+    "nazo",
+    "buŝo"
+   ],
+   "correct_index": 0,
+   "answer": "orelo",
+   "definitions": {
+    "ar": "إذن",
+    "be": "ухо",
+    "ca": "orella",
+    "cs": "ucho",
+    "da": "øre",
+    "de": "Ohr",
+    "el": "αφτί",
+    "en": "ear",
+    "es": "oreja",
+    "fa": "گوش",
+    "fr": "oreille",
+    "frp": "oreille",
+    "ga": "cluas",
+    "he": "אוזן",
+    "hi": "ear",
+    "hr": "uho",
+    "hu": "fül",
+    "id": "telinga, kuping",
+    "it": "orecchio",
+    "ja": "耳",
+    "kk": "құлақ",
+    "km": "ear",
+    "ko": "귀",
+    "ku": "گوش",
+    "lo": "ear",
+    "mg": "sofina",
+    "ms": "telinga",
+    "my": "ear",
+    "nl": "oor",
+    "pl": "ucho",
+    "pt": "orelha",
+    "ro": "oreille",
+    "ru": "ухо",
+    "sk": "ucho",
+    "sl": "uho",
+    "sv": "öra",
+    "sw": "oreille",
+    "th": "หู",
+    "tok": "ear",
+    "tr": "kulak",
+    "uk": "вухо",
+    "ur": "کان",
+    "vi": "tai",
+    "yo": "ear",
+    "zh": "耳朵",
+    "zh-tw": "耳朵"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "korpo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 10,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-11",
+  "type": "image",
+  "rating": 1280,
+  "content": {
+   "question": "Ĝi estas tre varma kaj donas lumon. Ne tuŝu ĝin!",
+   "options": [
+    "fajro",
+    "ŝtono",
+    "arbo",
+    "monto"
+   ],
+   "correct_index": 0,
+   "answer": "fajro",
+   "definitions": {
+    "en": "fire"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "naturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 11,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-12",
+  "type": "image",
+  "rating": 1300,
+  "content": {
+   "question": "Ĝi kreskas en la tero kaj estas oranĝkolora. Kunikloj ŝatas ĝin.",
+   "options": [
+    "tomato",
+    "karoto",
+    "terpomo",
+    "pomo"
+   ],
+   "correct_index": 1,
+   "answer": "karoto",
+   "definitions": {
+    "en": "carrot"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 12,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-13",
+  "type": "image",
+  "rating": 1320,
+  "content": {
+   "question": "En ĝi oni dormas nokte.",
+   "options": [
+    "lito",
+    "seĝo",
+    "fenestro",
+    "pordo"
+   ],
+   "correct_index": 0,
+   "answer": "lito",
+   "definitions": {
+    "en": "bed"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 13,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-14",
+  "type": "image",
+  "rating": 1340,
+  "content": {
+   "question": "Ĝi estas malgranda, flava kaj nigra besto, kiu faras mielon.",
+   "options": [
+    "abelo",
+    "papilio",
+    "rano",
+    "muso"
+   ],
+   "correct_index": 0,
+   "answer": "abelo",
+   "definitions": {
+    "en": "bee"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 14,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-15",
+  "type": "image",
+  "rating": 1260,
+  "content": {
+   "question": "Ĝi vivas en la akvo kaj ne havas krurojn.",
+   "options": [
+    "testudo",
+    "fiŝo",
+    "rano",
+    "kato"
+   ],
+   "correct_index": 1,
+   "answer": "fiŝo",
+   "definitions": {
+    "en": "fish"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "bestoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 15,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-16",
+  "type": "image",
+  "rating": 1280,
+  "content": {
+   "question": "Oni portas ĝin sur la kapo.",
+   "options": [
+    "ŝuo",
+    "ĉemizo",
+    "robo",
+    "ĉapelo"
+   ],
+   "correct_index": 3,
+   "answer": "ĉapelo",
+   "definitions": {
+    "en": "hat"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 16,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-17",
+  "type": "image",
+  "rating": 1300,
+  "content": {
+   "question": "Ĝi estas blanka trinkaĵo, kaj ĝi venas de bovino.",
+   "options": [
+    "lakto",
+    "pano",
+    "pomo",
+    "ovo"
+   ],
+   "correct_index": 0,
+   "answer": "lakto",
+   "definitions": {
+    "ar": "حليب",
+    "be": "молоко",
+    "ca": "llet",
+    "cs": "mléko",
+    "da": "mælk",
+    "de": "Milch",
+    "el": "γάλα",
+    "en": "milk",
+    "es": "leche",
+    "fa": "شیر",
+    "fr": "lait",
+    "frp": "lait",
+    "ga": "bainne",
+    "he": "חלב",
+    "hi": "milk",
+    "hr": "mlijeko",
+    "hu": "tej",
+    "id": "susu",
+    "it": "latte",
+    "ja": "ミルク",
+    "kk": "milk",
+    "km": "milk",
+    "ko": "우유",
+    "ku": "شیر",
+    "lo": "milk",
+    "mg": "ronono",
+    "ms": "susu",
+    "my": "milk",
+    "nl": "melk",
+    "pl": "mleko",
+    "pt": "leite",
+    "ro": "lait",
+    "ru": "молоко",
+    "sk": "mlieko",
+    "sl": "mleko",
+    "sv": "mjölk",
+    "sw": "lait",
+    "th": "นำ้นม",
+    "tok": "milk",
+    "tr": "süt",
+    "uk": "молоко",
+    "ur": "دودھ",
+    "vi": "sữa",
+    "yo": "milk",
+    "zh": "牛奶",
+    "zh-tw": "牛奶"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "mangxajxoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 17,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-18",
+  "type": "image",
+  "rating": 1320,
+  "content": {
+   "question": "Ĝi estas la koloro de la ĉielo, kiam la vetero estas bela.",
+   "options": [
+    "blua",
+    "ruĝa",
+    "verda",
+    "nigra"
+   ],
+   "correct_index": 0,
+   "answer": "blua",
+   "definitions": {
+    "ar": "أزرق",
+    "be": "синий",
+    "ca": "blau/blava",
+    "cs": "modrá",
+    "da": "blå",
+    "de": "blau",
+    "el": "(ο,η,το) μπλε",
+    "en": "blue",
+    "es": "azul",
+    "fa": "آبی",
+    "fr": "bleu",
+    "frp": "blu",
+    "ga": "gorm",
+    "he": "כחול",
+    "hi": "blue",
+    "hr": "plava",
+    "hu": "kék",
+    "id": "biru",
+    "it": "blu",
+    "ja": "青",
+    "kk": "көк",
+    "km": "ខៀវ",
+    "ko": "푸른",
+    "ku": "آبی",
+    "lo": "blue",
+    "mg": "manga",
+    "ms": "biru",
+    "my": "blue",
+    "nl": "blauw; blauwe",
+    "pl": "niebieski",
+    "pt": "azul",
+    "ro": "bleu",
+    "ru": "синий",
+    "sk": "modrá",
+    "sl": "modra",
+    "sv": "blå",
+    "sw": "bleu",
+    "th": "สีน้ำเงิน",
+    "tok": "laso sewi",
+    "tr": "mavi",
+    "uk": "синій",
+    "ur": "نیلا",
+    "vi": "màu xanh dương",
+    "yo": "blue",
+    "zh": "蓝",
+    "zh-tw": "藍"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "koloroj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 18,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-19",
+  "type": "image",
+  "rating": 1340,
+  "content": {
+   "question": "Oni tenas ĝin super la kapo, kiam pluvas, por resti seka.",
+   "options": [
+    "libro",
+    "pilko",
+    "kulero",
+    "ombrelo"
+   ],
+   "correct_index": 3,
+   "answer": "ombrelo",
+   "definitions": {
+    "en": "umbrella"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 19,
+  "series_label": "Bildoj: enigmoj (A2)"
+ },
+ {
+  "slug": "bildoj-enigmoj-a2-20",
+  "type": "image",
+  "rating": 1260,
+  "content": {
+   "question": "Ĝi montras, kioma horo estas.",
+   "options": [
+    "libro",
+    "seĝo",
+    "horloĝo",
+    "pilko"
+   ],
+   "correct_index": 2,
+   "answer": "horloĝo",
+   "definitions": {
+    "en": "clock"
+   }
+  },
+  "tags": [
+   "bildo",
+   "enigmo",
+   "kompreno",
+   "objektoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "bildoj-enigmoj-a2",
+  "series_order": 20,
+  "series_label": "Bildoj: enigmoj (A2)"
+ }
+]

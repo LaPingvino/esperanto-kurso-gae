@@ -290,6 +290,8 @@ body.on-stage { background: var(--paper); }
   box-shadow: 0 var(--tile-lift) 0 var(--edge);
   cursor: pointer; width: 100%;
 }
+.tile.pic { padding: var(--space-3); }
+.tile.pic img { width: 6rem; height: 6rem; object-fit: contain; margin: 0; }
 .tile small { display: block; font: 400 var(--text-sm)/1.2 var(--font-ui); color: var(--ink-muted); }
 .tile input[type="radio"] { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
 .tile:has(input:focus-visible) { outline: var(--focus-width) solid var(--accent-fill); outline-offset: 3px; }

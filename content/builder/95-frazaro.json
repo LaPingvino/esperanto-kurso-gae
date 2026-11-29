@@ -1,0 +1,1626 @@
+[
+ {
+  "slug": "frazaro-salutoj",
+  "type": "reading",
+  "rating": 1050,
+  "content": {
+   "title": "Saluti kaj konatiĝi",
+   "text": "— Saluton! Mi estas Ana. Kiel vi nomiĝas?\n— Saluton, Ana! Mi nomiĝas Petro.\n— Kiel vi fartas, Petro?\n— Bone, dankon. Kaj vi?\n— Ankaŭ bone. De kie vi venas?\n— Mi venas el Brazilo. Kaj vi?\n— Mi venas el Pollando. Mi ĝojas konatiĝi kun vi!\n— Ankaŭ mi! Ĝis revido!\n— Ĝis!\n\nMatene oni diras: „Bonan matenon!“ Tage: „Bonan tagon!“ Vespere: „Bonan vesperon!“ Kaj antaŭ la dormo: „Bonan nokton!“ Al gasto oni diras: „Bonvenon!“"
+  },
+  "tags": [
+   "legado",
+   "frazaro",
+   "dialogo",
+   "salutoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro",
+  "series_order": 1,
+  "series_label": "Frazaro: ĉiutagaj frazoj (A1–A2)"
+ },
+ {
+  "slug": "frazaro-salutoj-ekz-01",
+  "type": "phrasebook",
+  "rating": 1080,
+  "content": {
+   "question": "Estas la oka matene. Vi renkontas vian najbaron. Kion vi diras?",
+   "options": [
+    "Bonan nokton!",
+    "Ĝis revido!",
+    "Bonan matenon!",
+    "Bonan apetiton!"
+   ],
+   "correct_index": 2,
+   "answer": "Bonan matenon!"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "salutoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-salutoj-ekz",
+  "series_order": 1,
+  "series_label": "Frazoj: Saluti kaj konatiĝi",
+  "series_parent": "frazaro-salutoj"
+ },
+ {
+  "slug": "frazaro-salutoj-ekz-02",
+  "type": "phrasebook",
+  "rating": 1100,
+  "content": {
+   "question": "Estas malfrue, kaj via infano iras en la liton. Kion vi diras?",
+   "options": [
+    "Bonan nokton!",
+    "Bonan matenon!",
+    "Saluton!",
+    "Bonvenon!"
+   ],
+   "correct_index": 0,
+   "answer": "Bonan nokton!"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "salutoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-salutoj-ekz",
+  "series_order": 2,
+  "series_label": "Frazoj: Saluti kaj konatiĝi",
+  "series_parent": "frazaro-salutoj"
+ },
+ {
+  "slug": "frazaro-salutoj-ekz-03",
+  "type": "phrasebook",
+  "rating": 1120,
+  "content": {
+   "question": "Vi volas scii la nomon de nova amiko. Kion vi demandas?",
+   "options": [
+    "Kiel vi fartas?",
+    "Kiel vi nomiĝas?",
+    "Kiom ĝi kostas?",
+    "Kioma horo estas?"
+   ],
+   "correct_index": 1,
+   "answer": "Kiel vi nomiĝas?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "salutoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-salutoj-ekz",
+  "series_order": 3,
+  "series_label": "Frazoj: Saluti kaj konatiĝi",
+  "series_parent": "frazaro-salutoj"
+ },
+ {
+  "slug": "frazaro-salutoj-ekz-04",
+  "type": "phrasebook",
+  "rating": 1140,
+  "content": {
+   "question": "Iu demandas vin: „Kiel vi fartas?“ Vi fartas bone. Kion vi respondas?",
+   "options": [
+    "Mi nomiĝas Petro.",
+    "Mi venas el Brazilo.",
+    "Bone, dankon. Kaj vi?",
+    "Ne dankinde."
+   ],
+   "correct_index": 2,
+   "answer": "Bone, dankon. Kaj vi?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "salutoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-salutoj-ekz",
+  "series_order": 4,
+  "series_label": "Frazoj: Saluti kaj konatiĝi",
+  "series_parent": "frazaro-salutoj"
+ },
+ {
+  "slug": "frazaro-salutoj-ekz-05",
+  "type": "phrasebook",
+  "rating": 1060,
+  "content": {
+   "question": "Vi foriras de amiko. Kion vi diras?",
+   "options": [
+    "Bonan matenon!",
+    "Ĝis revido!",
+    "Bonvenon!",
+    "Kiel vi nomiĝas?"
+   ],
+   "correct_index": 1,
+   "answer": "Ĝis revido!"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "salutoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-salutoj-ekz",
+  "series_order": 5,
+  "series_label": "Frazoj: Saluti kaj konatiĝi",
+  "series_parent": "frazaro-salutoj"
+ },
+ {
+  "slug": "frazaro-salutoj-ekz-06",
+  "type": "phrasebook",
+  "rating": 1080,
+  "content": {
+   "question": "Vi volas scii, el kiu lando venas nova konato. Kion vi demandas?",
+   "options": [
+    "De kie vi venas?",
+    "Kien vi iras?",
+    "Kiam vi venos?",
+    "Kiel vi fartas?"
+   ],
+   "correct_index": 0,
+   "answer": "De kie vi venas?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "salutoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-salutoj-ekz",
+  "series_order": 6,
+  "series_label": "Frazoj: Saluti kaj konatiĝi",
+  "series_parent": "frazaro-salutoj"
+ },
+ {
+  "slug": "frazaro-salutoj-ekz-07",
+  "type": "phrasebook",
+  "rating": 1100,
+  "content": {
+   "question": "Gasto venas en vian hejmon la unuan fojon. Kion vi diras?",
+   "options": [
+    "Bonvenon!",
+    "Ĝis revido!",
+    "Bonan nokton!",
+    "Pardonu!"
+   ],
+   "correct_index": 0,
+   "answer": "Bonvenon!"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "salutoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-salutoj-ekz",
+  "series_order": 7,
+  "series_label": "Frazoj: Saluti kaj konatiĝi",
+  "series_parent": "frazaro-salutoj"
+ },
+ {
+  "slug": "frazaro-salutoj-ekz-08",
+  "type": "phrasebook",
+  "rating": 1120,
+  "content": {
+   "question": "Vi ĵus konatiĝis kun nova homo, kaj vi estas kontenta. Kion vi diras?",
+   "options": [
+    "Mi ĝojas konatiĝi kun vi!",
+    "Mi bedaŭras.",
+    "Mi ne komprenas.",
+    "Ne dankinde."
+   ],
+   "correct_index": 0,
+   "answer": "Mi ĝojas konatiĝi kun vi!"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "salutoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-salutoj-ekz",
+  "series_order": 8,
+  "series_label": "Frazoj: Saluti kaj konatiĝi",
+  "series_parent": "frazaro-salutoj"
+ },
+ {
+  "slug": "frazaro-gxentilaj-vortoj",
+  "type": "reading",
+  "rating": 1050,
+  "content": {
+   "title": "Ĝentilaj vortoj",
+   "text": "Ĝentilaj vortoj helpas ĉiutage.\n\nKiam oni petas ion, oni diras „bonvolu“: „Bonvolu doni al mi la salon.“\n\nKiam oni ricevas ion, oni diras „dankon“: „Dankon!“ aŭ „Koran dankon!“ La alia respondas: „Ne dankinde.“\n\nKiam oni faris eraron, oni diras „pardonu“: „Pardonu, mi ne intencis tion.“ La alia respondas: „Ne gravas.“\n\nKiam oni ne komprenas, oni diras: „Mi ne komprenas. Bonvolu ripeti.“ aŭ „Bonvolu paroli pli malrapide.“\n\nKiam iu komencas manĝi, oni diras: „Bonan apetiton!“ Kaj kiam iu havas naskiĝtagon: „Feliĉan naskiĝtagon!“"
+  },
+  "tags": [
+   "legado",
+   "frazaro",
+   "dialogo",
+   "ĝentileco"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro",
+  "series_order": 2,
+  "series_label": "Frazaro: ĉiutagaj frazoj (A1–A2)"
+ },
+ {
+  "slug": "frazaro-gxentilaj-vortoj-ekz-01",
+  "type": "phrasebook",
+  "rating": 1080,
+  "content": {
+   "question": "Vi volas, ke iu donu al vi la salon. Kion vi diras?",
+   "options": [
+    "Dankon pro la salo.",
+    "Bonvolu doni al mi la salon.",
+    "Ne dankinde.",
+    "Bonan apetiton!"
+   ],
+   "correct_index": 1,
+   "answer": "Bonvolu doni al mi la salon."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "ĝentileco"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-gxentilaj-vortoj-ekz",
+  "series_order": 1,
+  "series_label": "Frazoj: Ĝentilaj vortoj",
+  "series_parent": "frazaro-gxentilaj-vortoj"
+ },
+ {
+  "slug": "frazaro-gxentilaj-vortoj-ekz-02",
+  "type": "phrasebook",
+  "rating": 1100,
+  "content": {
+   "question": "Amiko donas al vi donacon. Kion vi diras?",
+   "options": [
+    "Ne dankinde.",
+    "Koran dankon!",
+    "Pardonu!",
+    "Bonan nokton!"
+   ],
+   "correct_index": 1,
+   "answer": "Koran dankon!"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "ĝentileco"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-gxentilaj-vortoj-ekz",
+  "series_order": 2,
+  "series_label": "Frazoj: Ĝentilaj vortoj",
+  "series_parent": "frazaro-gxentilaj-vortoj"
+ },
+ {
+  "slug": "frazaro-gxentilaj-vortoj-ekz-03",
+  "type": "phrasebook",
+  "rating": 1120,
+  "content": {
+   "question": "Iu diras al vi: „Dankon!“ Kion vi respondas?",
+   "options": [
+    "Ne dankinde.",
+    "Bonan nokton!",
+    "Pardonu!",
+    "Mi ne komprenas."
+   ],
+   "correct_index": 0,
+   "answer": "Ne dankinde."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "ĝentileco"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-gxentilaj-vortoj-ekz",
+  "series_order": 3,
+  "series_label": "Frazoj: Ĝentilaj vortoj",
+  "series_parent": "frazaro-gxentilaj-vortoj"
+ },
+ {
+  "slug": "frazaro-gxentilaj-vortoj-ekz-04",
+  "type": "phrasebook",
+  "rating": 1140,
+  "content": {
+   "question": "En la buso vi hazarde puŝis homon. Kion vi diras?",
+   "options": [
+    "Dankon!",
+    "Bonvenon!",
+    "Bonan apetiton!",
+    "Pardonu!"
+   ],
+   "correct_index": 3,
+   "answer": "Pardonu!"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "ĝentileco"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-gxentilaj-vortoj-ekz",
+  "series_order": 4,
+  "series_label": "Frazoj: Ĝentilaj vortoj",
+  "series_parent": "frazaro-gxentilaj-vortoj"
+ },
+ {
+  "slug": "frazaro-gxentilaj-vortoj-ekz-05",
+  "type": "phrasebook",
+  "rating": 1060,
+  "content": {
+   "question": "Iu parolas tro rapide, kaj vi ne komprenas. Kion vi diras?",
+   "options": [
+    "Bonvolu paroli pli malrapide.",
+    "Bonvolu paroli pli rapide.",
+    "Dankon, mi komprenas.",
+    "Ne gravas."
+   ],
+   "correct_index": 0,
+   "answer": "Bonvolu paroli pli malrapide."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "ĝentileco"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-gxentilaj-vortoj-ekz",
+  "series_order": 5,
+  "series_label": "Frazoj: Ĝentilaj vortoj",
+  "series_parent": "frazaro-gxentilaj-vortoj"
+ },
+ {
+  "slug": "frazaro-gxentilaj-vortoj-ekz-06",
+  "type": "phrasebook",
+  "rating": 1080,
+  "content": {
+   "question": "Via amiko komencas manĝi. Kion vi diras?",
+   "options": [
+    "Feliĉan naskiĝtagon!",
+    "Bonan apetiton!",
+    "Bonan vojaĝon!",
+    "Pardonu!"
+   ],
+   "correct_index": 1,
+   "answer": "Bonan apetiton!"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "ĝentileco"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-gxentilaj-vortoj-ekz",
+  "series_order": 6,
+  "series_label": "Frazoj: Ĝentilaj vortoj",
+  "series_parent": "frazaro-gxentilaj-vortoj"
+ },
+ {
+  "slug": "frazaro-gxentilaj-vortoj-ekz-07",
+  "type": "phrasebook",
+  "rating": 1100,
+  "content": {
+   "question": "Iu pardonpetas al vi, sed la afero estas malgranda. Kion vi respondas?",
+   "options": [
+    "Ne dankinde.",
+    "Bonvenon!",
+    "Ne gravas.",
+    "Bonan apetiton!"
+   ],
+   "correct_index": 2,
+   "answer": "Ne gravas."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "ĝentileco"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-gxentilaj-vortoj-ekz",
+  "series_order": 7,
+  "series_label": "Frazoj: Ĝentilaj vortoj",
+  "series_parent": "frazaro-gxentilaj-vortoj"
+ },
+ {
+  "slug": "frazaro-gxentilaj-vortoj-ekz-08",
+  "type": "phrasebook",
+  "rating": 1120,
+  "content": {
+   "question": "Hodiaŭ via fratino havas naskiĝtagon. Kion vi diras al ŝi?",
+   "options": [
+    "Bonan apetiton!",
+    "Feliĉan naskiĝtagon!",
+    "Ne gravas.",
+    "Ĝis revido!"
+   ],
+   "correct_index": 1,
+   "answer": "Feliĉan naskiĝtagon!"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "ĝentileco"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-gxentilaj-vortoj-ekz",
+  "series_order": 8,
+  "series_label": "Frazoj: Ĝentilaj vortoj",
+  "series_parent": "frazaro-gxentilaj-vortoj"
+ },
+ {
+  "slug": "frazaro-gxentilaj-vortoj-ekz-09",
+  "type": "phrasebook",
+  "rating": 1140,
+  "content": {
+   "question": "Vi ne aŭdis, kion la instruisto diris. Kion vi diras?",
+   "options": [
+    "Bonvolu ripeti.",
+    "Dankon, mi aŭdis.",
+    "Ne dankinde.",
+    "Bonan tagon!"
+   ],
+   "correct_index": 0,
+   "answer": "Bonvolu ripeti."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "ĝentileco"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-gxentilaj-vortoj-ekz",
+  "series_order": 9,
+  "series_label": "Frazoj: Ĝentilaj vortoj",
+  "series_parent": "frazaro-gxentilaj-vortoj"
+ },
+ {
+  "slug": "frazaro-vendejo",
+  "type": "reading",
+  "rating": 1050,
+  "content": {
+   "title": "En la vendejo",
+   "text": "— Bonan tagon! Kion vi deziras?\n— Bonan tagon! Kilogramon da pomoj, mi petas.\n— Jen. Ĉu ankoraŭ ion?\n— Jes, du panojn. Kiom kostas ĉio?\n— Kvin eŭrojn, mi petas.\n— Ĉu mi povas pagi per karto?\n— Kompreneble.\n— Ĉu vi havas sakon por mi?\n— Jes, jen.\n— Dankon. Ĝis revido!\n— Ĝis revido!"
+  },
+  "tags": [
+   "legado",
+   "frazaro",
+   "dialogo",
+   "aĉetado"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro",
+  "series_order": 3,
+  "series_label": "Frazaro: ĉiutagaj frazoj (A1–A2)"
+ },
+ {
+  "slug": "frazaro-vendejo-ekz-01",
+  "type": "phrasebook",
+  "rating": 1080,
+  "content": {
+   "question": "Vi volas scii la prezon. Kion vi demandas?",
+   "options": [
+    "Kioma horo estas?",
+    "Kie estas la stacidomo?",
+    "Kiom kostas tio?",
+    "Kiel vi fartas?"
+   ],
+   "correct_index": 2,
+   "answer": "Kiom kostas tio?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "aĉetado"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vendejo-ekz",
+  "series_order": 1,
+  "series_label": "Frazoj: En la vendejo",
+  "series_parent": "frazaro-vendejo"
+ },
+ {
+  "slug": "frazaro-vendejo-ekz-02",
+  "type": "phrasebook",
+  "rating": 1100,
+  "content": {
+   "question": "La vendisto demandas: „Kion vi deziras?“ Vi volas pomojn. Kion vi respondas?",
+   "options": [
+    "Mi ne ŝatas pomojn.",
+    "Mi jam havas pomojn.",
+    "Kilogramon da pomoj, mi petas.",
+    "Pomoj estas ruĝaj."
+   ],
+   "correct_index": 2,
+   "answer": "Kilogramon da pomoj, mi petas."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "aĉetado"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vendejo-ekz",
+  "series_order": 2,
+  "series_label": "Frazoj: En la vendejo",
+  "series_parent": "frazaro-vendejo"
+ },
+ {
+  "slug": "frazaro-vendejo-ekz-03",
+  "type": "phrasebook",
+  "rating": 1120,
+  "content": {
+   "question": "Vi ne havas monon en la poŝo, nur bankkarton. Kion vi demandas?",
+   "options": [
+    "Ĉu vi havas sakon?",
+    "Ĉu mi povas pagi per karto?",
+    "Kiom kostas la karto?",
+    "Kie estas la necesejo?"
+   ],
+   "correct_index": 1,
+   "answer": "Ĉu mi povas pagi per karto?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "aĉetado"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vendejo-ekz",
+  "series_order": 3,
+  "series_label": "Frazoj: En la vendejo",
+  "series_parent": "frazaro-vendejo"
+ },
+ {
+  "slug": "frazaro-vendejo-ekz-04",
+  "type": "phrasebook",
+  "rating": 1140,
+  "content": {
+   "question": "Vi bezonas sakon por viaj aĉetoj. Kion vi demandas?",
+   "options": [
+    "Ĉu vi havas tempon por mi?",
+    "Ĉu vi havas sakon por mi?",
+    "Ĉu vi parolas Esperanton?",
+    "Ĉu tio estas via sako?"
+   ],
+   "correct_index": 1,
+   "answer": "Ĉu vi havas sakon por mi?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "aĉetado"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vendejo-ekz",
+  "series_order": 4,
+  "series_label": "Frazoj: En la vendejo",
+  "series_parent": "frazaro-vendejo"
+ },
+ {
+  "slug": "frazaro-vendejo-ekz-05",
+  "type": "phrasebook",
+  "rating": 1060,
+  "content": {
+   "question": "La vendisto demandas: „Ĉu ankoraŭ ion?“ Vi volas nenion plu. Kion vi respondas?",
+   "options": [
+    "Jes, du panojn.",
+    "Bonan apetiton!",
+    "Mi ne komprenas.",
+    "Ne, dankon. Tio estas ĉio."
+   ],
+   "correct_index": 3,
+   "answer": "Ne, dankon. Tio estas ĉio."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "aĉetado"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vendejo-ekz",
+  "series_order": 5,
+  "series_label": "Frazoj: En la vendejo",
+  "series_parent": "frazaro-vendejo"
+ },
+ {
+  "slug": "frazaro-vendejo-ekz-06",
+  "type": "phrasebook",
+  "rating": 1080,
+  "content": {
+   "question": "La ĉemizo estas tro granda por vi. Kion vi demandas?",
+   "options": [
+    "Ĉu vi havas pli malgrandan?",
+    "Ĉu vi havas pli grandan?",
+    "Ĉu ĝi estas blua?",
+    "Kiom kostas la pano?"
+   ],
+   "correct_index": 0,
+   "answer": "Ĉu vi havas pli malgrandan?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "aĉetado"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vendejo-ekz",
+  "series_order": 6,
+  "series_label": "Frazoj: En la vendejo",
+  "series_parent": "frazaro-vendejo"
+ },
+ {
+  "slug": "frazaro-vendejo-ekz-07",
+  "type": "phrasebook",
+  "rating": 1100,
+  "content": {
+   "question": "La prezo estas tro alta por vi. Kion vi diras?",
+   "options": [
+    "Tio estas tro multekosta.",
+    "Tio estas tre malmultekosta.",
+    "Mi prenos du.",
+    "Bonvolu doni pli."
+   ],
+   "correct_index": 0,
+   "answer": "Tio estas tro multekosta."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "aĉetado"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vendejo-ekz",
+  "series_order": 7,
+  "series_label": "Frazoj: En la vendejo",
+  "series_parent": "frazaro-vendejo"
+ },
+ {
+  "slug": "frazaro-vendejo-ekz-08",
+  "type": "phrasebook",
+  "rating": 1120,
+  "content": {
+   "question": "Vi serĉas lakton, sed ne trovas ĝin. Kion vi demandas?",
+   "options": [
+    "Kiom kostas la pomoj?",
+    "Kiu trinkis la lakton?",
+    "Ĉu vi ŝatas lakton?",
+    "Kie estas la lakto?"
+   ],
+   "correct_index": 3,
+   "answer": "Kie estas la lakto?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "aĉetado"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vendejo-ekz",
+  "series_order": 8,
+  "series_label": "Frazoj: En la vendejo",
+  "series_parent": "frazaro-vendejo"
+ },
+ {
+  "slug": "frazaro-kafejo",
+  "type": "reading",
+  "rating": 1050,
+  "content": {
+   "title": "En la kafejo",
+   "text": "— Bonan vesperon! Ĉu ĉi tiu tablo estas libera?\n— Jes, bonvolu sidiĝi. Jen la menuo.\n— Dankon. Kafon kun lakto, mi petas.\n— Kaj por vi, sinjorino?\n— Teon sen sukero, mi petas. Kaj ĉu vi havas ion sen viando?\n— Jes, ni havas bonan legoman supon.\n— Bone, unu supon, mi petas.\n\nPoste:\n— La kalkulon, mi petas.\n— Jen. Entute dek du eŭroj.\n— Jen dek kvin. La resto estas por vi.\n— Koran dankon!"
+  },
+  "tags": [
+   "legado",
+   "frazaro",
+   "dialogo",
+   "kafejo",
+   "manĝaĵoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro",
+  "series_order": 4,
+  "series_label": "Frazaro: ĉiutagaj frazoj (A1–A2)"
+ },
+ {
+  "slug": "frazaro-kafejo-ekz-01",
+  "type": "phrasebook",
+  "rating": 1080,
+  "content": {
+   "question": "Vi eniras kafejon kaj vidas malplenan tablon. Kion vi demandas la kelneron?",
+   "options": [
+    "Ĉu ĉi tiu tablo estas libera?",
+    "Kie mi povas aĉeti bileton?",
+    "Kiom kostas la tablo?",
+    "Ĉu vi havas sakon?"
+   ],
+   "correct_index": 0,
+   "answer": "Ĉu ĉi tiu tablo estas libera?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "kafejo",
+   "manĝaĵoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-kafejo-ekz",
+  "series_order": 1,
+  "series_label": "Frazoj: En la kafejo",
+  "series_parent": "frazaro-kafejo"
+ },
+ {
+  "slug": "frazaro-kafejo-ekz-02",
+  "type": "phrasebook",
+  "rating": 1100,
+  "content": {
+   "question": "Vi volas trinki kafon kun lakto. Kion vi diras al la kelnero?",
+   "options": [
+    "Kafon sen lakto, mi petas.",
+    "Mi ne trinkas kafon.",
+    "Kafon kun lakto, mi petas.",
+    "La kalkulon, mi petas."
+   ],
+   "correct_index": 2,
+   "answer": "Kafon kun lakto, mi petas."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "kafejo",
+   "manĝaĵoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-kafejo-ekz",
+  "series_order": 2,
+  "series_label": "Frazoj: En la kafejo",
+  "series_parent": "frazaro-kafejo"
+ },
+ {
+  "slug": "frazaro-kafejo-ekz-03",
+  "type": "phrasebook",
+  "rating": 1120,
+  "content": {
+   "question": "Vi finis manĝi kaj volas pagi. Kion vi diras?",
+   "options": [
+    "La menuon, mi petas.",
+    "La kalkulon, mi petas.",
+    "Bonan apetiton!",
+    "Ankoraŭ unu kafon, mi petas."
+   ],
+   "correct_index": 1,
+   "answer": "La kalkulon, mi petas."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "kafejo",
+   "manĝaĵoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-kafejo-ekz",
+  "series_order": 3,
+  "series_label": "Frazoj: En la kafejo",
+  "series_parent": "frazaro-kafejo"
+ },
+ {
+  "slug": "frazaro-kafejo-ekz-04",
+  "type": "phrasebook",
+  "rating": 1140,
+  "content": {
+   "question": "Vi volas vidi, kion oni povas manĝi kaj trinki. Kion vi petas?",
+   "options": [
+    "La kalkulon, mi petas.",
+    "Sakon, mi petas.",
+    "La menuon, mi petas.",
+    "Bileton, mi petas."
+   ],
+   "correct_index": 2,
+   "answer": "La menuon, mi petas."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "kafejo",
+   "manĝaĵoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-kafejo-ekz",
+  "series_order": 4,
+  "series_label": "Frazoj: En la kafejo",
+  "series_parent": "frazaro-kafejo"
+ },
+ {
+  "slug": "frazaro-kafejo-ekz-05",
+  "type": "phrasebook",
+  "rating": 1060,
+  "content": {
+   "question": "Vi ne manĝas viandon. Kion vi demandas?",
+   "options": [
+    "Ĉu vi havas ion kun viando?",
+    "Kiom kostas la viando?",
+    "Ĉu vi havas ion sen viando?",
+    "Kiu manĝis la viandon?"
+   ],
+   "correct_index": 2,
+   "answer": "Ĉu vi havas ion sen viando?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "kafejo",
+   "manĝaĵoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-kafejo-ekz",
+  "series_order": 5,
+  "series_label": "Frazoj: En la kafejo",
+  "series_parent": "frazaro-kafejo"
+ },
+ {
+  "slug": "frazaro-kafejo-ekz-06",
+  "type": "phrasebook",
+  "rating": 1080,
+  "content": {
+   "question": "Vi volas lasi al la kelnero la reston de la mono. Kion vi diras?",
+   "options": [
+    "Mi ne havas monon.",
+    "Kie estas la resto?",
+    "Bonvolu redoni la reston.",
+    "La resto estas por vi."
+   ],
+   "correct_index": 3,
+   "answer": "La resto estas por vi."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "kafejo",
+   "manĝaĵoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-kafejo-ekz",
+  "series_order": 6,
+  "series_label": "Frazoj: En la kafejo",
+  "series_parent": "frazaro-kafejo"
+ },
+ {
+  "slug": "frazaro-kafejo-ekz-07",
+  "type": "phrasebook",
+  "rating": 1100,
+  "content": {
+   "question": "Vi bezonas la necesejon. Kion vi demandas?",
+   "options": [
+    "Kiom kostas la necesejo?",
+    "Kie estas la necesejo?",
+    "Ĉu la necesejo estas bona?",
+    "Kiam la kafejo fermiĝas?"
+   ],
+   "correct_index": 1,
+   "answer": "Kie estas la necesejo?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "kafejo",
+   "manĝaĵoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-kafejo-ekz",
+  "series_order": 7,
+  "series_label": "Frazoj: En la kafejo",
+  "series_parent": "frazaro-kafejo"
+ },
+ {
+  "slug": "frazaro-kafejo-ekz-08",
+  "type": "phrasebook",
+  "rating": 1120,
+  "content": {
+   "question": "La kelnero demandas: „Ĉu vi volas ion por manĝi?“ Vi volas supon. Kion vi respondas?",
+   "options": [
+    "Ne, mi ne malsatas.",
+    "Jes, la kalkulon, mi petas.",
+    "Mi jam pagis.",
+    "Jes, unu supon, mi petas."
+   ],
+   "correct_index": 3,
+   "answer": "Jes, unu supon, mi petas."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "kafejo",
+   "manĝaĵoj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-kafejo-ekz",
+  "series_order": 8,
+  "series_label": "Frazoj: En la kafejo",
+  "series_parent": "frazaro-kafejo"
+ },
+ {
+  "slug": "frazaro-vojo",
+  "type": "reading",
+  "rating": 1250,
+  "content": {
+   "title": "Demandi la vojon",
+   "text": "— Pardonu, ĉu vi povas helpi min? Mi serĉas la stacidomon.\n— Jes, kompreneble. Iru rekte ĝis la dua strato, kaj tie turniĝu maldekstren.\n— Ĉu ĝi estas malproksime?\n— Ne, nur dek minutojn piede. La stacidomo estas apud la granda parko, kontraŭ la poŝtejo.\n— Ĉu mi povas iri tien ankaŭ per buso?\n— Jes, la buso numero kvar haltas tie. La bushaltejo estas ĉe la angulo, dekstre.\n— Kie mi povas aĉeti bileton?\n— En la buso mem, ĉe la ŝoforo.\n— Koran dankon!\n— Ne dankinde. Bonan vojaĝon!"
+  },
+  "tags": [
+   "legado",
+   "frazaro",
+   "dialogo",
+   "vojo",
+   "urbo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro",
+  "series_order": 5,
+  "series_label": "Frazaro: ĉiutagaj frazoj (A1–A2)"
+ },
+ {
+  "slug": "frazaro-vojo-ekz-01",
+  "type": "phrasebook",
+  "rating": 1280,
+  "content": {
+   "question": "Vi ne scias, kie estas la stacidomo. Kion vi demandas preterpasanton?",
+   "options": [
+    "Pardonu, kiam estas la stacidomo?",
+    "Kiom kostas la stacidomo?",
+    "Ĉu la stacidomo estas bela?",
+    "Pardonu, kie estas la stacidomo?"
+   ],
+   "correct_index": 3,
+   "answer": "Pardonu, kie estas la stacidomo?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojo",
+   "urbo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vojo-ekz",
+  "series_order": 1,
+  "series_label": "Frazoj: Demandi la vojon",
+  "series_parent": "frazaro-vojo"
+ },
+ {
+  "slug": "frazaro-vojo-ekz-02",
+  "type": "phrasebook",
+  "rating": 1300,
+  "content": {
+   "question": "Iu diras al vi: „Turniĝu maldekstren.“ Kien vi iras?",
+   "options": [
+    "Al la dekstra flanko.",
+    "Al la maldekstra flanko.",
+    "Rekte antaŭen.",
+    "Reen."
+   ],
+   "correct_index": 1,
+   "answer": "Al la maldekstra flanko."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojo",
+   "urbo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vojo-ekz",
+  "series_order": 2,
+  "series_label": "Frazoj: Demandi la vojon",
+  "series_parent": "frazaro-vojo"
+ },
+ {
+  "slug": "frazaro-vojo-ekz-03",
+  "type": "phrasebook",
+  "rating": 1320,
+  "content": {
+   "question": "Vi volas scii, ĉu vi povas piediri tien. Kion vi demandas?",
+   "options": [
+    "Ĉu ĝi estas nova?",
+    "Ĉu ĝi estas via?",
+    "Ĉu ĝi estas multekosta?",
+    "Ĉu ĝi estas malproksime?"
+   ],
+   "correct_index": 3,
+   "answer": "Ĉu ĝi estas malproksime?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojo",
+   "urbo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vojo-ekz",
+  "series_order": 3,
+  "series_label": "Frazoj: Demandi la vojon",
+  "series_parent": "frazaro-vojo"
+ },
+ {
+  "slug": "frazaro-vojo-ekz-04",
+  "type": "phrasebook",
+  "rating": 1340,
+  "content": {
+   "question": "Iu diras al vi: „Iru rekte ĝis la dua strato.“ Kion vi faras?",
+   "options": [
+    "Mi tuj turniĝas dekstren.",
+    "Mi iras antaŭen ĝis la dua strato.",
+    "Mi iras reen al la unua strato.",
+    "Mi atendas la duan buson."
+   ],
+   "correct_index": 1,
+   "answer": "Mi iras antaŭen ĝis la dua strato."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojo",
+   "urbo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vojo-ekz",
+  "series_order": 4,
+  "series_label": "Frazoj: Demandi la vojon",
+  "series_parent": "frazaro-vojo"
+ },
+ {
+  "slug": "frazaro-vojo-ekz-05",
+  "type": "phrasebook",
+  "rating": 1260,
+  "content": {
+   "question": "Vi perdiĝis en nekonata urbo. Kion vi diras al preterpasanto?",
+   "options": [
+    "Pardonu, mi perdiĝis. Ĉu vi povas helpi min?",
+    "Pardonu, ĉu vi perdiĝis?",
+    "Mi konas la urbon tre bone.",
+    "Bonvenon en nia urbo!"
+   ],
+   "correct_index": 0,
+   "answer": "Pardonu, mi perdiĝis. Ĉu vi povas helpi min?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojo",
+   "urbo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vojo-ekz",
+  "series_order": 5,
+  "series_label": "Frazoj: Demandi la vojon",
+  "series_parent": "frazaro-vojo"
+ },
+ {
+  "slug": "frazaro-vojo-ekz-06",
+  "type": "phrasebook",
+  "rating": 1280,
+  "content": {
+   "question": "Vi volas scii, kiu buso iras al la urbocentro. Kion vi demandas?",
+   "options": [
+    "Kiom da busoj estas en la urbo?",
+    "Kiu aĉetis la buson?",
+    "Ĉu vi ŝatas busojn?",
+    "Kiu buso iras al la centro?"
+   ],
+   "correct_index": 3,
+   "answer": "Kiu buso iras al la centro?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojo",
+   "urbo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vojo-ekz",
+  "series_order": 6,
+  "series_label": "Frazoj: Demandi la vojon",
+  "series_parent": "frazaro-vojo"
+ },
+ {
+  "slug": "frazaro-vojo-ekz-07",
+  "type": "phrasebook",
+  "rating": 1300,
+  "content": {
+   "question": "Turisto demandas vin pri la vojo, sed vi ne konas la urbon. Kion vi respondas?",
+   "options": [
+    "Jes, iru rekte kaj poste dekstren.",
+    "Ne dankinde.",
+    "Bonan apetiton!",
+    "Pardonu, ankaŭ mi ne konas la urbon."
+   ],
+   "correct_index": 3,
+   "answer": "Pardonu, ankaŭ mi ne konas la urbon."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojo",
+   "urbo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vojo-ekz",
+  "series_order": 7,
+  "series_label": "Frazoj: Demandi la vojon",
+  "series_parent": "frazaro-vojo"
+ },
+ {
+  "slug": "frazaro-vojo-ekz-08",
+  "type": "phrasebook",
+  "rating": 1320,
+  "content": {
+   "question": "„La stacidomo estas kontraŭ la poŝtejo.“ Kie estas la poŝtejo?",
+   "options": [
+    "En la stacidomo.",
+    "Malantaŭ la parko, malproksime.",
+    "Ĉe la alia flanko de la strato, kontraŭ la stacidomo.",
+    "Sur la tegmento de la stacidomo."
+   ],
+   "correct_index": 2,
+   "answer": "Ĉe la alia flanko de la strato, kontraŭ la stacidomo."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojo",
+   "urbo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-vojo-ekz",
+  "series_order": 8,
+  "series_label": "Frazoj: Demandi la vojon",
+  "series_parent": "frazaro-vojo"
+ },
+ {
+  "slug": "frazaro-trajno",
+  "type": "reading",
+  "rating": 1250,
+  "content": {
+   "title": "Bileto kaj trajno",
+   "text": "— Bonan matenon. Unu bileton al Krakovo, mi petas.\n— Ĉu nur tien, aŭ tien kaj reen?\n— Tien kaj reen, mi petas. Kiam foriras la sekva trajno?\n— Je la deka kaj duono, de la kajo tri.\n— Ĉu mi devas ŝanĝi trajnon survoje?\n— Ne, la trajno iras rekte. La vojaĝo daŭras du horojn.\n— Kiom kostas la bileto?\n— Tridek eŭrojn.\n— Jen. Dankon!\n\nSur la kajo:\n— Pardonu, ĉu ĉi tiu trajno iras al Krakovo?\n— Jes. Rapidu, ĝi baldaŭ foriros!"
+  },
+  "tags": [
+   "legado",
+   "frazaro",
+   "dialogo",
+   "vojaĝado",
+   "trajno"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro",
+  "series_order": 6,
+  "series_label": "Frazaro: ĉiutagaj frazoj (A1–A2)"
+ },
+ {
+  "slug": "frazaro-trajno-ekz-01",
+  "type": "phrasebook",
+  "rating": 1280,
+  "content": {
+   "question": "Vi volas veturi al Krakovo kaj poste reveni hejmen. Kion vi diras ĉe la giĉeto?",
+   "options": [
+    "Bileton nur tien al Krakovo, mi petas.",
+    "Mi ĵus revenis el Krakovo.",
+    "Bileton tien kaj reen al Krakovo, mi petas.",
+    "Kie estas Krakovo?"
+   ],
+   "correct_index": 2,
+   "answer": "Bileton tien kaj reen al Krakovo, mi petas."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojaĝado",
+   "trajno"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-trajno-ekz",
+  "series_order": 1,
+  "series_label": "Frazoj: Bileto kaj trajno",
+  "series_parent": "frazaro-trajno"
+ },
+ {
+  "slug": "frazaro-trajno-ekz-02",
+  "type": "phrasebook",
+  "rating": 1300,
+  "content": {
+   "question": "Vi volas scii, kiam foriros la sekva trajno. Kion vi demandas?",
+   "options": [
+    "Kiam foriras la sekva trajno?",
+    "Kiam foriris la lasta trajno?",
+    "Kiom kostas la trajno?",
+    "Kiu veturigas la trajnon?"
+   ],
+   "correct_index": 0,
+   "answer": "Kiam foriras la sekva trajno?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojaĝado",
+   "trajno"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-trajno-ekz",
+  "series_order": 2,
+  "series_label": "Frazoj: Bileto kaj trajno",
+  "series_parent": "frazaro-trajno"
+ },
+ {
+  "slug": "frazaro-trajno-ekz-03",
+  "type": "phrasebook",
+  "rating": 1320,
+  "content": {
+   "question": "Vi ne scias, ĉu vi devas ŝanĝi trajnon survoje. Kion vi demandas?",
+   "options": [
+    "Ĉu mi devas aĉeti trajnon?",
+    "Ĉu mi devas ŝanĝi trajnon?",
+    "Ĉu vi ŝatas trajnojn?",
+    "Ĉu la trajno estas plena?"
+   ],
+   "correct_index": 1,
+   "answer": "Ĉu mi devas ŝanĝi trajnon?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojaĝado",
+   "trajno"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-trajno-ekz",
+  "series_order": 3,
+  "series_label": "Frazoj: Bileto kaj trajno",
+  "series_parent": "frazaro-trajno"
+ },
+ {
+  "slug": "frazaro-trajno-ekz-04",
+  "type": "phrasebook",
+  "rating": 1340,
+  "content": {
+   "question": "Sur la kajo vi volas esti certa, ke la trajno iras al Krakovo. Kion vi demandas?",
+   "options": [
+    "Pardonu, ĉu ĉi tiu trajno iras al Krakovo?",
+    "Pardonu, ĉu vi estas el Krakovo?",
+    "Pardonu, ĉu vi havas bileton?",
+    "Pardonu, kioma horo estas?"
+   ],
+   "correct_index": 0,
+   "answer": "Pardonu, ĉu ĉi tiu trajno iras al Krakovo?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojaĝado",
+   "trajno"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-trajno-ekz",
+  "series_order": 4,
+  "series_label": "Frazoj: Bileto kaj trajno",
+  "series_parent": "frazaro-trajno"
+ },
+ {
+  "slug": "frazaro-trajno-ekz-05",
+  "type": "phrasebook",
+  "rating": 1260,
+  "content": {
+   "question": "La oficisto diras: „Je la deka kaj duono.“ Kiam foriras la trajno?",
+   "options": [
+    "Je 10:15",
+    "Je 9:30",
+    "Je 10:30",
+    "Je 12:00"
+   ],
+   "correct_index": 2,
+   "answer": "Je 10:30"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojaĝado",
+   "trajno"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-trajno-ekz",
+  "series_order": 5,
+  "series_label": "Frazoj: Bileto kaj trajno",
+  "series_parent": "frazaro-trajno"
+ },
+ {
+  "slug": "frazaro-trajno-ekz-06",
+  "type": "phrasebook",
+  "rating": 1280,
+  "content": {
+   "question": "En la trajno iu sidas sur via loko. Kion vi diras ĝentile?",
+   "options": [
+    "Bonvolu sidiĝi sur mian lokon.",
+    "Dankon pro la loko.",
+    "Ĉu vi volas mian bileton?",
+    "Pardonu, mi kredas, ke tio estas mia loko."
+   ],
+   "correct_index": 3,
+   "answer": "Pardonu, mi kredas, ke tio estas mia loko."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojaĝado",
+   "trajno"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-trajno-ekz",
+  "series_order": 6,
+  "series_label": "Frazoj: Bileto kaj trajno",
+  "series_parent": "frazaro-trajno"
+ },
+ {
+  "slug": "frazaro-trajno-ekz-07",
+  "type": "phrasebook",
+  "rating": 1300,
+  "content": {
+   "question": "La trajno malfruas. Vi volas scii, kiom longe vi devos atendi. Kion vi demandas?",
+   "options": [
+    "Kial la trajno estas tiel rapida?",
+    "Kiom da minutoj la trajno malfruas?",
+    "Kiom kostas la malfruo?",
+    "Ĉu la trajno jam foriris?"
+   ],
+   "correct_index": 1,
+   "answer": "Kiom da minutoj la trajno malfruas?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "vojaĝado",
+   "trajno"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-trajno-ekz",
+  "series_order": 7,
+  "series_label": "Frazoj: Bileto kaj trajno",
+  "series_parent": "frazaro-trajno"
+ },
+ {
+  "slug": "frazaro-helpo",
+  "type": "reading",
+  "rating": 1250,
+  "content": {
+   "title": "Helpon!",
+   "text": "Kiam vi bezonas helpon, ne timu peti ĝin.\n\n— Helpon! Mia amiko falis, kaj li ne povas stari!\n— Kio okazis? Ĉu li sangas?\n— Ne, sed lia kruro tre doloras.\n— Mi tuj vokos ambulancon. Restu kun li.\n\nPoste, ĉe la kuracisto:\n— Kio doloras al vi?\n— Mia kapo doloras, kaj mi havas febron.\n— Ekde kiam?\n— Ekde hieraŭ.\n\nAliaj utilaj frazoj: „Voku la policon!“, „Kie estas la plej proksima apoteko?“, „Mi perdis mian pasporton.“, „Fajro! Ĉiuj eliru!“ En la tuta Eŭropa Unio kaj en multaj aliaj landoj la telefona numero por urĝa helpo estas 112."
+  },
+  "tags": [
+   "legado",
+   "frazaro",
+   "dialogo",
+   "helpo",
+   "sano"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro",
+  "series_order": 7,
+  "series_label": "Frazaro: ĉiutagaj frazoj (A1–A2)"
+ },
+ {
+  "slug": "frazaro-helpo-ekz-01",
+  "type": "phrasebook",
+  "rating": 1280,
+  "content": {
+   "question": "Homo falis sur la strato kaj ne moviĝas. Kion vi krias?",
+   "options": [
+    "Voku taksion!",
+    "Ne gravas!",
+    "Helpon! Voku ambulancon!",
+    "Bonan vojaĝon!"
+   ],
+   "correct_index": 2,
+   "answer": "Helpon! Voku ambulancon!"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "helpo",
+   "sano"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-helpo-ekz",
+  "series_order": 1,
+  "series_label": "Frazoj: Helpon!",
+  "series_parent": "frazaro-helpo"
+ },
+ {
+  "slug": "frazaro-helpo-ekz-02",
+  "type": "phrasebook",
+  "rating": 1300,
+  "content": {
+   "question": "Iu ŝtelis vian monujon. Kion vi diras?",
+   "options": [
+    "Voku la kuraciston!",
+    "Voku la policon!",
+    "Voku la kelneron!",
+    "Voku la instruiston!"
+   ],
+   "correct_index": 1,
+   "answer": "Voku la policon!"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "helpo",
+   "sano"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-helpo-ekz",
+  "series_order": 2,
+  "series_label": "Frazoj: Helpon!",
+  "series_parent": "frazaro-helpo"
+ },
+ {
+  "slug": "frazaro-helpo-ekz-03",
+  "type": "phrasebook",
+  "rating": 1320,
+  "content": {
+   "question": "La kuracisto demandas: „Kio doloras al vi?“ Via kapo doloras. Kion vi respondas?",
+   "options": [
+    "Mia piedo doloras.",
+    "Mia kapo doloras.",
+    "Mia kapo fartas bone.",
+    "Mi ne havas kapon."
+   ],
+   "correct_index": 1,
+   "answer": "Mia kapo doloras."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "helpo",
+   "sano"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-helpo-ekz",
+  "series_order": 3,
+  "series_label": "Frazoj: Helpon!",
+  "series_parent": "frazaro-helpo"
+ },
+ {
+  "slug": "frazaro-helpo-ekz-04",
+  "type": "phrasebook",
+  "rating": 1340,
+  "content": {
+   "question": "Vi perdis vian pasporton. Kion vi diras ĉe la polico?",
+   "options": [
+    "Mi trovis vian pasporton.",
+    "Mi perdis mian pasporton.",
+    "Jen mia pasporto.",
+    "Mi ne bezonas pasporton."
+   ],
+   "correct_index": 1,
+   "answer": "Mi perdis mian pasporton."
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "helpo",
+   "sano"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-helpo-ekz",
+  "series_order": 4,
+  "series_label": "Frazoj: Helpon!",
+  "series_parent": "frazaro-helpo"
+ },
+ {
+  "slug": "frazaro-helpo-ekz-05",
+  "type": "phrasebook",
+  "rating": 1260,
+  "content": {
+   "question": "Vi bezonas medikamenton. Kion vi demandas?",
+   "options": [
+    "Kie estas la plej proksima kafejo?",
+    "Kiam fermiĝas la lernejo?",
+    "Kie estas la plej proksima apoteko?",
+    "Kiom kostas la hotelo?"
+   ],
+   "correct_index": 2,
+   "answer": "Kie estas la plej proksima apoteko?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "helpo",
+   "sano"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-helpo-ekz",
+  "series_order": 5,
+  "series_label": "Frazoj: Helpon!",
+  "series_parent": "frazaro-helpo"
+ },
+ {
+  "slug": "frazaro-helpo-ekz-06",
+  "type": "phrasebook",
+  "rating": 1280,
+  "content": {
+   "question": "Vi vidas fajron en la domo. Kion vi krias?",
+   "options": [
+    "Fajro! Ĉiuj eniru!",
+    "Fajro! Ĉiuj eliru!",
+    "Bonan nokton!",
+    "Ne gravas!"
+   ],
+   "correct_index": 1,
+   "answer": "Fajro! Ĉiuj eliru!"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "helpo",
+   "sano"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-helpo-ekz",
+  "series_order": 6,
+  "series_label": "Frazoj: Helpon!",
+  "series_parent": "frazaro-helpo"
+ },
+ {
+  "slug": "frazaro-helpo-ekz-07",
+  "type": "phrasebook",
+  "rating": 1300,
+  "content": {
+   "question": "Vi fartas malbone kaj devas sidiĝi. Kion vi diras?",
+   "options": [
+    "Mi fartas bone, dankon.",
+    "Ĉu vi volas sidiĝi?",
+    "Mi ŝatus kafon.",
+    "Mi fartas malbone. Ĉu mi povas sidiĝi?"
+   ],
+   "correct_index": 3,
+   "answer": "Mi fartas malbone. Ĉu mi povas sidiĝi?"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "helpo",
+   "sano"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-helpo-ekz",
+  "series_order": 7,
+  "series_label": "Frazoj: Helpon!",
+  "series_parent": "frazaro-helpo"
+ },
+ {
+  "slug": "frazaro-helpo-ekz-08",
+  "type": "phrasebook",
+  "rating": 1320,
+  "content": {
+   "question": "Kiun numeron oni vokas en la Eŭropa Unio por urĝa helpo?",
+   "options": [
+    "321",
+    "1887",
+    "112",
+    "500"
+   ],
+   "correct_index": 2,
+   "answer": "112"
+  },
+  "tags": [
+   "frazaro",
+   "elekti",
+   "helpo",
+   "sano"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "frazaro-helpo-ekz",
+  "series_order": 8,
+  "series_label": "Frazoj: Helpon!",
+  "series_parent": "frazaro-helpo"
+ }
+]

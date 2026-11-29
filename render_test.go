@@ -309,3 +309,88 @@ func TestRenderSourceLink(t *testing.T) {
 		t.Errorf("kinds %v", kinds)
 	}
 }
+
+// TestRenderPhrasebookAndImages renders the phrasebook and picture items
+// (content/builder/95-frazaro.json, 96-bildekzercoj.json) and the two seed
+// phrasebook cards: a phrasebook item with options is tiles, not a flip
+// card; a picture to name shows its word picture and a text field; a word's
+// picture to find shows one picture tile per option, and no picture's URL
+// or alt text spells its word; a seed card asks in Esperanto, with the
+// learner's language beside it.
+func TestRenderPhrasebookAndImages(t *testing.T) {
+	tmpl, err := parseTemplates()
+	if err != nil {
+		t.Fatal(err)
+	}
+	render := func(it *model.ContentItem, lang string) string {
+		t.Helper()
+		it.Status = "approved"
+		u := &model.User{ID: "test-user-7", Lang: lang, UILang: "eo", Rating: 1200, RD: 200}
+		var b bytes.Buffer
+		if err := tmpl.ExecuteTemplate(&b, "ekzerco.html", map[string]interface{}{"User": u, "Item": it, "UILang": "eo", "CommentCount": 0, "CommentCountMyLang": 0}); err != nil {
+			t.Fatalf("%s: %v", it.Slug, err)
+		}
+		return b.String()
+	}
+	var items []*model.ContentItem
+	for _, f := range []string{"content/builder/95-frazaro.json", "content/builder/96-bildekzercoj.json"} {
+		raw, err := os.ReadFile(f)
+		if err != nil {
+			t.Fatal(err)
+		}
+		var xs []*model.ContentItem
+		if err := json.Unmarshal(raw, &xs); err != nil {
+			t.Fatal(err)
+		}
+		items = append(items, xs...)
+	}
+	seen := map[string]bool{}
+	for _, it := range items {
+		kind := it.Type
+		if it.IsChoice() {
+			kind += "-choice"
+		}
+		if kind == "reading" {
+			continue
+		}
+		out := render(it, "en")
+		seen[kind] = true
+		switch kind {
+		case "phrasebook-choice":
+			if strings.Contains(out, `id="karto"`) || strings.Count(out, `class="tile"`) != len(it.Options()) {
+				t.Errorf("%s: not %d tiles", it.Slug, len(it.Options()))
+			}
+		case "image":
+			if !strings.Contains(out, `src="/static/bildoj/vortoj/`) || !strings.Contains(out, `name="answer" class="answer-input"`) {
+				t.Errorf("%s: no picture or no text field", it.Slug)
+			}
+		case "image-choice":
+			if strings.Count(out, `class="tile pic"`) != len(it.Options()) {
+				t.Errorf("%s: not %d picture tiles", it.Slug, len(it.Options()))
+			}
+		default:
+			t.Errorf("%s: kind %s", it.Slug, kind)
+		}
+		if strings.Contains(it.Type, "image") {
+			for _, img := range strings.Split(out, "<img")[1:] {
+				tag := img[:strings.Index(img, ">")]
+				for _, w := range append(it.Options(), it.Answer()) {
+					if strings.Contains(tag, w) {
+						t.Errorf("%s: a picture spells %q: %s", it.Slug, w, tag)
+					}
+				}
+			}
+		}
+	}
+	if len(seen) != 3 {
+		t.Errorf("kinds %v", seen)
+	}
+	card := seedItem(t, "frazo-dankon")
+	out := render(card, "nl")
+	if !strings.Contains(out, `id="karto"`) || !strings.Contains(out, "Kion oni diras, kiam iu donis") || !strings.Contains(out, "Hoe zeg je") {
+		t.Errorf("frazo-dankon: not an Esperanto card with the Dutch beside it")
+	}
+	if out := render(card, "eo"); strings.Contains(out, "How do you say") {
+		t.Error("frazo-dankon: English on the Esperanto side")
+	}
+}

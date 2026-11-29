@@ -60,8 +60,11 @@ excerpts (8, B1–C1), Mazi and Pasporto videos, two articles (C1).
    - affixes: 54 vocab cards for the affixes, no exercise in forming words.
 4. **Nuance and register (C1–C2):** si/lia, ja, de/da, ol/kiel, ju…des,
    kvankam/malgraŭ, aspect with ek- and -ad-, poetic elision — not taught.
-5. **Exercise kinds:** no listening items (the type exists, no content), no
-   image items, only 2 phrasebook items (and those ask in English).
+5. **Exercise kinds:** ~~no image items, only 2 phrasebook items (and those
+   ask in English)~~ (closed 2026-11-29: *Frazaro* and four picture series,
+   below; the two old cards ask in Esperanto in `seed/`, live after a patch
+   load); still no listening items: no licence-clean voice yet, see
+   *Listening: options* below.
 6. **Vocab without meanings:** 335 vocab cards have no definition in any
    language (auto-made from literature readings: Zamenhof's speeches 97,
    Privat 87, PMEG 78, Grimm/Kabe 46, others 27). Since the Reta Vortaro
@@ -288,6 +291,108 @@ secretary (not president), the Lingva Komitato founded at Boulogne itself
 pages for the Unua Libro, *transponti* (not *pontigi*), *ekregado*, and C1
 hints that no longer spell out the answer.
 
+## Exercise kinds: phrasebook and pictures (2026-11-29, gap 5)
+
+Two generators, self-written content, both live.
+
+**The phrasebook** (`content/builder/95-frazaro.json`, made by
+`content/builder/frazaro.py`, 63 items, A1–A2). The phrasebook no longer
+asks in English. Each item gives a situation in simple Esperanto ("Vi
+foriras de amiko. Kion vi diras?"), and the learner chooses the phrase to
+say from three or four. That is a `phrasebook` item with `options`,
+`correct_index` and `answer` (the right option). The site judges it like a
+multiple choice (`model.ContentItem.IsChoice`, `checkAnswer`), so it is
+checkable and moves Glicko. The game asks it as a multiple choice. A phrasebook item without options stays the
+self-judged flip card. Every item may carry `content.questions` (the
+situation in the learner's languages): the page shows it beside the
+Esperanto, never in its place. The new series don't use it, but the two old
+seed cards do (en, nl, de, fr, es). The dialogues are one series, `frazaro`,
+and each has its phrases under it (`<slug>-ekz`, `series_parent`):
+
+| Topic | Dialogue (start) | Phrases |
+|---|---|---:|
+| Greetings, getting acquainted | `frazaro-salutoj` (A1) | 8 |
+| Polite words (bonvolu, dankon, pardonu, ne dankinde…) | `frazaro-gxentilaj-vortoj` (A1) | 9 |
+| Shop | `frazaro-vendejo` (A1) | 8 |
+| Café | `frazaro-kafejo` (A1) | 8 |
+| Asking the way | `frazaro-vojo` (A2) | 8 |
+| Ticket and train | `frazaro-trajno` (A2) | 7 |
+| Help, illness, emergency (112) | `frazaro-helpo` (A2) | 8 |
+
+**Pictures** (`content/builder/96-bildekzercoj.json`, made by
+`content/builder/bildekzercoj.py`, 118 `image` items, A1–A2). Only the site's
+own word pictures are used (`internal/bildoj/vortbildoj.json`): 103 distinct
+OpenMoji 17.0.0 pictures, CC BY-SA 4.0, each with its source and author
+recorded in its row and credited on `/fontoj` (`static/bildoj/ASSETS.md`).
+The generator refuses a row without a licence, source or author, or without
+its file. The CC0 family tree is left out, because its pictures only make
+sense within their set. An item names its picture by word (`content.bildo`, or the words of
+its `options`), never by file, so no URL or alt text spells the answer (the
+render test checks this). Words of one `group` are never options together.
+The meanings (the verdict's gloss in the learner's language) are the A0
+cards'. A0 already has picture → choose the word (`bildoj-*`); these go on
+from there:
+
+| Series | Shows → asks | Items |
+|---|---|---:|
+| `bildoj-skribi-a1` | picture → type its word (ĉ ĝ ŝ ŭ; synonyms the picture also shows accepted) | 40 |
+| `bildoj-elekti-a1` | word → choose its picture among four | 24 |
+| `bildoj-frazoj-a2` | picture + sentence → type the word in the form the sentence needs (-n, -j, -jn, -as/-is/-os, adjective agreement, per + nominative, location vs direction) | 34 |
+| `bildoj-enigmoj-a2` | an Esperanto riddle → choose its picture among four | 20 |
+
+Code (small, tested): `IsChoice` and `QuestionIn` (model), `checkAnswer` and
+the verdict for choices (handler), the builder's checks (an image item has a
+picture: a `bildo` word with a picture, options that all have one, or an
+`image_url`; a choice's `answer` is its right option), the template
+(phrasebook tiles, picture tiles, the word picture of an image item), and
+the game (`gamedata.exerciseOf`: a phrasebook choice is an `M`; image items
+are left out, since the game draws no pictures). Every word was checked with
+`legvortoj.Valid`; the only misses were hint fragments (-jn, pluv-) and
+words it does not know but that are right (ion, tridek). An independent
+review checked the answer keys and the Esperanto, and its fixes are in. Among them:
+sentences that now force one form ("De la planko la kato saltas sur la ___",
+"Nun, somere, …"), more accepted answers (vekilo, flamo, duonluno, pluvos, 3/5),
+no laughing-with-tears face beside plori, no buildings beside domo, "Kio
+doloras al vi?", and the hint now shown before answering on typed picture
+items. Left as found: some A0 cards' translations that the picture items
+reuse as glosses are wrong (ru/be buŝo "морда", pl piedo, sl kanti, ko kuko;
+ro/sw copies of French, which the site already treats as missing).
+
+## Listening: options (2026-11-29, gap 5, for Joop)
+
+Nothing to build on yet. The `listening` type renders and checks (an
+`audio_url`, a typed answer), but every `audio_url` in the course is empty.
+The code has no TTS or audio path, and the voice game/DESIGN.md waits for
+(the esperanto-voice Piper voice) is not released. So there are no listening
+items. The options, roughly by cost (licence facts marked *unverified* were
+not checked at their source):
+
+1. **Wait for the Piper voice** (our own, so a clean licence). Generate the
+   audio offline (a `content/builder` step, like the pictures), store small
+   Opus files under `static/sono/` or in Cloud Storage, and fill `audio_url`.
+   Cost: a build step; about 5–15 kB per sentence, so a few MB for some
+   hundred items; no running cost. Quality depends on the voice. This is the
+   natural first choice.
+2. **Recorded words from Lingua Libre** (Wikimedia Commons, Esperanto word
+   recordings by volunteers, CC BY-SA *unverified*: per-file licence and
+   speaker credit must be recorded, like the pictures). Good for word-level
+   items (hear → type the word, hear → choose the picture). Cost: an honest
+   fetch plus a credits table; no sentences.
+3. **eSpeak NG's Esperanto voice**: free and offline today (GPL program; the
+   status of its audio output *unverified*). It is robotic, so better for single
+   words than for sentences. It could be a stopgap until (1), with a
+   switch to replace the files later.
+4. **Our own recordings**: Joop, or learners through the site, with an
+   explicit CC0/CC BY grant per recording. The best quality, but it needs a
+   recording page, storage, moderation and consent text.
+5. **Not viable:** the browser's `speechSynthesis` (most systems have no
+   Esperanto voice, and the result would differ per device), cloud TTS (no
+   Esperanto voice at the large providers *unverified*, per-character cost),
+   and Tatoeba audio without a per-file licence check (some is NC, which the
+   course excludes).
+
+To decide: (1) only, or (2)/(3) as a stopgap for word-level items now.
+
 ## Modern C1–C2 vocabulary: Esperanto Wikipedia
 
 The old texts don't carry modern C1–C2 vocabulary (science, politics,
@@ -335,7 +440,7 @@ current branches land.
 - **The Privat and Kabe excerpts and their auto-vocab** — in copyright (above); replace with Zamenhof/Grabowski PD texts.
 - **The duplicate series `literatura` / `literaturo`** — one is enough (8 + 8 readings, overlapping).
 - **Duplicate tags** (`grava-esprimo`/`grava_esprimo`, `tago-en-la-semajno`/`tago_en_la_semajno`) — one spelling.
-- **The phrasebook items that ask in English** ("How do you say…") — they assume English, which this course comes *before*; ask in the learner's language or in Esperanto.
+- ~~**The phrasebook items that ask in English**~~ — `frazo-bonvolu` and `frazo-dankon` ask in Esperanto in `seed/bazaj-ekzercoj.json`, with the English and four other languages under `content.questions` (gap 5, below). Live only after the two items are patched (they are seed items, which the builder may not touch).
 - **The legacy `question`/`answer` keys on readings** (21 readings, mostly empty) — dead data.
 - **The Honorlisto (hall of fame)** — a rating leaderboard serves neither the course nor the path to English.
 - **Video items without exercises** (Mazi 24, Pasporto 32, music 8) — they are passive; keep them only if they get comprehension questions, and check that the YouTube embeds still play.

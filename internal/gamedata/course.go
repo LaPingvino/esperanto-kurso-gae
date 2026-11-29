@@ -66,9 +66,10 @@ type Place struct {
 }
 
 // Exercise is one encounter. Kinds: 'C' a word card (which meaning?),
-// 'F' a fill-in, 'M' multiple choice, 'Q' a vocabulary item (the meaning
-// given: which Esperanto word?), 'H' a question with a typed answer (the
-// phrasebook, and any other type that has a question and an answer),
+// 'F' a fill-in, 'M' multiple choice (also a phrasebook item with options),
+// 'Q' a vocabulary item (the meaning given: which Esperanto word?), 'H' a
+// question with a typed answer (a phrasebook item without options, and any
+// other type that has a question and an answer; image items have none),
 // 'B' a sentence of the text to put in order. C and B are the game's own
 // (derived, never sent to the site); the others are the site's items,
 // judged by its rules (handler.checkAnswer).
@@ -341,6 +342,18 @@ func exerciseOf(it *model.ContentItem) *Exercise {
 		return &Exercise{Kind: 'Q', Slug: it.Slug, Answers: []string{w}, Alts: clean(it.Alternatives()), Defs: d, Revo: hit, Hint: it.Hint(), Bare: bare}
 	case "reading", "video":
 		return nil
+	case "image":
+		// The game draws no pictures: the word would stand as text beside
+		// its own answer.
+		return nil
+	case "phrasebook":
+		if it.IsChoice() { // a situation and phrases to choose from
+			opts, ci := it.Options(), it.CorrectIndex()
+			if it.Question() == "" || ci < 0 || ci >= len(opts) {
+				return nil
+			}
+			return &Exercise{Kind: 'M', Slug: it.Slug, Question: it.Question(), Options: opts, Correct: ci, Alts: clean(it.Alternatives())}
+		}
 	}
 	// The phrasebook and any other type with a question and an answer: the
 	// site compares the answer (checkAnswer's default).

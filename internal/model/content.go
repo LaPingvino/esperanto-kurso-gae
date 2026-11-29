@@ -178,6 +178,31 @@ func (c *ContentItem) Options() []string {
 	return nil
 }
 
+// IsChoice reports whether the learner answers the item by choosing one of
+// its options, judged by correct_index: a multiple choice, and a phrasebook
+// or image item that has options (a phrasebook's are phrases, an image
+// item's are words shown as their pictures).
+func (c *ContentItem) IsChoice() bool {
+	switch c.Type {
+	case "multiplechoice":
+		return true
+	case "phrasebook", "image":
+		return len(c.Options()) >= 2
+	}
+	return false
+}
+
+// QuestionIn is the question in lang from content["questions"] (a
+// phrasebook's situation in the learner's language), "" when there is none.
+func (c *ContentItem) QuestionIn(lang string) string {
+	if c.Content == nil {
+		return ""
+	}
+	qs, _ := c.Content["questions"].(map[string]interface{})
+	s, _ := qs[lang].(string)
+	return strings.TrimSpace(s)
+}
+
 // CorrectIndex returns the 0-based index of the correct option.
 func (c *ContentItem) CorrectIndex() int {
 	if c.Content == nil {

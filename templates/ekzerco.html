@@ -15,7 +15,7 @@
 {{$L := .UILang}}
 {{$lang := "en"}}{{if .User}}{{$lang = .User.Lang}}{{end}}
 {{$vocabKarto := and (eq .Item.Type "vocab") (ne .VocabModo "") (ne .VocabModo "tipi")}}
-{{$karto := or $vocabKarto (eq .Item.Type "phrasebook")}}
+{{$karto := or $vocabKarto (and (eq .Item.Type "phrasebook") (not .Item.IsChoice))}}
 {{$passive := or (eq .Item.Type "reading") (eq .Item.Type "video")}}
 
 <div class="stage-top">
@@ -142,7 +142,8 @@
   <div class="flashcard" id="karto">
     {{if eq .Item.Type "phrasebook"}}
     <p class="card-side">{{t $L "exercise.phrase_prompt"}}</p>
-    <p class="phrase">{{.Item.Question}}</p>
+    <p class="phrase" lang="eo">{{.Item.Question}}</p>
+    {{if ne $lang "eo"}}{{with .Item.QuestionIn $lang}}<p class="x-hint">{{.}}</p>{{end}}{{end}}
     <div class="answer-side" data-back hidden>{{with .Item.Answer}}<p class="phrase" lang="eo">{{.}}</p>{{end}}</div>
     {{else if eq $modo "karto-eo"}}
     {{with vortBildo $.Item}}<div class="pic-frame"><img src="{{.URL}}" alt="" width="128" height="128" decoding="async"></div>{{end}}
@@ -193,6 +194,29 @@
       {{range $i, $opt := miksi .Item}}
       <label class="tile"><input type="radio" name="answer" value="{{$opt}}" required data-key="{{add $i 1}}">{{$opt}}</label>
       {{end}}
+    </fieldset>
+
+  {{else if and (eq .Item.Type "phrasebook") .Item.IsChoice}}
+    {{- /* A situation in Esperanto (and in the learner's language, when the
+         item has it); the learner chooses the phrase to say. */}}
+    <p class="ask" lang="eo">{{.Item.Question}}</p>
+    {{if ne $lang "eo"}}{{with .Item.QuestionIn $lang}}<p class="x-hint">{{.}}</p>{{end}}{{end}}
+    <fieldset class="tiles one" lang="eo">
+      <legend class="vh">{{t $L "exercise.choose_answer"}}</legend>
+      {{range $i, $opt := miksi .Item}}
+      <label class="tile"><input type="radio" name="answer" value="{{$opt}}" required data-key="{{add $i 1}}">{{$opt}}</label>
+      {{end}}
+    </fieldset>
+
+  {{else if and (eq .Item.Type "image") .Item.IsChoice}}
+    {{- /* A word, and its picture to find among the options' pictures. The
+         alt text is the option's number: the word's would give it away. */}}
+    <p class="ask" lang="eo">{{.Item.Question}}</p>
+    <fieldset class="tiles pics">
+      <legend class="vh">{{t $L "exercise.choose_answer"}}</legend>
+      {{range $i, $opt := miksi .Item}}{{with bildoDe $opt}}
+      <label class="tile pic"><input type="radio" name="answer" value="{{$opt}}" required data-key="{{add $i 1}}"><img src="{{.URL}}" alt="{{add $i 1}}" width="96" height="96" decoding="async"></label>
+      {{end}}{{end}}
     </fieldset>
 
   {{else if eq .Item.Type "fillin"}}
@@ -266,8 +290,10 @@
     <p class="x-hint">{{t $L "stage.x_hint"}}</p>
 
   {{else if eq .Item.Type "image"}}
-    <p class="ask">{{if .Item.Question}}{{.Item.Question}}{{else}}{{t $L "exercise.image_prompt"}}{{end}}</p>
-    {{if .Item.ImageURL}}<div class="pic-frame"><img class="photo" src="{{.Item.ImageURL}}" alt="{{t $L "pictures.prompt_alt"}}"></div>{{end}}
+    <p class="ask"{{if .Item.Question}} lang="eo"{{end}}>{{if .Item.Question}}{{.Item.Question}}{{else}}{{t $L "exercise.image_prompt"}}{{end}}</p>
+    {{with vortBildo .Item}}<div class="pic-frame"><img src="{{.URL}}" alt="{{t $L "pictures.prompt_alt"}}" width="128" height="128" decoding="async"></div>
+    {{else}}{{if .Item.ImageURL}}<div class="pic-frame"><img class="photo" src="{{.Item.ImageURL}}" alt="{{t $L "pictures.prompt_alt"}}"></div>{{end}}{{end}}
+    {{if .Item.Hint}}<p class="hint-line">{{ico "bulb"}}<span>{{t $L "exercise.hint_label"}} {{.Item.Hint}}</span></p>{{end}}
     <input type="text" name="answer" class="answer-input" lang="eo" placeholder="{{t $L "exercise.answer_placeholder"}}" autocomplete="off" autocapitalize="off" spellcheck="false" required>
     <p class="x-hint">{{t $L "stage.x_hint"}}</p>
 

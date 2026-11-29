@@ -89,6 +89,8 @@ it (sources, licences and what each one covers in `docs/GAPS.md`):
 | `prereqs.py` | `70-prereqs.json`, what the English course needs (A1–B1) | `python content/builder/prereqs.py content/builder` |
 | `ciutage.py` | `80-ciutage.json`, everyday situations (B1–B2) | `python content/builder/ciutage.py content/builder` |
 | `kulturo.py` | `90-kulturo.json`, Esperanto culture and history (B1–C1) | `python content/builder/kulturo.py content/builder` |
+| `frazaro.py` | `95-frazaro.json`, the phrasebook: situations and phrases to choose (A1–A2) | `python content/builder/frazaro.py content/builder` |
+| `bildekzercoj.py` | `96-bildekzercoj.json`, picture exercises from `internal/bildoj` (A1–A2) | `python content/builder/bildekzercoj.py content/builder` |
 
 Fix content in the generator and regenerate; don't hand-edit the JSON.
 `TestBuilderContentFiles` runs the files through the API's own checks and

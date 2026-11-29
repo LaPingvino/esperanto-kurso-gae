@@ -49,6 +49,7 @@ import (
 	"time"
 	"unicode/utf8"
 
+	"github.com/LaPingvino/esperanto-kurso-gae/internal/bildoj"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/model"
 )
 
@@ -247,6 +248,28 @@ func builderStrs(c map[string]any, k string) ([]string, bool) {
 	return out, true
 }
 
+// builderChoice says what is wrong with a choice's question, options and
+// correct_index ("" nothing); what names the item in the message.
+func builderChoice(c map[string]any, what string) string {
+	opts, ok := builderStrs(c, "options")
+	if builderStr(c, "question") == "" || !ok || len(opts) < 2 || len(opts) > 6 {
+		return what + ": content.question and 2 to 6 content.options"
+	}
+	seen := map[string]bool{}
+	for _, o := range opts {
+		k := strings.ToLower(strings.TrimSpace(o))
+		if k == "" || seen[k] {
+			return what + ": options that differ (ignoring case), none empty"
+		}
+		seen[k] = true
+	}
+	ci, ok := c["correct_index"].(float64)
+	if !ok || ci != float64(int(ci)) || int(ci) < 0 || int(ci) >= len(opts) {
+		return what + ": content.correct_index, the number of the right option from 0"
+	}
+	return ""
+}
+
 // ValidateBuilderItem says what is wrong with an item ("" nothing), by the
 // site's own answer rules (exercise.go checkAnswer): a multiple choice's
 // options differ even ignoring case, its correct_index is among them; a
@@ -289,21 +312,8 @@ func ValidateBuilderItem(it *BuilderItem) string {
 			return "a reading: content.title and content.text"
 		}
 	case "multiplechoice":
-		opts, ok := builderStrs(c, "options")
-		if builderStr(c, "question") == "" || !ok || len(opts) < 2 || len(opts) > 6 {
-			return "a multiple choice: content.question and 2 to 6 content.options"
-		}
-		seen := map[string]bool{}
-		for _, o := range opts {
-			k := strings.ToLower(strings.TrimSpace(o))
-			if k == "" || seen[k] {
-				return "a multiple choice: options that differ (ignoring case), none empty"
-			}
-			seen[k] = true
-		}
-		ci, ok := c["correct_index"].(float64)
-		if !ok || ci != float64(int(ci)) || int(ci) < 0 || int(ci) >= len(opts) {
-			return "a multiple choice: content.correct_index, the number of the right option from 0"
+		if p := builderChoice(c, "a multiple choice"); p != "" {
+			return p
 		}
 	case "fillin":
 		q := builderStr(c, "question")
@@ -340,6 +350,36 @@ func ValidateBuilderItem(it *BuilderItem) string {
 	case "phrasebook", "listening", "image":
 		if builderStr(c, "answer") == "" {
 			return "a " + it.Type + " item: content.answer"
+		}
+		if _, ok := c["options"]; ok && it.Type != "listening" {
+			// Answered by choosing (model.IsChoice): the multiple choice's
+			// rules, and the answer is the right option (the game and the
+			// verdict show it).
+			if p := builderChoice(c, "a "+it.Type+" item with options"); p != "" {
+				return p
+			}
+			opts, _ := builderStrs(c, "options")
+			if builderStr(c, "answer") != strings.TrimSpace(opts[int(c["correct_index"].(float64))]) {
+				return "a " + it.Type + " item with options: content.answer, the right option"
+			}
+		}
+		if it.Type == "image" {
+			// The picture, through data (internal/bildoj): content.bildo, a
+			// word with a picture; or the options, each a word with a picture;
+			// or an image_url.
+			if opts, ok := builderStrs(c, "options"); ok {
+				for _, o := range opts {
+					if bildoj.ForVocab(o, "") == nil {
+						return "an image item with options: words that have a picture (internal/bildoj), not " + fmt.Sprintf("%q", o)
+					}
+				}
+			} else if w := builderStr(c, "bildo"); w != "" {
+				if bildoj.ForVocab(w, "") == nil {
+					return "an image item: content.bildo, a word that has a picture (internal/bildoj), not " + fmt.Sprintf("%q", w)
+				}
+			} else if it.ImageURL == "" {
+				return "an image item: content.bildo, content.options or image_url"
+			}
 		}
 	case "video":
 		if !strings.HasPrefix(builderStr(c, "video_url"), "https://") {

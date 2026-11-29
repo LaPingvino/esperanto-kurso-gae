@@ -92,9 +92,16 @@
     "slug": "frazo-bonvolu",
     "type": "phrasebook",
     "content": {
-      "question": "How do you say 'please' in Esperanto?",
+      "question": "Kiun vorton oni diras, kiam oni ĝentile petas ion?",
+      "questions": {
+        "en": "How do you say 'please' in Esperanto?",
+        "nl": "Hoe zeg je 'alsjeblieft' in het Esperanto?",
+        "de": "Wie sagt man 'bitte' auf Esperanto?",
+        "fr": "Comment dit-on « s'il vous plaît » en espéranto ?",
+        "es": "¿Cómo se dice «por favor» en esperanto?"
+      },
       "answer": "bonvolu",
-      "hint": "Used when making a polite request"
+      "hint": "ĝentila peto"
     },
     "tags": ["frazaro", "etiketo", "baza"],
     "source": "Praktika Esperanto",
@@ -107,9 +114,16 @@
     "slug": "frazo-dankon",
     "type": "phrasebook",
     "content": {
-      "question": "How do you say 'thank you' in Esperanto?",
+      "question": "Kion oni diras, kiam iu donis aŭ faris ion por vi?",
+      "questions": {
+        "en": "How do you say 'thank you' in Esperanto?",
+        "nl": "Hoe zeg je 'dank je' in het Esperanto?",
+        "de": "Wie sagt man 'danke' auf Esperanto?",
+        "fr": "Comment dit-on « merci » en espéranto ?",
+        "es": "¿Cómo se dice «gracias» en esperanto?"
+      },
       "answer": "dankon",
-      "hint": "Used to express gratitude"
+      "hint": "danko"
     },
     "tags": ["frazaro", "etiketo", "baza"],
     "source": "Praktika Esperanto",

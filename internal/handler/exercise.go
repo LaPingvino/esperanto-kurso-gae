@@ -204,19 +204,19 @@ func (h *ExerciseHandler) verdict(w http.ResponseWriter, r *http.Request, item *
 	}
 
 	correctAnswer := item.Answer()
-	switch item.Type {
-	case "fillin":
+	switch {
+	case item.Type == "fillin":
 		correctAnswer = strings.Join(item.GapAnswers(), " / ")
-	case "vocab":
+	case item.Type == "vocab":
 		correctAnswer = item.Word()
-	case "multiplechoice":
+	case item.IsChoice():
 		if opts, i := item.Options(), item.CorrectIndex(); i >= 0 && i < len(opts) {
 			correctAnswer = opts[i]
 		}
 	}
 	// The gloss: the word in the learner's language, for words and pictures.
 	gloss := ""
-	if item.Type == "vocab" || ItemKind(item) == "bildo" {
+	if item.Type == "vocab" || ItemKind(item) == "bildo" || item.Type == "image" {
 		gloss = DefinitionFor(item, u.Lang)
 	}
 
@@ -282,8 +282,7 @@ func checkAnswer(item *model.ContentItem, answers []string) bool {
 		first = strings.TrimSpace(answers[0])
 	}
 
-	switch item.Type {
-	case "multiplechoice":
+	if item.IsChoice() { // a multiple choice; a phrasebook or image item with options
 		opts := item.Options()
 		if len(opts) == 0 {
 			return false
@@ -293,7 +292,9 @@ func checkAnswer(item *model.ContentItem, answers []string) bool {
 			return strings.EqualFold(first, strings.TrimSpace(opts[correct]))
 		}
 		return false
+	}
 
+	switch item.Type {
 	case "fillin":
 		gapAnswers := item.GapAnswers()
 		if len(gapAnswers) == 0 || len(answers) == 0 {
