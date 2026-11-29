@@ -1,7 +1,9 @@
 package handler
 
 import (
+	"regexp"
 	"sort"
+	"strconv"
 	"strings"
 	"time"
 
@@ -248,10 +250,16 @@ func pathFrom(series []*SeriesProgress, rating, rd float64) learningPath {
 
 // spreadFrom is pathFrom for an unsure rating: started series as ever,
 // and the first new series of each level in rating ± 2·rd (A0 to B2 at
-// most), low to high.
+// most), low to high. What it offers is meant to place the learner, so:
+// a course in numbered lessons (lessonOf) is offered at its first lesson
+// not yet done, never midway (Zagreba metodo leciono 9 was), and not at
+// all while one of its lessons is under way (it is in Continue); a video
+// series (Mazi, Pasporto: watched, nothing to answer) and a series of
+// fewer than spreadMin items (one reading) are left out.
 func spreadFrom(series []*SeriesProgress, rating, rd float64) learningPath {
 	var path learningPath
 	lo, hi := rating-2*rd, min(rating+2*rd, spreadTop)
+	heads := courseHeads(series)
 	first := map[string]*SeriesProgress{}
 	for _, sp := range series {
 		switch {
@@ -260,6 +268,14 @@ func spreadFrom(series []*SeriesProgress, rating, rd float64) learningPath {
 		case sp.Started:
 			path.Continue = append(path.Continue, sp)
 		case sp.Rating >= lo && sp.Rating < hi:
+			if isVideoSeries(sp) || sp.Total < spreadMin {
+				continue
+			}
+			if fam, ok := lessonFamily(sp.Slug); ok {
+				if sp = heads[fam]; sp == nil {
+					continue // under way, or done
+				}
+			}
 			lvl := model.RatingToCEFR(sp.Rating)
 			if f := first[lvl]; f == nil || sp.Rating < f.Rating {
 				first[lvl] = sp
@@ -282,6 +298,69 @@ func spreadFrom(series []*SeriesProgress, rating, rd float64) learningPath {
 		path.Suggested = path.Suggested[:5]
 	}
 	return path
+}
+
+// spreadMin is the fewest items a series the spread offers has.
+const spreadMin = 3
+
+// isVideoSeries reports whether the series is mostly videos.
+func isVideoSeries(sp *SeriesProgress) bool { return sp.Total > 0 && 2*sp.Kinds["video"] > sp.Total }
+
+// lessonRe is a numbered lesson's slug: the course, then the lesson's
+// number, after a level letter maybe (zagr-l09, leciono-A2,
+// auskulti-skribi-a1).
+var lessonRe = regexp.MustCompile(`^(.+?)([a-cA-C]?)(\d+)$`)
+
+// lessonOf splits a course's numbered lesson (isCourse) into its course
+// and its place in it; ok false for any other series.
+func lessonOf(slug string) (family, letter string, n int, ok bool) {
+	if !isCourse(slug) {
+		return "", "", 0, false
+	}
+	m := lessonRe.FindStringSubmatch(slug)
+	if m == nil {
+		return "", "", 0, false
+	}
+	n, _ = strconv.Atoi(m[3])
+	return m[1], strings.ToLower(m[2]), n, true
+}
+
+// lessonFamily is the course a numbered lesson belongs to (lessonOf).
+func lessonFamily(slug string) (string, bool) {
+	f, _, _, ok := lessonOf(slug)
+	return f, ok
+}
+
+// courseHeads is, per course in numbered lessons, the lesson to begin it
+// at: the first not yet done; none for a course under way (a lesson
+// started and unfinished) or done.
+func courseHeads(series []*SeriesProgress) map[string]*SeriesProgress {
+	type at struct {
+		letter string
+		n      int
+	}
+	heads, pos := map[string]*SeriesProgress{}, map[string]at{}
+	busy := map[string]bool{}
+	for _, sp := range series {
+		fam, letter, n, ok := lessonOf(sp.Slug)
+		if !ok {
+			continue
+		}
+		if sp.Started && !sp.Finished() {
+			busy[fam] = true
+		}
+		if sp.Finished() {
+			continue
+		}
+		p := at{letter, n}
+		if h, seen := pos[fam]; !seen || p.letter < h.letter || (p.letter == h.letter && p.n < h.n) {
+			heads[fam], pos[fam] = sp, p
+		}
+	}
+	for fam := range busy {
+		delete(heads, fam)
+	}
+	return heads
 }
 
 // courses are the series that build up step by step and are followed

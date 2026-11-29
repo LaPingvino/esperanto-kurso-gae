@@ -22,7 +22,8 @@ func pics() []*model.ContentItem {
 // over the levels their unsure rating may be at, low to high (one per
 // level), so someone who knows more can skip ahead.
 func TestHomeNewcomer(t *testing.T) {
-	hv := buildHome(allSeries(pics(), nil, time.Now()), false, 1500, 350)
+	items := append(pics(), item("z-2", "zagr-l01", 2, 1000), item("z-3", "zagr-l01", 3, 1000), item("p-3", "participoj", 3, 1520))
+	hv := buildHome(allSeries(items, nil, time.Now()), false, 1500, 350)
 	if !hv.Intro || hv.Next == nil || hv.Next.Slug != "bildoj-objektoj" {
 		t.Fatalf("newcomer's next = %+v, want the first picture series", hv.Next)
 	}
@@ -87,10 +88,10 @@ func TestFormatProse(t *testing.T) {
 // An unsure rating spreads the suggestions over A0–B2, low to high; a sure
 // one keeps them just above the rating.
 func TestPathSpread(t *testing.T) {
-	series := allSeries([]*model.ContentItem{
+	series := allSeries(threeEach(
 		item("a-1", "a0-x", 1, 900), item("b-1", "a1-x", 1, 1100), item("c-1", "a1-y", 1, 1150),
 		item("d-1", "b1-x", 1, 1500), item("e-1", "b2-x", 1, 1700), item("f-1", "c1-x", 1, 1900),
-	}, nil, time.Now())
+	), nil, time.Now())
 	var got []string
 	for _, sp := range pathFrom(series, 1500, 350).Suggested {
 		got = append(got, sp.Slug)
@@ -104,6 +105,64 @@ func TestPathSpread(t *testing.T) {
 	}
 	if len(got) == 0 || got[0] != "b1-x" {
 		t.Errorf("sure: %v, want b1-x first", got)
+	}
+}
+
+// threeEach makes each item a series of three (the spread offers no
+// shorter one, spreadMin), the copies after it at its rating.
+func threeEach(its ...*model.ContentItem) []*model.ContentItem {
+	var out []*model.ContentItem
+	for _, it := range its {
+		out = append(out, it)
+		for k := 2; k <= 3; k++ {
+			c := item(it.Slug+"-"+itoa(k), it.SeriesSlug, k, it.Rating)
+			c.Type = it.Type
+			out = append(out, c)
+		}
+	}
+	return out
+}
+
+// The spread places a learner: a course is offered at its first lesson
+// not done (never at a later one because its level is in range), and not
+// while a lesson of it is under way; video series and series of fewer
+// than three items are left out (a playtest got Mazi, Pasporto, one-item
+// series and Zagreba metodo leciono 9).
+func TestSpreadPlaces(t *testing.T) {
+	video := func(slug, series string, order int, rating float64) *model.ContentItem {
+		it := item(slug, series, order, rating)
+		it.Type = "video"
+		return it
+	}
+	its := threeEach(
+		item("l1", "zagr-l01", 1, 950), item("l2", "zagr-l02", 1, 1000), item("l9", "zagr-l09", 1, 1450),
+		item("l12", "zagr-l12", 1, 1650), item("r", "legado-b2", 1, 1700),
+		video("m", "mazi", 1, 1100), video("ps", "pasporto", 1, 1300),
+	)
+	its = append(its, item("e1", "lit-eta-princo", 1, 1200), item("v1", "zagr-vok", 1, 1250), item("v2", "zagr-vok", 2, 1250))
+	slugs := func(p learningPath) string {
+		var s []string
+		for _, sp := range p.Suggested {
+			s = append(s, sp.Slug)
+		}
+		return strings.Join(s, " ")
+	}
+	// rd 350 at 1500: the window is 800–1800 (B2 at most)
+	if got := slugs(spreadFrom(allSeries(its, nil, time.Now()), 1500, 350)); got != "zagr-l01 legado-b2" {
+		t.Errorf("fresh: %q, want zagr-l01 (not l09, l12; no mazi, pasporto, lit-eta-princo, zagr-vok) and legado-b2", got)
+	}
+	// lessons 1 and 2 done: lesson 3 is not there, so lesson 9 is the next
+	var done []*model.Attempt
+	for _, s := range []string{"l1", "l1-2", "l1-3", "l2", "l2-2", "l2-3"} {
+		done = append(done, &model.Attempt{ContentItemID: s, Correct: true})
+	}
+	if got := slugs(spreadFrom(allSeries(its, done, time.Now()), 1500, 350)); got != "zagr-l09 legado-b2" {
+		t.Errorf("two lessons done: %q, want zagr-l09 then legado-b2", got)
+	}
+	// a lesson under way: the course is in Continue, not offered again
+	p := spreadFrom(allSeries(its, append(done, &model.Attempt{ContentItemID: "l9", Correct: true}), time.Now()), 1500, 350)
+	if got := slugs(p); got != "legado-b2" || len(p.Continue) != 1 || p.Continue[0].Slug != "zagr-l09" {
+		t.Errorf("lesson 9 under way: suggested %q, continue %d", got, len(p.Continue))
 	}
 }
 
