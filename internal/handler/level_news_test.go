@@ -1,6 +1,12 @@
 package handler
 
 import (
+	"context"
+	"io"
+	"net/http"
+	"net/http/httptest"
+	"net/url"
+	"strings"
 	"testing"
 
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/model"
@@ -56,6 +62,46 @@ func TestReachedB1Shown(t *testing.T) {
 	} {
 		if got := c.u.ReachedB1(); got != c.want {
 			t.Errorf("%v ± %v (shown %s): ReachedB1 %v, want %v", c.u.Rating, c.u.RD, c.u.CEFRLevel(), got, c.want)
+		}
+	}
+}
+
+// captureRenderer keeps the data of the last template rendered.
+type captureRenderer struct{ data map[string]interface{} }
+
+func (c *captureRenderer) ExecuteTemplate(_ io.Writer, _ string, data interface{}) error {
+	c.data, _ = data.(map[string]interface{})
+	return nil
+}
+
+// TestCrossroadsOnce: the answer that reaches B1 leads to /vojkrucigxo,
+// but not when the learner has seen it (its cookie): a playtest learner
+// dipped below B1 and back and got the full page twice.
+func TestCrossroadsOnce(t *testing.T) {
+	for _, seen := range []bool{false, true} {
+		capt := &captureRenderer{}
+		fc := &ratingContent{m: map[string]*model.ContentItem{
+			"plenigo": {Slug: "plenigo", Type: "fillin", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
+				Content: map[string]any{"question": "La ___ estas granda.", "answers": []string{"domo"}}},
+		}}
+		u := &model.User{ID: "u", Rating: 1795, RD: 199, Volatility: 0.06} // shown 1397: A2
+		fu := &ratingUsers{m: map[string]*model.User{"u": u}}
+		h := NewExerciseHandler(capt, fc, fu, &ratingAttempts{}, ratingVotes{})
+		r := httptest.NewRequest(http.MethodPost, "/ekzerco/plenigo/provo", strings.NewReader(url.Values{"answer": {"domo"}}.Encode()))
+		r.Header.Set("Content-Type", "application/x-www-form-urlencoded")
+		r.SetPathValue("slug", "plenigo")
+		if seen {
+			r.AddCookie(&http.Cookie{Name: handoffSeenCookie, Value: "1"})
+		}
+		c := *u
+		r = r.WithContext(context.WithValue(r.Context(), UserContextKey, &c))
+		h.SubmitAttempt(httptest.NewRecorder(), r)
+		if !fu.m["u"].ReachedB1() {
+			t.Fatalf("the answer didn't reach B1: %v ± %v", fu.m["u"].Rating, fu.m["u"].RD)
+		}
+		cont, _ := capt.data["ContinueHref"].(string)
+		if got := cont == "/vojkrucigxo"; got == seen {
+			t.Errorf("seen %v: Daŭrigi leads to %q", seen, cont)
 		}
 	}
 }

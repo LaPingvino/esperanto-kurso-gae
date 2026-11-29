@@ -240,10 +240,12 @@ func (h *ExerciseHandler) verdict(w http.ResponseWriter, r *http.Request, item *
 	levelUp, handoff := levelNews(u, after)
 
 	// Daŭrigi: on through the series, else the recommendation, else home. The
-	// step that reaches B1 leads to the crossroads with angla.org, once.
+	// step that reaches B1 leads to the crossroads with angla.org, once: not
+	// again after a dip below B1 and back (the page's cookie says it was seen).
+	_, seen := r.Cookie(handoffSeenCookie)
 	cont := "/"
 	switch {
-	case handoff:
+	case handoff && seen != nil:
 		cont = "/vojkrucigxo"
 	case r.FormValue("ripeto") == "1":
 		cont = "/ripetoj?plu=1" // a repetition session: on to its next card (eo-ripetoj.js)
