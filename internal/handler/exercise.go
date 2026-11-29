@@ -237,13 +237,13 @@ func (h *ExerciseHandler) verdict(w http.ResponseWriter, r *http.Request, item *
 
 	nextSlug, harderSlug, easierSlug := nextSlugs(ctx, newUserR, newUserRD, slug, h.content)
 	nextInSeries := nextSeriesItem(ctx, item, h.content)
-	levelUp := model.RatingToCEFR(newUserR) != model.RatingToCEFR(u.Rating) && newUserR > u.Rating && after.Placed()
+	levelUp, handoff := levelNews(u, after)
 
 	// Daŭrigi: on through the series, else the recommendation, else home. The
 	// step that reaches B1 leads to the crossroads with angla.org, once.
 	cont := "/"
 	switch {
-	case levelUp && after.ReachedB1() && !u.ReachedB1():
+	case handoff:
 		cont = "/vojkrucigxo"
 	case r.FormValue("ripeto") == "1":
 		cont = "/ripetoj?plu=1" // a repetition session: on to its next card (eo-ripetoj.js)
@@ -285,7 +285,7 @@ func (h *ExerciseHandler) verdict(w http.ResponseWriter, r *http.Request, item *
 		"HarderSlug":      harderSlug,
 		"EasierSlug":      easierSlug,
 		"NextInSeries":    nextInSeries,
-		"CEFRLevel":       model.RatingToCEFR(newUserR),
+		"CEFRLevel":       after.CEFRLevel(),
 		"LevelUp":         levelUp,
 		"StreakDays":      streak,
 		"StreakMilestone": milestone,
@@ -302,6 +302,27 @@ func (h *ExerciseHandler) verdict(w http.ResponseWriter, r *http.Request, item *
 	if err := h.tmpl.ExecuteTemplate(w, "rezulto.html", data); err != nil {
 		http.Error(w, err.Error(), http.StatusInternalServerError)
 	}
+}
+
+// levelNews is what a verdict says about the learner's level, before and
+// after the answer. up: the level the site shows (User.CEFRLevel, the
+// cautious rating − 2·RD) rose, once the learner is placed; never the raw
+// rating, which would announce a level the header doesn't show (a playtest
+// got "new level: C1" while shown B1). handoff: this step reached B1
+// (User.ReachedB1), which leads to the crossroads with angla.org; it
+// needn't coincide with a step of the shown level.
+func levelNews(before, after *model.User) (up, handoff bool) {
+	at := func(l string) int {
+		for i, x := range Levels {
+			if x == l {
+				return i
+			}
+		}
+		return -1
+	}
+	up = after.Placed() && at(after.CEFRLevel()) > at(before.CEFRLevel())
+	handoff = after.ReachedB1() && !before.ReachedB1()
+	return up, handoff
 }
 
 // settle applies an answer that moves the ratings at once (c: a checkpoint
