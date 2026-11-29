@@ -182,6 +182,39 @@ func (s *ContentStore) PatchContentFields(ctx context.Context, item *model.Conte
 	return nil
 }
 
+// UpdateInTx reads an item and, in the same transaction, writes back what fn
+// made of it: a check and a change no edit can come between. An error from
+// fn writes nothing and is returned. The rating fields and the author are
+// kept as read.
+func (s *ContentStore) UpdateInTx(ctx context.Context, slug string, fn func(*model.ContentItem) error) error {
+	key := s.contentKey(slug)
+	_, err := s.db.RunInTransaction(ctx, func(tx *datastore.Transaction) error {
+		var e contentEntity
+		if err := tx.Get(key, &e); err != nil {
+			return err
+		}
+		it, err := entityToContent(slug, &e)
+		if err != nil {
+			return err
+		}
+		if err := fn(it); err != nil {
+			return err
+		}
+		ne, err := contentToEntity(it)
+		if err != nil {
+			return err
+		}
+		ne.Rating, ne.RD, ne.Volatility, ne.VoteScore, ne.AuthorID = e.Rating, e.RD, e.Volatility, e.VoteScore, e.AuthorID
+		ne.CreatedAt, ne.UpdatedAt = e.CreatedAt, time.Now()
+		_, err = tx.Put(key, ne)
+		return err
+	})
+	if err == nil {
+		s.bumpVersion(ctx)
+	}
+	return err
+}
+
 // UpdateDefinition writes text into content["definitions"]["lang"] for a vocab item.
 func (s *ContentStore) UpdateDefinition(ctx context.Context, slug, lang, text string) error {
 	key := s.contentKey(slug)

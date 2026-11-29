@@ -385,7 +385,11 @@ func TestRenderPhrasebookAndImages(t *testing.T) {
 	if len(seen) != 3 {
 		t.Errorf("kinds %v", seen)
 	}
-	card := seedItem(t, "frazo-dankon")
+	// a phrasebook card without options (the retired seed card frazo-dankon)
+	card := &model.ContentItem{Slug: "frazo-dankon", Type: "phrasebook", Content: map[string]any{
+		"question":  "Kion oni diras, kiam iu donis aŭ faris ion por vi?",
+		"questions": map[string]any{"en": "How do you say 'thank you' in Esperanto?", "nl": "Hoe zeg je 'dank je' in het Esperanto?"},
+		"answer":    "dankon", "hint": "danko"}}
 	out := render(card, "nl")
 	if !strings.Contains(out, `id="karto"`) || !strings.Contains(out, "Kion oni diras, kiam iu donis") || !strings.Contains(out, "Hoe zeg je") {
 		t.Errorf("frazo-dankon: not an Esperanto card with the Dutch beside it")

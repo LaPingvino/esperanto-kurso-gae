@@ -28,6 +28,9 @@ builder API. Code: `internal/handler/builder.go`; client: `scripts/builder.sh`.
 | `GET /builder-api/legvortoj` | the plan for the old `voc-auto-*` word cards, and its fingerprint (changes nothing) |
 | `POST /builder-api/legvortoj/apply` | `{"fingerprint": "…"}`: carry out exactly that plan → `{"run": "lv-…"}` |
 | `POST /builder-api/legvortoj/undo` | `{"run": "lv-…"}`: put back what that run changed |
+| `GET /builder-api/seed` | the plan for bringing live seed items up to the deployed seed, and its fingerprint (changes nothing) |
+| `POST /builder-api/seed/apply` | `{"fingerprint": "…"}`: carry out exactly that plan → `{"run": "ss-…"}` |
+| `POST /builder-api/seed/undo` | `{"run": "ss-…"}`: put back what that run changed |
 
 An item: `{"slug", "type", "content", "tags", "source", "series_slug",
 "series_order", "series_label", "series_parent", "level" | "rating", "trusted"}`.
@@ -55,7 +58,8 @@ one bad item and nothing is written.
 - The builder changes **only its own items**. Adding over a slug that isn't
   the builder's is refused (400), and publishing or unpublishing one is
   refused (409). So it can never overwrite seed, admin or community content,
-  or publish someone else's pending item.
+  or publish someone else's pending item. Two narrow, undoable exceptions,
+  below: the old `voc-auto-*` word cards, and seed changes.
 - `unpublish --all` also sends back builder items that an admin approved by
   hand; approve them again afterwards if that wasn't meant.
 - **Undo in one call:** `scripts/builder.sh unpublish --all` puts every
@@ -115,3 +119,40 @@ scripts/builder.sh legvortoj                 # the plan: counts, actions, finger
 scripts/builder.sh legvortoj-apply FP        # carry it out; prints the run id (also in the App Engine log)
 scripts/builder.sh legvortoj-undo lv-…       # the undo
 ```
+
+## Seed changes (`seed`)
+
+A changed seed file reaches the site without an admin seed load. Code:
+`internal/seedsync` (the plan), `internal/handler/builder_seed.go`.
+
+- **Both ends are in the deployed binary.** The target is the seed
+  (`seed/*.json`); the original is the seed's earlier version, in
+  `seed/was/*.json`, written by `cmd/seed-was` from the git revision before
+  the change. The builder sends only the fingerprint of the plan it read.
+- **A patch** writes only the content keys the seed changed, and only where
+  the live item still has, on each of them, an earlier seed version's
+  value. Everything else stays as it is live (tags, series labels set on the
+  site, the rating learned from attempts).
+- **An admin edit is never overwritten.** A live item that differs on those
+  keys is skipped and reported ("edited on the site since the seed"); fix
+  it by hand, or leave it.
+- **A retire** hides an item the seed no longer has (status `retired`: in no
+  list, its page 404s; nothing is deleted). It only does so while the live
+  item is an earlier seed version whole.
+- **Only seed items are touched** (`AuthorID` `seed`), and they keep that
+  mark, so no other builder call can change them. Each check and write is
+  one Datastore transaction.
+- **Each item records what the run changed**, under `content.seed_undo`:
+  the run id, `"by": "builder"`, the values before, and the state after.
+  Undo puts these back only where nothing changed since the run.
+
+```sh
+# with the seed change, before the commit:
+go run ./cmd/seed-was REV^ > seed/was/YYYYMMDD-REV.json   # REV^: the revision before the change
+# after the deploy:
+scripts/builder.sh seed                      # the plan: counts, actions, skipped (and why), fingerprint
+scripts/builder.sh seed-apply FP             # carry it out; prints the run id (also in the App Engine log)
+scripts/builder.sh seed-undo ss-…            # the undo
+```
+
+Runs: `ss-20261129T…` (see GAPS.md, "A0 meanings"): the 116 A0 meanings.

@@ -9,6 +9,7 @@ import (
 	"strings"
 
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/legvortoj"
+	"github.com/LaPingvino/esperanto-kurso-gae/internal/seedsync"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/model"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/store"
 )
@@ -211,7 +212,7 @@ func (h *ContentHandler) ShowExercise(w http.ResponseWriter, r *http.Request) {
 	}
 
 	item, err := h.content.GetBySlug(r.Context(), slug)
-	if err != nil || item == nil {
+	if err != nil || item == nil || item.Status == seedsync.RetiredStatus {
 		http.NotFound(w, r)
 		return
 	}

@@ -62,8 +62,8 @@ excerpts (8, B1–C1), Mazi and Pasporto videos, two articles (C1).
    kvankam/malgraŭ, aspect with ek- and -ad-, poetic elision — not taught.
 5. **Exercise kinds:** ~~no image items, only 2 phrasebook items (and those
    ask in English)~~ (closed 2026-11-29: *Frazaro* and four picture series,
-   below; the two old cards ask in Esperanto in `seed/`, live after a patch
-   load); still no listening items: no licence-clean voice yet, see
+   below; the two old cards are retired from `seed/`, the new series covers
+   them); still no listening items: no licence-clean voice yet, see
    *Listening: options* below.
 6. **Vocab without meanings:** 335 vocab cards have no definition in any
    language (auto-made from literature readings: Zamenhof's speeches 97,
@@ -306,8 +306,9 @@ multiple choice (`model.ContentItem.IsChoice`, `checkAnswer`), so it is
 checkable and moves Glicko. The game asks it as a multiple choice. A phrasebook item without options stays the
 self-judged flip card. Every item may carry `content.questions` (the
 situation in the learner's languages): the page shows it beside the
-Esperanto, never in its place. The new series don't use it, but the two old
-seed cards do (en, nl, de, fr, es). The dialogues are one series, `frazaro`,
+Esperanto, never in its place. The new series don't use it (the two old
+seed cards `frazo-bonvolu` and `frazo-dankon` did; they are retired: the
+series *Ĝentilaj vortoj* asks for bonvolu and dankon in context). The dialogues are one series, `frazaro`,
 and each has its phrases under it (`<slug>-ekz`, `series_parent`):
 
 | Topic | Dialogue (start) | Phrases |
@@ -400,10 +401,11 @@ applies too, so the picture choices (alt text) and `96-bildekzercoj.json`
 **Live:** the builder's items (61 picture cards, 61 picture choices, 32
 picture exercises) were updated one by one through the builder API, from
 their live state with only the meanings changed. The 116 seed cards
-(`vortaro-*`) are the seed's, which the builder may not change: they wait
-on an admin load of `seed/a0-glosoj.json` (only those 116, with their live
-tags, series and rating) in patch mode (`/admin`, seed). Load it soon: a
-patch load overwrites an admin edit made to one of them since 2026-11-29.
+(`vortaro-*`) are the seed's: they go live through the builder's seed
+sync (docs/BUILDER.md, "Seed changes"; earlier versions in
+`seed/was/20261129-d967ce5.json`), which writes only their meanings and
+skips any card edited on the site since. Applied 2026-11-29 (see the run
+below).
 
 **For a native check** (left as they are):
 
@@ -505,7 +507,7 @@ current branches land.
 - **The Privat and Kabe excerpts and their auto-vocab** — in copyright (above); replace with Zamenhof/Grabowski PD texts.
 - **The duplicate series `literatura` / `literaturo`** — one is enough (8 + 8 readings, overlapping).
 - **Duplicate tags** (`grava-esprimo`/`grava_esprimo`, `tago-en-la-semajno`/`tago_en_la_semajno`) — one spelling.
-- ~~**The phrasebook items that ask in English**~~ — `frazo-bonvolu` and `frazo-dankon` ask in Esperanto in `seed/bazaj-ekzercoj.json`, with the English and four other languages under `content.questions` (gap 5, below). Live only after the two items are patched (they are seed items, which the builder may not touch).
+- ~~**The phrasebook items that ask in English**~~ — `frazo-bonvolu` and `frazo-dankon`: retired from `seed/bazaj-ekzercoj.json` (the phrasebook series `frazaro-gxentilaj-vortoj` covers them, gap 5). They were never live (the file was never loaded), so the seed sync found nothing to hide; were they ever loaded from an old copy, `scripts/builder.sh seed` retires them (status `retired`, undoable).
 - **The legacy `question`/`answer` keys on readings** (21 readings, mostly empty) — dead data.
 - **The Honorlisto (hall of fame)** — a rating leaderboard serves neither the course nor the path to English.
 - **Video items without exercises** (Mazi 24, Pasporto 32, music 8) — they are passive; keep them only if they get comprehension questions, and check that the YouTube embeds still play.

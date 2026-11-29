@@ -3,6 +3,7 @@ package handler
 import (
 	"context"
 	"encoding/json"
+	"fmt"
 	"net/http"
 	"net/http/httptest"
 	"strings"
@@ -38,6 +39,19 @@ func (f *fakeContent) PatchContentFields(_ context.Context, it *model.ContentIte
 		c.Status = old.Status
 	}
 	f.m[it.Slug] = &c
+	return nil
+}
+func (f *fakeContent) UpdateInTx(_ context.Context, slug string, fn func(*model.ContentItem) error) error {
+	old, ok := f.m[slug]
+	if !ok {
+		return fmt.Errorf("no item %s", slug)
+	}
+	c := *old
+	if err := fn(&c); err != nil {
+		return err
+	}
+	c.Rating, c.RD, c.Volatility, c.VoteScore, c.AuthorID = old.Rating, old.RD, old.Volatility, old.VoteScore, old.AuthorID
+	f.m[slug] = &c
 	return nil
 }
 func (f *fakeContent) UpdateRating(_ context.Context, slug string, r, rd, vol float64) error {

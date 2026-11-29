@@ -31,7 +31,9 @@ package handler
 //	POST /builder-api/unpublish  {"slugs"|"series"|"all"} → pending    (builder items only)
 //	POST /builder-api/review     the same as unpublish, by its other name: "mark for review"
 //	GET  /builder-api/legvortoj, POST …/apply, …/undo   the cleanup of the old voc-auto-* cards
-//	                             (builder_legvortoj.go): the one path to items not the builder's
+//	                             (builder_legvortoj.go): a path to items not the builder's
+//	GET  /builder-api/seed, POST …/apply, …/undo   seed changes onto unedited live seed items
+//	                             (builder_seed.go): the other path, undoable too
 
 import (
 	"context"
@@ -40,6 +42,7 @@ import (
 	"encoding/hex"
 	"encoding/json"
 	"fmt"
+	"io/fs"
 	"net"
 	"net/http"
 	"regexp"
@@ -51,6 +54,7 @@ import (
 
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/bildoj"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/model"
+	seedpkg "github.com/LaPingvino/esperanto-kurso-gae/seed"
 )
 
 // BuilderOrigin is the AuthorID every builder-made item carries.
@@ -63,6 +67,7 @@ type builderStore interface {
 	PatchContentFields(ctx context.Context, item *model.ContentItem) error
 	ListForAdmin(ctx context.Context, statusFilter string, limit int) ([]*model.ContentItem, error)
 	UpdateRating(ctx context.Context, slug string, rating, rd, volatility float64) error
+	UpdateInTx(ctx context.Context, slug string, fn func(*model.ContentItem) error) error
 }
 
 // BuilderAPI serves /builder-api/….
@@ -70,6 +75,8 @@ type BuilderAPI struct {
 	content builderStore
 	keyHash string // lower-case hex SHA-256 of the key; "" the API is off
 	tries   *builderLimiter
+	seedFS  fs.FS // the seed (seed.FS) and its earlier versions (seed.Was): builder_seed.go
+	wasFS   fs.FS
 }
 
 // NewBuilderAPI makes the API; keyHash is the key's SHA-256 in hex ("" off).
@@ -78,6 +85,8 @@ func NewBuilderAPI(content builderStore, keyHash string) *BuilderAPI {
 		content: content,
 		keyHash: strings.ToLower(strings.TrimSpace(keyHash)),
 		tries:   &builderLimiter{max: 20, window: 15 * time.Minute, seen: map[string][]time.Time{}},
+		seedFS:  seedpkg.FS,
+		wasFS:   seedpkg.Was,
 	}
 }
 
@@ -90,6 +99,7 @@ func (b *BuilderAPI) Routes(mux *http.ServeMux) {
 	mux.HandleFunc("POST /builder-api/unpublish", b.setStatus("pending"))
 	mux.HandleFunc("POST /builder-api/review", b.setStatus("pending"))
 	b.legvortojRoutes(mux)
+	b.seedRoutes(mux)
 }
 
 // builderLimiter counts wrong keys per address.

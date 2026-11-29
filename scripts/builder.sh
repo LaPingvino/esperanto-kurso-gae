@@ -10,6 +10,9 @@
 #   scripts/builder.sh legvortoj               # the plan for the old voc-auto-* word cards (changes nothing)
 #   scripts/builder.sh legvortoj-apply FP      # carry out the plan with that fingerprint → a run id
 #   scripts/builder.sh legvortoj-undo RUN      # put back what that run changed
+#   scripts/builder.sh seed                    # the plan for live seed items: the deployed seed's changes (changes nothing)
+#   scripts/builder.sh seed-apply FP           # carry out the plan with that fingerprint → a run id
+#   scripts/builder.sh seed-undo RUN           # put back what that run changed
 # The key stays in its file (never on the command line): $EK_BUILDER_KEY_FILE,
 # default ~/.config/esperanto-kurso-builder/key. Site: $EK_SITE (default https://esperanto-kurso.net).
 set -euo pipefail
@@ -46,5 +49,11 @@ legvortoj-apply) # in batches: the same run, the next fingerprint, until nothing
   done
   echo "run $run (undo: $0 legvortoj-undo $run)" ;;
 legvortoj-undo) post legvortoj/undo "$(jq -n --arg r "${1:?a run id, lv-…}" '{run: $r}')" ;;
-*) echo "usage: $0 read [QUERY] | get SLUG | add FILE... | load DIR | publish|unpublish SLUG...|--series S|--all | legvortoj | legvortoj-apply FP | legvortoj-undo RUN" >&2; exit 2 ;;
+seed) curl -sS --fail-with-body "${ua[@]}" -H @"$hdr" "$site/builder-api/seed" | jq '{fingerprint, counts, actions: (.actions | group_by(.kind) | map({key: .[0].kind, value: map(.slug + (if .keys then " " + (.keys | join(",")) else "" end))}) | from_entries), skipped}' ;;
+seed-apply)
+  res=$(post seed/apply "$(jq -n --arg f "${1:?the fingerprint from: builder.sh seed}" '{fingerprint: $f}')")
+  echo "$res"; run=$(jq -r .run <<<"$res")
+  if [ -n "$run" ]; then echo "run $run (undo: $0 seed-undo $run)"; fi ;;
+seed-undo) post seed/undo "$(jq -n --arg r "${1:?a run id, ss-…}" '{run: $r}')" ;;
+*) echo "usage: $0 read [QUERY] | get SLUG | add FILE... | load DIR | publish|unpublish SLUG...|--series S|--all | legvortoj | legvortoj-apply FP | legvortoj-undo RUN | seed | seed-apply FP | seed-undo RUN" >&2; exit 2 ;;
 esac
