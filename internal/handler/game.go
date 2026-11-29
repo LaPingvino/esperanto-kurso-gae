@@ -15,10 +15,11 @@ import (
 // The game (game/, "la ludo": the course played as a game, served at
 // /ludo/) keeps its progress on the player's account through two endpoints:
 //
-//   - POST /ekzerco/{slug}/provo — the site's own, for a fill-in the player
-//     TYPED in the game. Only typed answers go there, so only they move the
-//     ratings: picking among the game's tiles is easier than typing, and the
-//     Glicko ratings are calibrated on typing.
+//   - POST /ekzerco/{slug}/provo — the site's own, for every course exercise
+//     answered in the game. Typed in every gap it is a checkpoint and moves
+//     the ratings at once; built from tiles (with ?elektoj=, the tiles per
+//     tiled gap) or a multiple choice it is a pick, which waits on the
+//     account's stack for the next checkpoint (internal/stako).
 //   - GET / POST /ludo-progreso — the game's stars per lesson. A POST
 //     carries the game's stars ("steloj": "slug=n", comma-joined), merged into the
 //     account by taking the larger per lesson (model.MergeGameStars); both

@@ -19,7 +19,7 @@ import (
 // The bonus games (Vortludo, Vetkuro) played headless against the stub site,
 // and the typed-answer input's x- and h-systems over every typed answer of
 // the course. Neither game sends anything to the site (only a course
-// exercise's typed answer moves the ratings).
+// exercise's answer counts for the ratings).
 
 // hSpell writes s in the h-system (ĉ → ch, ŭ → u), ASCII for a key script.
 func hSpell(s string) string {
@@ -282,8 +282,15 @@ return pics > 0;
 		playArgs(t, d, append([]string{"play", "-base", s.srv.URL + "/ludo/", "-room", "rm_tall", "-steps", fmt.Sprint(steps(keys)), "-keys", strings.Join(keys, ",")}, shot("vetkuro-"+name+"-rm_tall")...),
 			`global.scr == 9 && global.rc_state == 1 && (`+strings.ReplaceAll(pick, "[q]", "[global.rc_q]")+`) && global.ovf == 0`)
 	}
-	if len(s.posts) != 0 {
-		t.Errorf("Vetkuro posted %q", s.posts)
+	// the vocabulary place played on the way, by tiles, went as picks; Vetkuro sends nothing
+	own := map[string]bool{}
+	for _, e := range c.Place(slug).Ex {
+		own[e.Slug] = true
+	}
+	for _, p := range s.posts {
+		if f := strings.Fields(p); !strings.Contains(p, " elektoj=") || !own[f[0]] {
+			t.Errorf("Vetkuro posted %q", p)
+		}
 	}
 }
 
@@ -432,8 +439,8 @@ return 0;
 	keys = append(keys[:len(keys)-2], "up:1", ":1", "up:1", ":1", "up:1", ":1", "up:1", ":1", "up:1", ":1", "enter:1", ":4") // Bonuso: Konstrui (before Memoro and Frazotrajno)
 	args := append([]string{"play", "-base", s.srv.URL + "/ludo/?leciono=" + slug, "-room", "rm_tall", "-steps", fmt.Sprint(steps(keys) + 10), "-keys", strings.Join(keys, ",")}, shot("konstrui-bonuso-rm_tall")...)
 	playArgs(t, gameDir(t, c), args, fmt.Sprintf(`global.scr == 11 && global.kb_place == 1 && global.kb_pn == %d && global.ovf == 0`, want))
-	if len(s.posts) != 0 {
-		t.Errorf("Konstrui posted %q", s.posts)
+	if ps := typedPosts(s.posts); len(ps) != 0 { // the place on the way sends its tile picks
+		t.Errorf("Konstrui posted %q", ps)
 	}
 }
 
@@ -565,8 +572,8 @@ return 0;
 	keys = append(keys[:len(keys)-2], "up:1", ":1", "up:1", ":1", "up:1", ":1", "up:1", ":1", "enter:1", ":4") // Bonuso: Memoro (before Frazotrajno)
 	args := append([]string{"play", "-base", s.srv.URL + "/ludo/?leciono=" + slug, "-room", "rm_tall", "-steps", fmt.Sprint(steps(keys) + 10), "-keys", strings.Join(keys, ",")}, shot("memoro-bonuso-rm_tall")...)
 	playArgs(t, gameDir(t, c), args, fmt.Sprintf(`global.scr == 12 && global.mm_place == 1 && global.mm_pn == %d && global.ovf == 0`, want))
-	if len(s.posts) != 0 {
-		t.Errorf("Memoro posted %q", s.posts)
+	if ps := typedPosts(s.posts); len(ps) != 0 { // the place on the way sends its tile picks
+		t.Errorf("Memoro posted %q", ps)
 	}
 }
 
@@ -887,8 +894,8 @@ return 0;
 	keys = append(keys[:len(keys)-2], "up:1", ":1", "up:1", ":1", "up:1", ":1", "up:1", ":1", "up:1", ":1", "up:1", ":1", "enter:1", ":4") // Bonuso: Vortpluvo (before Konstrui, Memoro and Frazotrajno)
 	args := append([]string{"play", "-base", s.srv.URL + "/ludo/?leciono=" + slug, "-room", "rm_tall", "-steps", fmt.Sprint(steps(keys) + 10), "-keys", strings.Join(keys, ",")}, shot("vortpluvo-bonuso-rm_tall")...)
 	playArgs(t, gameDir(t, c), args, fmt.Sprintf(`global.scr == 14 && global.pv_place == 1 && global.pv_pn == %d && global.ovf == 0`, want))
-	if len(s.posts) != 0 {
-		t.Errorf("Vortpluvo posted %q", s.posts)
+	if ps := typedPosts(s.posts); len(ps) != 0 { // the place on the way sends its tile picks
+		t.Errorf("Vortpluvo posted %q", ps)
 	}
 }
 

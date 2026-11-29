@@ -85,7 +85,11 @@ func newStubSiteOf(t *testing.T, items []*model.ContentItem) *stubSite {
 			http.NotFound(w, r)
 			return
 		}
-		s.posts = append(s.posts, it.Slug+" "+strings.Join(r.Form["answer"], "|"))
+		post := it.Slug + " " + strings.Join(r.Form["answer"], "|")
+		if e := r.Form.Get("elektoj"); e != "" {
+			post += " elektoj=" + e // a pick among tiles (internal/stako)
+		}
+		s.posts = append(s.posts, post)
 		s.attempts = append(s.attempts, &model.Attempt{ContentItemID: it.Slug, Correct: checkAnswer(it, r.Form["answer"])})
 	})
 	s.srv = httptest.NewServer(mux)
@@ -272,7 +276,11 @@ func TestPlayEachPart(t *testing.T) {
 		set("phrase", kinds['H'])
 		set("video", p.Kind == 'V')
 	}
-	if len(picks) != 6 {
+	want := 6
+	if picks["phrase"] == "" {
+		want-- // the phrasebook's items all have options now: multiple choice ('M'), no typed 'H' left
+	}
+	if len(picks) != want {
 		t.Fatalf("not every part found: %v", picks)
 	}
 	never := func(int) bool { return false }
@@ -295,9 +303,10 @@ func TestPlayEachPart(t *testing.T) {
 // TestSyncWithSite: progress made on the site comes into the game (a place
 // whose exercises were all answered rightly there: done; the account's
 // stars); a Zagreb lesson played with its first fill-in by tiles and the
-// others typed sends exactly the typed ones to the site (the first refused
-// once: retried), all judged right there by checkAnswer; the stars end on
-// the account; the game's queue is empty.
+// others typed sends every fill-in to the site, the tiled one as a pick
+// (elektoj: its tiles), the typed ones without (the first refused once:
+// retried), all judged right there by checkAnswer; the stars end on the
+// account; the game's queue is empty.
 func TestSyncWithSite(t *testing.T) {
 	gameviber(t)
 	s := newStubSite(t)
@@ -322,8 +331,17 @@ func TestSyncWithSite(t *testing.T) {
 		`stars_get("zagr-l01-teksto") == 3 && stars_get("gramatiko-mc.1") == 1 && stars_get("vortaro-koloro.1") == 2 && global.ob_n == 0 && global.sync_ok && global.acclang == "en"`)
 	s.mu.Lock()
 	defer s.mu.Unlock()
-	if len(s.posts) != len(fills)-1 {
-		t.Errorf("%d attempts posted, want the %d typed fill-ins: %q", len(s.posts), len(fills)-1, s.posts)
+	if len(s.posts) != len(fills) {
+		t.Errorf("%d attempts posted, want the %d fill-ins: %q", len(s.posts), len(fills), s.posts)
+	}
+	picks := 0
+	for _, p := range s.posts {
+		if strings.Contains(p, " elektoj=") {
+			picks++
+		}
+	}
+	if picks != 1 {
+		t.Errorf("%d posted as picks (with elektoj), want the 1 tiled: %q", picks, s.posts)
 	}
 	for _, a := range s.attempts[len(mc.Ex):] {
 		if !a.Correct {
@@ -366,4 +384,16 @@ func TestSyncOffline(t *testing.T) {
 	if len(s.posts) != typed+1 || s.stars["zagr-l01-teksto"] != 3 || s.stars["zagr-l03-teksto"] != 2 {
 		t.Errorf("after reopening: %d attempts (want %d), stars %v", len(s.posts), typed+1, s.stars)
 	}
+}
+
+// typedPosts are the posts that are no pick among tiles: a bonus game must
+// send none (the course place played on the way to it sends its picks).
+func typedPosts(posts []string) []string {
+	var out []string
+	for _, p := range posts {
+		if !strings.Contains(p, " elektoj=") {
+			out = append(out, p)
+		}
+	}
+	return out
 }

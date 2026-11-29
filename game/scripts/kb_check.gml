@@ -1,7 +1,7 @@
 // kb_check(gave_up): Kontroli on Konstrui — right when the placed pieces
 // spell the word (pieces that spell it otherwise would be the same word);
 // "Mi ne scias" (gave_up) is a wrong one. Nothing goes to the site: only a
-// course exercise's typed answer moves the ratings.
+// course exercise's answer counts for the ratings.
 if (global.fb != 0) exit;
 if (!argument0 && global.kb_n == 0) exit;
 global.kb_tries += 1;

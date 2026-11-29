@@ -28,6 +28,8 @@ type User struct {
 	// Spuro is the spaced-repetition trace (internal/ripetoj): per item
 	// answered its last day, answer count and last grade, packed small.
 	Spuro         []byte    `firestore:"-"`
+	// Stako is the stack of picks waiting for a checkpoint (internal/stako).
+	Stako         []byte    `firestore:"-"`
 	Favorites     []string  `firestore:"favorites"`
 	KeepDataDays  int       `firestore:"keep_data_days"` // -1=never delete, 0=default, >0=days of inactivity
 	StreakDays    int       `firestore:"streak_days"`

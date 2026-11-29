@@ -304,7 +304,7 @@ foriras de amiko. Kion vi diras?"), and the learner chooses the phrase to
 say from three or four. That is a `phrasebook` item with `options`,
 `correct_index` and `answer` (the right option). The site judges it like a
 multiple choice (`model.ContentItem.IsChoice`, `checkAnswer`), so it is
-checkable and moves Glicko. The game asks it as a multiple choice. A phrasebook item without options stays the
+checkable, and counts for Glicko as a pick (the stack, below). The game asks it as a multiple choice. A phrasebook item without options stays the
 self-judged flip card. Every item may carry `content.questions` (the
 situation in the learner's languages): the page shows it beside the
 Esperanto, never in its place. The new series don't use it (the two old
@@ -522,9 +522,9 @@ plays before a press). `content/builder/auskultado.py` writes
   word's meaning (from the course's vocab cards). The builder refuses a
   listening item with `content.word` or `title`, or a `sono` without a
   recording; `TestRenderListening` checks every item's page.
-- **Ratings:** a typed answer moves both Glicko ratings; a pick does not
-  (`handler.MovesRatings`), its attempt, streak and repetition grade still
-  count. Distractor words are whole words of the course's vocab cards (no
+- **Ratings:** a typed answer moves both Glicko ratings at once; a pick
+  waits on the stack (*Picks stack up*, below), its attempt, streak and
+  repetition grade counting at once. Distractor words are whole words of the course's vocab cards (no
   bare Zagreb roots).
 - **Typing:** every typed answer of the site (fill-ins, vocab, listening,
   typed pictures, alternatives) is now judged in the x- and h-systems too
@@ -536,11 +536,53 @@ plays before a press). `content/builder/auskultado.py` writes
 - The game (`/ludo/`) leaves listening items out until GameViber can play a
   streamed sound.
 
-Open: the older choice kinds (multiple choice, picture choice, phrasebook
-choice) still move the ratings on the site, unlike the game's rule (*only
-typed answers move Glicko*, game/DESIGN.md); whether to make it site-wide is
-Joop's call. More listening needs more words recorded (A2: `go run
+Settled: picks stack up (below). More listening needs more words recorded (A2: `go run
 ./cmd/lingualibre -levels A0,A1,A2`), or sentences (the Piper voice).
+
+## Picks stack up (2026-11-29)
+
+Every answer chosen among options moves the Glicko ratings only at the next
+**checkpoint**, together, guess-corrected (`internal/stako`, Joop's design).
+Before, picks among listening options moved nothing, the older choice kinds
+moved the ratings at once, and the game sent typed answers only.
+
+- **A pick** is any answer chosen among options, on the site and in the
+  game: multiple choice (reading comprehension too), picture choice,
+  phrasebook choice, a listening choice, the reading's word practice
+  (`/legado/…/vortoj`), "Mi ne scias" on a choice item, and in the game a
+  multiple choice or a gap filled from tiles (`?elektoj=4,5`: the tiles per
+  tiled gap). It is recorded on the account's stack with its guess chance
+  *g* = 1/n among n options (the product over tiled gaps; at most ½). Only
+  an item's first answer counts: a retry of an item on the stack, pending or
+  settled in the last 24 h, adds nothing.
+- **A checkpoint** settles the stack: a typed answer, or a multiple choice
+  marked `content.checkpoint: true` (an end-of-series test; the builder
+  takes the flag on multiple choice only). A checkpoint's own answer moves
+  the ratings at once (a checkpoint choice's guess-corrected too).
+- **Settling:** the learner gets one Glicko-2 rating period with the
+  checkpoint and every pending pick; each pick's item is updated against the
+  learner as they were. A pick counts with the expected score
+  *g* + (1−*g*)·*E* (the 3PL-style correction; `glicko.Result.Guess`, the
+  item's side `OpponentGuess`), so a right pick among two says less than one
+  among six, and guessing at random loses rating on average. **Weights**
+  (`glicko.Result.Weight`, scaling both the pull and the information):
+  checkpoint right, every pick 1; checkpoint wrong, a right pick ¼ (likely
+  luck: guessing through tiles gains next to nothing), a wrong pick still 1.
+- **Bounds:** the stack lives on the account (Datastore `User.pick_stack`,
+  JSON, noindex), the same for a signed-out visitor, whose progress is an
+  anonymous account already. At most 20 picks wait (a settle reads and
+  writes at most 20 items), 40 entries in all; a pick older than 24 h is
+  dropped unapplied. Signing in merges the stacks (per item the earlier
+  pick). A version that knows no stack keeps the property as it was
+  (`internal/tolerant`) and simply doesn't use it.
+- **Self-judgements** (a reading's or flashcard's "bone", "malfacile")
+  still move the ratings at once and settle nothing, so they cannot vouch
+  for picks.
+
+Open: no item is marked `checkpoint` yet, so a reading's comprehension
+questions settle at the learner's next typed answer (within the day), not
+at the end of the reading; marking each series' last question is content
+work for the builder. A learner who only ever picks never moves until one.
 
 ## Modern C1–C2 vocabulary: Esperanto Wikipedia
 

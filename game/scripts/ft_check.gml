@@ -2,7 +2,7 @@
 // text's sentence (alike words may swap places); else ft_good is how many
 // wagons from the locomotive on are in place: those stay, the rest go back
 // (ft_back) after a second and a half or at the next press. Nothing goes to
-// the site: only a course exercise's typed answer moves the ratings.
+// the site: only a course exercise's answer counts for the ratings.
 var k;
 global.ft_tries += 1;
 if (ft_built(1) == global.ft_s) { global.ft_st = 2; global.ft_ok += 1; global.ft_wait = 45; exit; }

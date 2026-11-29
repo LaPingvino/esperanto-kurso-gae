@@ -4,8 +4,10 @@
 // until they sign in), and the page's requests carry it (same-origin
 // cookies). Two kinds of request, one at a time, in the background
 // (http_post's answer comes in other-62, sync_answer):
-//   1. typed answers, queued in the progress file and sent one by one to the
-//      site's own POST /ekzerco/{slug}/provo — kept until the site has them;
+//   1. answers to the course's exercises, queued in the progress file and
+//      sent one by one to the site's own POST /ekzerco/{slug}/provo — kept
+//      until the site has them; typed ones as typed (checkpoints), tiled
+//      ones with ?elektoj= and multiple choice as picks (internal/stako);
 //   2. the stars, POST /ludo-progreso: sent, merged there by the larger per
 //      lesson, and the account's state comes back (sync_merge).
 // No answer (offline) or a server error: tried again later, waiting longer

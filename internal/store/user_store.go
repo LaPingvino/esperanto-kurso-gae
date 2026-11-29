@@ -10,6 +10,7 @@ import (
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/tolerant"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/model"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/ripetoj"
+	"github.com/LaPingvino/esperanto-kurso-gae/internal/stako"
 	"github.com/go-webauthn/webauthn/webauthn"
 )
 
@@ -29,6 +30,7 @@ type userEntity struct {
 	FavoritesJSON []byte    `datastore:"favorites_json,noindex"`
 	GameStarsJSON []byte    `datastore:"game_stars_json,noindex"`
 	Spuro         []byte    `datastore:"srs_trace,noindex"` // internal/ripetoj: 7 bytes per item seen
+	Stako         []byte    `datastore:"pick_stack,noindex"` // internal/stako: the picks waiting for a checkpoint (JSON)
 	KeepDataDays  int       `datastore:"keep_data_days"`
 	StreakDays    int       `datastore:"streak_days"`
 	StreakStartAt time.Time `datastore:"streak_start_at"`
@@ -80,6 +82,7 @@ func userToEntity(u *model.User) (*userEntity, error) {
 		FavoritesJSON: favJSON,
 		GameStarsJSON: gsJSON,
 		Spuro:         u.Spuro,
+		Stako:         u.Stako,
 		KeepDataDays:  u.KeepDataDays,
 		StreakDays:    u.StreakDays,
 		StreakStartAt: u.StreakStartAt,
@@ -128,6 +131,7 @@ func entityToUser(id string, e *userEntity) (*model.User, error) {
 		LastPracticeAt: e.LastPracticeAt,
 		Progress:   make(map[string]bool),
 		Spuro:      e.Spuro,
+		Stako:      e.Stako,
 		Unknown:    e.unknown,
 	}
 	if len(e.PasskeysJSON) > 0 {
@@ -362,6 +366,8 @@ func (s *UserStore) MergeUsers(ctx context.Context, dstID, srcID string) error {
 	dst.GameStars = model.MergeGameStars(dst.GameStars, src.GameStars)
 	// The repetition traces: per item the later answer, the counts added.
 	dst.Spuro = ripetoj.Merge(dst.Spuro, src.Spuro)
+	// The stacks of picks: per item the earlier pick (internal/stako).
+	dst.Stako = stako.Merge(dst.Stako, src.Stako, time.Now())
 	// Keep username from src if dst has none.
 	if dst.Username == "" && src.Username != "" {
 		dst.Username = src.Username
@@ -468,6 +474,47 @@ func (s *UserStore) UpdateStreakAndSeen(ctx context.Context, userID, slug string
 		return err
 	})
 	return newStreak, err
+}
+
+// PushPick puts a pick on the learner's stack (internal/stako) and reports
+// whether it went in (not: a retry of an item already there).
+func (s *UserStore) PushPick(ctx context.Context, userID string, p stako.Pick) (bool, error) {
+	key := s.userKey(userID)
+	var added bool
+	_, err := s.db.RunInTransaction(ctx, func(tx *datastore.Transaction) error {
+		var e userEntity
+		if err := tx.Get(key, &e); err != nil {
+			return err
+		}
+		e.Stako, added = stako.Push(e.Stako, p, time.Now())
+		if !added {
+			return nil
+		}
+		_, err := tx.Put(key, &e)
+		return err
+	})
+	return added, err
+}
+
+// TakePicks settles the learner's stack: it returns the pending picks and
+// marks them settled, in one transaction, so two checkpoints at once never
+// apply a pick twice.
+func (s *UserStore) TakePicks(ctx context.Context, userID string) ([]stako.Pick, error) {
+	key := s.userKey(userID)
+	var picks []stako.Pick
+	_, err := s.db.RunInTransaction(ctx, func(tx *datastore.Transaction) error {
+		var e userEntity
+		if err := tx.Get(key, &e); err != nil {
+			return err
+		}
+		e.Stako, picks = stako.Take(e.Stako, time.Now())
+		if len(picks) == 0 {
+			return nil
+		}
+		_, err := tx.Put(key, &e)
+		return err
+	})
+	return picks, err
 }
 
 // ClearSpuro forgets the repetition trace (Ripetoj → Forgesi).

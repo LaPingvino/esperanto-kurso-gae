@@ -46,11 +46,13 @@ func (e *oldUserEntity) Load(ps []datastore.Property) error {
 func (e *oldUserEntity) Save() ([]datastore.Property, error) { return tolerant.Save(e, &e.unknown) }
 
 // The old struct reads a user the new version saved, changes it and saves it;
-// the new version then finds both the change and its trace.
+// the new version then finds both the change, its trace and its stack of
+// picks (pick_stack, internal/stako).
 func TestOldStructReadsNewUser(t *testing.T) {
 	trace := []byte{1, 2, 3, 4, 5, 6, 7}
 	practiced := time.Date(2026, 11, 26, 10, 0, 0, 0, time.UTC)
-	newer, err := userToEntity(&model.User{ID: "u1", Username: "ana", Rating: 1500, Spuro: trace, LastPracticeAt: practiced})
+	stack := []byte(`[{"s":"mc","g":0.25,"r":1,"t":1}]`)
+	newer, err := userToEntity(&model.User{ID: "u1", Username: "ana", Rating: 1500, Spuro: trace, Stako: stack, LastPracticeAt: practiced})
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -74,12 +76,15 @@ func TestOldStructReadsNewUser(t *testing.T) {
 	if p, ok := propNamed(stored, "srs_trace"); !ok || !p.NoIndex {
 		t.Fatalf("the old version's save dropped the trace or indexed it: %+v", p)
 	}
+	if p, ok := propNamed(stored, "pick_stack"); !ok || !p.NoIndex {
+		t.Fatalf("the old version's save dropped the stack or indexed it: %+v", p)
+	}
 
 	var back userEntity
 	if err := back.Load(stored); err != nil {
 		t.Fatal(err)
 	}
-	if back.Rating != 1600 || !bytes.Equal(back.Spuro, trace) || !back.LastPracticeAt.Equal(practiced) {
+	if back.Rating != 1600 || !bytes.Equal(back.Spuro, trace) || !bytes.Equal(back.Stako, stack) || !back.LastPracticeAt.Equal(practiced) {
 		t.Errorf("new version after the old one's save: rating %v, trace %v, practiced %v", back.Rating, back.Spuro, back.LastPracticeAt)
 	}
 	if back.unknown.Len() != 0 {

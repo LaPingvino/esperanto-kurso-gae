@@ -194,6 +194,20 @@ func (c *ContentItem) IsChoice() bool {
 	return false
 }
 
+// IsCheckpoint reports whether the item is a checkpoint choice
+// (content["checkpoint"]: true): a multiple choice that ends a series as its
+// test. Its own answer moves the ratings at once (guess-corrected) and
+// settles the stack of picks before it (internal/stako), as a typed answer
+// does. A typed answer is a checkpoint anyway; on other items the flag means
+// nothing.
+func (c *ContentItem) IsCheckpoint() bool {
+	if c.Content == nil || !c.IsChoice() {
+		return false
+	}
+	b, _ := c.Content["checkpoint"].(bool)
+	return b
+}
+
 // QuestionIn is the question in lang from content["questions"] (a
 // phrasebook's situation in the learner's language), "" when there is none.
 func (c *ContentItem) QuestionIn(lang string) string {

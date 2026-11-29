@@ -61,8 +61,8 @@ the site is sent the answer it matched, which `checkAnswer` then judges the same
 As OpenTeacher does with one list, the course's vocabulary comes back as games, from `/ludo-api/vortoj`, kept in
 the browser (`ludo-vortoj-<lang>.txt`) like the lessons. They are reached from the levels screen (*Ludoj*, above
 the levels) and as the *Bonuso* after a finished place. **Neither sends anything to the site's progress:** a
-Wordle guess answers no item's question and a gate is a choice, so the ratings still move only by typed course
-answers (Vortludo only asks whether a guess is a word, below).
+Wordle guess answers no item's question and a gate is a choice, so only the course's own exercises count for the
+ratings (Vortludo only asks whether a guess is a word, below).
 
 - **The learner's level:** the account's, from its rating once settled (RD < 200: `/ludo-progreso`'s `R` line),
   else the level the map is at.
@@ -200,13 +200,16 @@ sign in), carried by the site's `token` cookie; the game's requests are same-ori
 GameViber's generic `http_post` / `http_get` (answers in the `other-62` event) do the talking; nothing in the
 engine knows the site.
 
-- *Typed answers → the site's own `POST /ekzerco/{slug}/provo`.* A fill-in, vocabulary word or typed answer
-  typed in every gap is queued
-  (kept in the progress file), sent one at a time, and taken off the queue only when the site has it.
-  **Rule: only typed answers go to the site, so only they move the Glicko ratings; an answer built from
-  tiles never does** (choosing is easier than typing, and the ratings are calibrated on typing). Multiple
-  choice isn't sent either, though the site asks for a choice there too: a question for Joop. The game's own
-  exercises (word cards, sentences) stay in the game.
+- *Answers → the site's own `POST /ekzerco/{slug}/provo`.* Every answer to a course exercise (fill-in,
+  vocabulary word, typed answer, multiple choice) is queued (kept in the progress file), sent one at a time,
+  and taken off the queue only when the site has it. **Rule (the site's, `internal/stako`): a typed answer
+  is a checkpoint and moves the Glicko ratings at once; a pick waits on the account's stack and counts only at
+  the next checkpoint**, guess-corrected and weighed by how the checkpoint went. An answer built from tiles in
+  any gap goes with `?elektoj=4,5` (the tiles offered per tiled gap: its guess chance is the product of
+  their inverses); a multiple choice goes as its chosen option (the site knows its options). Only an item's
+  first answer stacks, so the game's "again at the end of the row" adds nothing. The queue's tiles live in
+  the progress file's tail (an `E` line, then one line per queued answer), which a build from before it
+  never reads. The game's own exercises (word cards, sentences) stay in the game.
 - *Stars ↔ `/ludo-progreso`.* The game posts its stars per lesson; the site keeps them on the account
   (`User.GameStars`) and answers with the account's state: the stars kept there, and every exercise answered
   rightly on the site. **Merge rule: the larger per place, both on the account and in the game**, so a
@@ -292,7 +295,7 @@ lives, a wrong answer is a plain *Ne tute.* with the right one.
   real API and progress handlers, provo judged by `checkAnswer`): a place of every kind — a Zagreb lesson,
   another reading, vocabulary, multiple choice, the phrasebook, a video — each to its stars through Kontroli
   and Daŭrigi, every text fitting its box (`global.ovf == 0`), the Zagreb lesson in the tall room too. Sync: the site's progress comes in (a place done on the site, the account's stars);
-  only the typed answers go out (one refused first: retried), all right by `checkAnswer`; the stars end on
+  every fill-in goes out, the tiled one with its `elektoj` (one refused first: retried), all right by `checkAnswer`; the stars end on
   the account. Offline: from the built-in part, the queue waits and goes on the next opening; the old
   progress file is read into the new one.
 - `internal/handler/game_ludoj_test.go`: Vortludo from the levels screen in both rooms — three misses typed in

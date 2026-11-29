@@ -6,6 +6,7 @@ import (
 	"encoding/base64"
 	"log/slog"
 	"net/http"
+	"strconv"
 	"strings"
 	"time"
 
@@ -15,6 +16,7 @@ import (
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/model"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/recommend"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/ripetoj"
+	"github.com/LaPingvino/esperanto-kurso-gae/internal/stako"
 )
 
 // isStreakMilestone reports whether a streak length deserves a celebration:
@@ -42,6 +44,8 @@ type exerciseUsers interface {
 	UpdateRating(ctx context.Context, userID string, rating, rd, volatility float64) error
 	UpdateStreakAndSeen(ctx context.Context, userID, slug string, grade int) (int, error)
 	UpdateUILang(ctx context.Context, userID, lang string) error
+	PushPick(ctx context.Context, userID string, p stako.Pick) (bool, error)
+	TakePicks(ctx context.Context, userID string) ([]stako.Pick, error)
 }
 
 type exerciseAttempts interface {
@@ -121,25 +125,62 @@ func (h *ExerciseHandler) SubmitAttempt(w http.ResponseWriter, r *http.Request) 
 	if correct {
 		score, grade = 1.0, ripetoj.Good
 	}
-	h.verdict(w, r, item, u, newToken, score, correct, answer, "", grade)
+	h.verdict(w, r, item, u, newToken, score, correct, answer, "", grade, answerCounting(item, r.FormValue("elektoj")))
 }
 
-// MovesRatings reports whether an answer on the item moves the Glicko-2
-// ratings. A listening item answered by choosing (a word heard, picked
-// among pictures or written words) does not: choosing is easier than
-// typing, and the ratings are calibrated on typed answers (game/DESIGN.md).
-// Its attempt, the streak and the repetition grade still count. The older
-// choice kinds still move them (an open question, docs/GAPS.md).
-func MovesRatings(item *model.ContentItem) bool {
-	return !(item.Type == "listening" && item.IsChoice())
+// counting is how an answer counts for the Glicko-2 ratings
+// (internal/stako): a typed answer is a checkpoint, it moves both ratings
+// at once and settles the stack of picks before it; a pick (an answer
+// chosen among options, guess its chance by luck) waits on the stack; a
+// checkpoint choice (model.IsCheckpoint) is both, its own answer moving
+// the ratings at once, guess-corrected; a self-judgement (neither) moves
+// them at once and settles nothing, so a "bone" pressed on a card cannot
+// vouch for the picks.
+type counting struct {
+	pick       bool
+	guess      float64 // a pick's chance by luck
+	checkpoint bool
+}
+
+var (
+	typedAnswer   = counting{checkpoint: true}
+	selfJudgement = counting{}
+)
+
+// pickOf is how a pick on an item counts: guessed among its options, a
+// checkpoint when the item is one.
+func pickOf(item *model.ContentItem, options int) counting {
+	return counting{pick: true, guess: stako.GuessOf(options), checkpoint: item.IsCheckpoint()}
+}
+
+// answerCounting is how an answer on the item counts: a choice item's is
+// a pick, any other's typed. elektoj is the game's word for an answer built
+// from tiles (form field "elektoj": the tiles offered per tiled gap,
+// comma-joined): a pick too, its chance the product over those gaps.
+func answerCounting(item *model.ContentItem, elektoj string) counting {
+	if item.IsChoice() {
+		return pickOf(item, len(item.Options()))
+	}
+	if elektoj == "" {
+		return typedAnswer
+	}
+	g := 1.0
+	for _, f := range strings.Split(elektoj, ",") {
+		n, err := strconv.Atoi(strings.TrimSpace(f))
+		if err != nil || n < 1 || n > 100 {
+			continue
+		}
+		g *= 1 / float64(n)
+	}
+	return counting{pick: true, guess: min(g, stako.MaxGuess)}
 }
 
 // rate records an answer (or a self-judgement) on an item: the attempt,
-// both Glicko-2 ratings (unless MovesRatings says no), the streak and, for
-// a repetition card, its grade (1–4) in the trace (internal/ripetoj). It
-// returns the learner's new rating, the streak and whether it reached a
-// milestone just now.
-func (h *ExerciseHandler) rate(ctx context.Context, u *model.User, item *model.ContentItem, score float64, correct bool, recorded string, grade int) (float64, float64, int, bool) {
+// the ratings as c says (counting), the streak and, for a repetition card,
+// its grade (1–4) in the trace (internal/ripetoj). It returns the
+// learner's new rating, the streak and whether it reached a milestone just
+// now.
+func (h *ExerciseHandler) rate(ctx context.Context, u *model.User, item *model.ContentItem, score float64, correct bool, recorded string, grade int, c counting) (float64, float64, int, bool) {
 	slug := item.Slug
 	// A store failure is logged, never shown: the learner's answer still gets
 	// its verdict. Only the slug and the user ID go into the log.
@@ -153,22 +194,14 @@ func (h *ExerciseHandler) rate(ctx context.Context, u *model.User, item *model.C
 		slog.Error("exercise: recording attempt", "slug", slug, "user", u.ID, "err", err)
 	}
 
-	// The user's opponent is the content, and the content's the user (score inverted).
 	newUserR, newUserRD := u.Rating, u.RD
-	if MovesRatings(item) {
-		var newUserVol float64
-		newUserR, newUserRD, newUserVol = glicko.Update(u.Rating, u.RD, u.Volatility,
-			[]glicko.Result{{OpponentRating: item.Rating, OpponentRD: item.RD, Score: score}})
-		newContentR, newContentRD, newContentVol := glicko.Update(item.Rating, item.RD, item.Volatility,
-			[]glicko.Result{{OpponentRating: u.Rating, OpponentRD: u.RD, Score: 1.0 - score}})
-		if err := h.users.UpdateRating(ctx, u.ID, newUserR, newUserRD, newUserVol); err != nil {
-			slog.Error("exercise: updating user rating", "slug", slug, "user", u.ID, "err", err)
+	if c.pick && !c.checkpoint {
+		if _, err := h.users.PushPick(ctx, u.ID, stako.Pick{Slug: slug, Guess: c.guess, Score: score}); err != nil {
+			slog.Error("exercise: stacking a pick", "slug", slug, "user", u.ID, "err", err)
 		}
-		if err := h.content.UpdateRating(ctx, slug, newContentR, newContentRD, newContentVol); err != nil {
-			slog.Error("exercise: updating item rating", "slug", slug, "user", u.ID, "err", err)
-		}
+	} else {
+		newUserR, newUserRD = h.settle(ctx, u, item, score, correct, c)
 	}
-
 	// Milestones celebrate only the attempt that extends the streak, so check
 	// the pre-update practice day before it is overwritten below.
 	now := time.Now().UTC()
@@ -185,16 +218,17 @@ func (h *ExerciseHandler) rate(ctx context.Context, u *model.User, item *model.C
 	return newUserR, newUserRD, streak, firstToday && isStreakMilestone(streak)
 }
 
-// verdict records an answer or a self-judgement, updates both Glicko-2
-// ratings and the streak, and renders the verdict into the stage's dock.
-func (h *ExerciseHandler) verdict(w http.ResponseWriter, r *http.Request, item *model.ContentItem, u *model.User, newToken string, score float64, correct bool, answer, judgment string, grade int) {
+// verdict records an answer or a self-judgement, counts it for the Glicko-2
+// ratings as c says (rate), updates the streak, and renders the verdict
+// into the stage's dock.
+func (h *ExerciseHandler) verdict(w http.ResponseWriter, r *http.Request, item *model.ContentItem, u *model.User, newToken string, score float64, correct bool, answer, judgment string, grade int, c counting) {
 	ctx := r.Context()
 	slug := item.Slug
 	recorded := answer
 	if judgment != "" {
 		recorded, answer = judgment, "" // a self-judgement is no answer to show
 	}
-	newUserR, newUserRD, streak, milestone := h.rate(ctx, u, item, score, correct, recorded, grade)
+	newUserR, newUserRD, streak, milestone := h.rate(ctx, u, item, score, correct, recorded, grade, c)
 	after := &model.User{Rating: newUserR, RD: newUserRD}
 	// The interface switches itself to Esperanto once the learner is established.
 	if after.Established() && u.UILang != "eo" && u.UILang != "" {
@@ -268,6 +302,47 @@ func (h *ExerciseHandler) verdict(w http.ResponseWriter, r *http.Request, item *
 	if err := h.tmpl.ExecuteTemplate(w, "rezulto.html", data); err != nil {
 		http.Error(w, err.Error(), http.StatusInternalServerError)
 	}
+}
+
+// settle applies an answer that moves the ratings at once (c: a checkpoint
+// or a self-judgement), and for a checkpoint the stack of picks before it
+// (internal/stako): the learner in one Glicko-2 rating period with the
+// answer and every pick, each guess-corrected and weighed by whether this
+// checkpoint was right (stako.Weight); each pick's item against the
+// learner as they were. It returns the learner's new rating and RD.
+func (h *ExerciseHandler) settle(ctx context.Context, u *model.User, item *model.ContentItem, score float64, correct bool, c counting) (float64, float64) {
+	userResults := []glicko.Result{{OpponentRating: item.Rating, OpponentRD: item.RD, Score: score, Guess: c.guess}}
+	itemNew := func(it *model.ContentItem, score, guess, weight float64) {
+		r, rd, vol := glicko.Update(it.Rating, it.RD, it.Volatility,
+			[]glicko.Result{{OpponentRating: u.Rating, OpponentRD: u.RD, Score: 1 - score, OpponentGuess: guess, Weight: weight}})
+		if err := h.content.UpdateRating(ctx, it.Slug, r, rd, vol); err != nil {
+			slog.Error("exercise: updating item rating", "slug", it.Slug, "user", u.ID, "err", err)
+		}
+	}
+	if c.checkpoint && stako.Pending(u.Stako, time.Now()) > 0 {
+		picks, err := h.users.TakePicks(ctx, u.ID)
+		if err != nil {
+			slog.Error("exercise: settling the stack", "slug", item.Slug, "user", u.ID, "err", err)
+		}
+		for _, p := range picks {
+			if p.Slug == item.Slug {
+				continue // the checkpoint's own answer says it
+			}
+			it, err := h.content.GetBySlug(ctx, p.Slug)
+			if err != nil || it == nil {
+				continue // gone since
+			}
+			w := stako.Weight(p, correct)
+			userResults = append(userResults, glicko.Result{OpponentRating: it.Rating, OpponentRD: it.RD, Score: p.Score, Guess: p.Guess, Weight: w})
+			itemNew(it, p.Score, p.Guess, w)
+		}
+	}
+	newR, newRD, newVol := glicko.Update(u.Rating, u.RD, u.Volatility, userResults)
+	if err := h.users.UpdateRating(ctx, u.ID, newR, newRD, newVol); err != nil {
+		slog.Error("exercise: updating user rating", "slug", item.Slug, "user", u.ID, "err", err)
+	}
+	itemNew(item, score, c.guess, 1)
+	return newR, newRD
 }
 
 // createAnonymousUser creates a new user and returns (user, token, error).
@@ -414,7 +489,13 @@ func (h *ExerciseHandler) JudgeExercise(w http.ResponseWriter, r *http.Request) 
 		score, correct = 0.0, false
 	}
 
-	h.verdict(w, r, item, u, newToken, score, correct, "", judgment, grade)
+	// "Mi ne scias" on a choice item is a wrong pick: it waits on the stack
+	// like any other; on anything else a self-judgement counts at once.
+	c := selfJudgement
+	if item.IsChoice() {
+		c = pickOf(item, len(item.Options()))
+	}
+	h.verdict(w, r, item, u, newToken, score, correct, "", judgment, grade, c)
 }
 
 // nextSeriesItem returns the next item in the series after the given item, or nil.

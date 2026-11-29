@@ -458,7 +458,8 @@ func (h *ExerciseHandler) SubmitReadingPractice(w http.ResponseWriter, r *http.R
 		card, _ = h.content.GetBySlug(ctx, c.Slug) // the stored rating, not the cache's
 	}
 	if card != nil && legvortoj.IsShared(card) {
-		_, _, streak, milestone = h.rate(ctx, u, card, score, correct, answer, grade)
+		// a pick among the gap's tiles: it waits on the stack (internal/stako)
+		_, _, streak, milestone = h.rate(ctx, u, card, score, correct, answer, grade, pickOf(card, len(q.Options)))
 	}
 	data := PracticeVerdict(u, q, answer, card, slug, n, len(qs), streak, milestone)
 	if card != nil && legvortoj.IsShared(card) && IsCard(card) {
