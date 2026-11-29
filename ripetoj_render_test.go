@@ -89,3 +89,17 @@ func TestRipetojRender(t *testing.T) {
 		t.Error("a verdict of no card names one")
 	}
 }
+
+// The one-time switch to Esperanto: the verdict says so in the language
+// left and offers the way back to it; no notice otherwise.
+func TestRenderSwitchedNotice(t *testing.T) {
+	v := render(t, "rezulto.html", map[string]interface{}{"Correct": true, "SwitchedFrom": "nl", "UILang": "eo"})
+	for _, want := range []string{"data-ui-switched", `action="/uilingvo"`, `name="ui_lang" value="nl"`, "Terug naar Nederlands", "interfaco de nun estas en Esperanto"} {
+		if !strings.Contains(v, want) {
+			t.Errorf("the notice lacks %q: %s", want, v)
+		}
+	}
+	if v := render(t, "rezulto.html", map[string]interface{}{"Correct": true}); strings.Contains(v, "data-ui-switched") {
+		t.Error("a notice with no switch")
+	}
+}

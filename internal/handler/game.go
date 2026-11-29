@@ -90,13 +90,14 @@ func (h *GameHandler) Progress(w http.ResponseWriter, r *http.Request) {
 	}
 	fmt.Fprintf(w, "L %s\n", lang) // the player's language for meanings (the game's default)
 	// The rating, for the bonus games: the race's speed; and the level, once
-	// the rating is settled (until then the map's own), the site's cautious
-	// one (model.User.ShownRating).
+	// the rating is settled (until then the map's own). Both the site's
+	// cautious ones (model.User.ShownRating): an unsure newcomer, shown A0,
+	// raced at a raw 1500's speed.
 	level := ""
 	if u.RD < 200 {
 		level = u.CEFRLevel()
 	}
-	fmt.Fprintln(w, strings.TrimSpace(fmt.Sprintf("R %d %s", int(u.Rating), level)))
+	fmt.Fprintln(w, strings.TrimSpace(fmt.Sprintf("R %d %s", int(u.ShownRating()), level)))
 	fmt.Fprint(w, FormatGameProgress(stars, right))
 	if h.Course != nil {
 		if c := h.Course(r.Context()); c != nil {

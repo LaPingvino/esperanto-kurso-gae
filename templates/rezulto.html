@@ -8,6 +8,12 @@
 {{if eq .Judgment "malfacile"}}{{$v = "judged"}}{{end}}
 <div class="verdict-in" data-verdict="{{$v}}" data-correct="{{.CorrectAnswer}}" data-your="{{.YourAnswer}}"{{with .SRSSlug}} data-srs="{{.}}" data-grade="{{$.Grade}}"{{end}}>
   {{if .LevelUp}}<p class="news"><svg class="sparkle" aria-hidden="true"><use href="#i-star"/></svg>{{t $L "result.level_up_prefix"}} <span class="chip lvl solid">{{.CEFRLevel}}</span></p>{{end}}
+  {{- /* The one-time switch to Esperanto (User.Established): said in the
+       language left, with the way back to it. */}}
+  {{with .SwitchedFrom}}<div class="news" data-ui-switched>
+    <p>{{t . "result.ui_switched"}}</p>{{if ne . "eo"}}<p lang="eo">{{t "eo" "result.ui_switched"}}</p>{{end}}
+    <form method="post" action="/uilingvo" style="display:inline;margin:0"><input type="hidden" name="ui_lang" value="{{.}}"><button type="submit" class="btn quiet small">{{t . "result.ui_back"}} {{langName .}}</button></form>
+  </div>{{end}}
   {{if .StreakMilestone}}<p class="news"><span class="streak">{{ico "flame"}}{{.StreakDays}}</span> {{t $L "result.milestone_prefix"}} {{.StreakDays}}{{t $L "result.milestone_suffix"}}</p>{{end}}
   <div class="verdict">
     {{if eq $v "right"}}<span class="mark-big">{{ico "check"}}</span>{{else if eq $v "wrong"}}<span class="mark-big">{{ico "x"}}</span>{{end}}

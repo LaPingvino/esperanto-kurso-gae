@@ -1,6 +1,7 @@
 // Package stako is the stack of picks (la stako): answers given by choosing
 // among options (a multiple choice, a picture, a phrase, a word heard, the
-// game's tiles) wait here instead of moving the Glicko-2 ratings at once,
+// game's tiles), and self-judgements (a card's or a reading's "bone": they
+// can be faked), wait here instead of moving the Glicko-2 ratings at once,
 // and apply together at the next checkpoint (a typed answer, or a
 // multiple choice marked as a checkpoint), guess-corrected and weighed by how
 // the checkpoint went:

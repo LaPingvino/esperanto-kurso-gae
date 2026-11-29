@@ -551,7 +551,9 @@ moved the ratings at once, and the game sent typed answers only.
   phrasebook choice, a listening choice, the reading's word practice
   (`/legado/…/vortoj`), "Mi ne scias" on a choice item, and in the game a
   multiple choice or a gap filled from tiles (`?elektoj=4,5`: the tiles per
-  tiled gap). It is recorded on the account's stack with its guess chance
+  tiled gap). A **self-judgement** is one too: a reading's, a video's or a
+  card's "bone", "facile", "malfacile", "ne sciis", and "Mi ne scias" on a
+  typed item (`handler.selfJudged`). It is recorded on the account's stack with its guess chance
   *g* = 1/n among n options (the product over tiled gaps; at most ½). Only
   an item's first answer counts: a retry of an item on the stack, pending or
   settled in the last 24 h, adds nothing.
@@ -563,7 +565,7 @@ moved the ratings at once, and the game sent typed answers only.
   guess), a listening pick (sound-alikes, or the picture). A checkpoint's
   own answer moves the ratings at once (a choice's guess-corrected). The
   picks that stack: a phrasebook choice, the game's tiles, a reading's word
-  practice (`model.IsCheckpoint`).
+  practice (`model.IsCheckpoint`), every self-judgement.
 - **Settling:** the learner gets one Glicko-2 rating period with the
   checkpoint and every pending pick; each pick's item is updated against the
   learner as they were. A pick counts with the expected score
@@ -580,12 +582,19 @@ moved the ratings at once, and the game sent typed answers only.
   dropped unapplied. Signing in merges the stacks (per item the earlier
   pick). A version that knows no stack keeps the property as it was
   (`internal/tolerant`) and simply doesn't use it.
-- **Self-judgements** (a reading's or flashcard's "bone", "malfacile")
-  still move the ratings at once and settle nothing, so they cannot vouch
-  for picks.
+- **Self-judgements** (2026-11-29, from the persona runs: one "bone" on a
+  B2 reading moved a newcomer +190 at once) stack like any pick and settle
+  nothing themselves. Saying "bone" or "facile" costs nothing, so it waits
+  with the guess chance ½ (`stako.MaxGuess`): it says less than a right
+  answer among two, and before a wrong checkpoint it gains a quarter of
+  that (a "bone" on a 1700 reading: about +50 after a right typed answer,
+  +20 after a wrong one). "Malfacile" (score ½) and "ne sciis" (0) are
+  honest admissions, no luck in them (guess 0), full weight either way.
+  A card judged again within 24 h (Ripetoj brings a wrong card back) is a
+  retry and adds nothing, as for any pick.
 
-Open: a learner who only ever picks never moves until a typed answer or a
-multiple choice.
+Open: a learner who only ever picks or judges (a reader who never types)
+never moves until a typed answer or a multiple choice.
 
 ## Modern C1–C2 vocabulary: Esperanto Wikipedia
 

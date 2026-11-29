@@ -207,6 +207,8 @@
   "result.judgment_hard": "Moeilijk…",
   "result.judgment_unknown": "Wist het niet.",
   "result.level_up_prefix": "Je hebt een nieuw niveau bereikt:",
+  "result.ui_switched": "Je bent nu een gevorderde leerling: de interface is vanaf nu in het Esperanto.",
+  "result.ui_back": "Terug naar",
   "result.milestone_prefix": "Mijlpaal:",
   "result.milestone_suffix": "-daagse reeks!",
   "result.suggest_alternative": "Mijn antwoord als alternatief voorstellen",

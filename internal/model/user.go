@@ -20,6 +20,10 @@ type User struct {
 	Role       string  `firestore:"role"`     // "user"|"mod"|"admin"
 	Lang       string  `firestore:"lang"`     // preferred language for definitions, e.g. "en"
 	UILang     string  `datastore:"ui_lang"`  // preferred interface language, e.g. "en", "nl", "eo"
+	// SwitchedToEO: the interface was switched to Esperanto once the
+	// learner was established (Established); it is not switched again, so
+	// the way back the verdict offered stays taken.
+	SwitchedToEO bool `firestore:"-"`
 	// Passkeys are serialized as JSON bytes in Firestore.
 	PasskeysJSON []byte                `firestore:"passkeys_json"`
 	Passkeys     []webauthn.Credential `firestore:"-"`
@@ -193,7 +197,7 @@ func (u *User) ReachedB1() bool { return u.ShownRating() >= 1400 }
 
 // Established reports a stable upper-B1 learner: may contribute content, and
 // the interface switches itself to Esperanto.
-func (u *User) Established() bool { return u.Rating >= 1500 && u.RD < 150 }
+func (u *User) Established() bool { return u.ShownRating() >= 1500 && u.RD < 150 }
 
 // NeedsAccountNudge reports whether the user should be nudged to secure their
 // account: they have invested real effort (RD drops from 350 toward ~250 after

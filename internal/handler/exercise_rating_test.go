@@ -76,7 +76,14 @@ func (f *ratingUsers) UpdateStreakAndSeen(_ context.Context, id, slug string, gr
 	}
 	return 1, nil
 }
-func (f *ratingUsers) UpdateUILang(context.Context, string, string) error       { return nil }
+func (f *ratingUsers) SwitchToEsperanto(_ context.Context, id string) (bool, error) {
+	u := f.m[id]
+	if u == nil || u.SwitchedToEO {
+		return false, nil
+	}
+	u.UILang, u.SwitchedToEO = "eo", true
+	return true, nil
+}
 func (f *ratingUsers) PushPick(_ context.Context, id string, p stako.Pick) (bool, error) {
 	if f.err != nil {
 		return false, f.err
@@ -124,6 +131,8 @@ func newRatingHandler() (*http.ServeMux, *ratingContent, *ratingUsers, *ratingAt
 			Content: map[string]any{"question": "?", "options": []string{"a", "b", "c"}, "correct_index": 0}},
 		"plenigo": {Slug: "plenigo", Type: "fillin", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
 			Content: map[string]any{"question": "La ___ estas granda.", "answers": []string{"domo"}}},
+		"legajxo": {Slug: "legajxo", Type: "reading", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
+			Content: map[string]any{"title": "Teksto", "text": "Iam estis..."}},
 		"karto": {Slug: "karto", Type: "vocab", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
 			Content: map[string]any{"word": "hundo"}},
 		"auskulti": {Slug: "auskulti", Type: "listening", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
@@ -197,20 +206,92 @@ func TestVerdictUpdatesBothRatings(t *testing.T) {
 	u2, item2 := *fu.m[u.ID], *fc.m["plenigo"]
 	step(t, "wrong answer", u1, u2, item1, item2, -1)
 
-	// A flashcard self-judgement: known, then not known.
-	card0 := *fc.m["karto"]
-	post(t, mux, fu, u, "/ekzerco/karto/jugxo", url.Values{"judgment": {"bone"}})
-	u3, card1 := *fu.m[u.ID], *fc.m["karto"]
-	step(t, "judged bone", u2, u3, card0, card1, +1)
-
-	post(t, mux, fu, u, "/ekzerco/karto/jugxo", url.Values{"judgment": {"ne-sciis"}})
-	u4, card2 := *fu.m[u.ID], *fc.m["karto"]
-	step(t, "judged ne-sciis", u3, u4, card1, card2, -1)
-
-	if fa.n != 4 {
-		t.Errorf("attempts recorded: %d, want 4", fa.n)
+	if fa.n != 2 {
+		t.Errorf("attempts recorded: %d, want 2", fa.n)
 	}
 }
+
+// TestSelfJudgementsStack: a self-judgement (a card's or a reading's
+// "bone", "ne sciis") can be faked, so it moves nothing at once: it waits
+// on the stack and settles at the next checkpoint, a "bone" as a guess
+// among two. Before a wrong checkpoint a "bone" gains next to nothing (a
+// playtest: one "bone" on a B2 reading, +190 at once); before a right one
+// it adds, less than a right typed answer would.
+func TestSelfJudgementsStack(t *testing.T) {
+	mux, fc, fu, fa := newRatingHandler()
+	u := post(t, mux, fu, nil, "/ekzerco/karto/jugxo", url.Values{"judgment": {"bone"}})
+	post(t, mux, fu, u, "/ekzerco/legajxo/jugxo", url.Values{"judgment": {"ne-sciis"}})
+	post(t, mux, fu, u, "/ekzerco/karto/jugxo", url.Values{"judgment": {"facile"}}) // a retry: nothing
+	u1 := *fu.m[u.ID]
+	if u1.Rating != 1500 || u1.RD != 350 || fc.m["karto"].Rating != 1500 || fc.m["legajxo"].Rating != 1500 {
+		t.Fatalf("self-judgements moved the ratings at once: user %v/%v, items %v %v", u1.Rating, u1.RD, fc.m["karto"].Rating, fc.m["legajxo"].Rating)
+	}
+	if ps := stako.Decode(u1.Stako); stako.Count(ps) != 2 || ps[0].Guess != stako.MaxGuess || ps[0].Score != 1 || ps[1].Guess != 0 || ps[1].Score != 0 {
+		t.Fatalf("the stack: %+v", ps)
+	}
+	if fa.n != 3 || len(u1.Spuro) == 0 {
+		t.Errorf("attempts %d, trace %d bytes: the judgements are still recorded", fa.n, len(u1.Spuro))
+	}
+	post(t, mux, fu, u, "/ekzerco/plenigo/provo", url.Values{"answer": {"domo"}})
+	if fc.m["karto"].Rating >= 1500 || fc.m["legajxo"].Rating <= 1500 || stako.Pending(fu.m[u.ID].Stako, time.Now()) != 0 {
+		t.Errorf("after the checkpoint: karto %v (want down), legajxo %v (want up)", fc.m["karto"].Rating, fc.m["legajxo"].Rating)
+	}
+
+	// a "bone" on a hard reading, then a checkpoint: what it adds
+	gain := func(checkpoint string) float64 {
+		mux, fc, fu, _ := newRatingHandler()
+		fc.m["legajxo"].Rating, fc.m["legajxo"].RD = 1700, 80
+		u := post(t, mux, fu, nil, "/ekzerco/legajxo/jugxo", url.Values{"judgment": {"bone"}})
+		with := post(t, mux, fu, u, "/ekzerco/plenigo/provo", url.Values{"answer": {checkpoint}}).Rating
+		mux2, _, fu2, _ := newRatingHandler()
+		return with - post(t, mux2, fu2, nil, "/ekzerco/plenigo/provo", url.Values{"answer": {checkpoint}}).Rating
+	}
+	right, wrong := gain("domo"), gain("dome")
+	if !(right > 0 && right < 100 && wrong >= 0 && wrong < right/2) {
+		t.Errorf("a bone adds %v before a right checkpoint, %v before a wrong one", right, wrong)
+	}
+}
+
+// TestSwitchToEsperantoOnce: an established learner (by the shown level)
+// gets the interface in Esperanto once, told so with the way back; after
+// taking it, never again.
+func TestSwitchToEsperantoOnce(t *testing.T) {
+	_, fc, fu, _ := newRatingHandler()
+	capt := &captureRenderer{}
+	h := NewExerciseHandler(capt, fc, fu, &ratingAttempts{}, ratingVotes{})
+	mux := http.NewServeMux()
+	mux.HandleFunc("POST /ekzerco/{slug}/provo", h.SubmitAttempt)
+	answer := func(u *model.User) (string, *http.Cookie) {
+		r := httptest.NewRequest(http.MethodPost, "/ekzerco/plenigo/provo", strings.NewReader(url.Values{"answer": {"domo"}}.Encode()))
+		r.Header.Set("Content-Type", "application/x-www-form-urlencoded")
+		c := *fu.m[u.ID]
+		r = r.WithContext(context.WithValue(r.Context(), UserContextKey, &c))
+		w := httptest.NewRecorder()
+		mux.ServeHTTP(w, r)
+		var ck *http.Cookie
+		for _, x := range w.Result().Cookies() {
+			if x.Name == "ui_lang" {
+				ck = x
+			}
+		}
+		from, _ := capt.data["SwitchedFrom"].(string)
+		return from, ck
+	}
+	// raw 1700 at RD 120: shown 1460, not established yet
+	fu.m["n"] = &model.User{ID: "n", Rating: 1700, RD: 120, Volatility: 0.06, UILang: "nl"}
+	if from, ck := answer(fu.m["n"]); from != "" || ck != nil || fu.m["n"].UILang != "nl" {
+		t.Errorf("raw 1700 ± 120 switched (shown %v)", (&model.User{Rating: 1700, RD: 120}).ShownRating())
+	}
+	fu.m["n"].Rating, fu.m["n"].RD = 1900, 90
+	if from, ck := answer(fu.m["n"]); from != "nl" || ck == nil || ck.Value != "eo" || fu.m["n"].UILang != "eo" {
+		t.Errorf("established: switched from %q, cookie %v, ui %q", from, ck, fu.m["n"].UILang)
+	}
+	fu.m["n"].UILang = "nl" // the way back
+	if from, ck := answer(fu.m["n"]); from != "" || ck != nil || fu.m["n"].UILang != "nl" {
+		t.Errorf("switched again after the way back: %q", from)
+	}
+}
+
 
 // TestVerdictSurvivesStoreErrors: failing stores are logged, and the learner
 // still gets the verdict.

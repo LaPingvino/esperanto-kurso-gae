@@ -207,6 +207,8 @@
   "result.judgment_hard": "Schwierig…",
   "result.judgment_unknown": "Wusste es nicht.",
   "result.level_up_prefix": "Du hast ein neues Level erreicht:",
+  "result.ui_switched": "Du bist jetzt ein fortgeschrittener Lerner: die Oberfläche ist ab jetzt auf Esperanto.",
+  "result.ui_back": "Zurück zu",
   "result.milestone_prefix": "Meilenstein:",
   "result.milestone_suffix": "-Tage-Serie!",
   "result.suggest_alternative": "Meine Antwort als Alternative vorschlagen",

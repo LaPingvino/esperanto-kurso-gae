@@ -207,6 +207,8 @@
   "result.judgment_hard": "Malfacile…",
   "result.judgment_unknown": "Ne sciis.",
   "result.level_up_prefix": "Vi atingis novan nivelon:",
+  "result.ui_switched": "Vi nun estas firma lernanto: la interfaco de nun estas en Esperanto.",
+  "result.ui_back": "Reen al",
   "result.milestone_prefix": "Mejloŝtono:",
   "result.milestone_suffix": "-taga serio!",
   "result.suggest_alternative": "Sugesti mian respondon kiel alternativon",

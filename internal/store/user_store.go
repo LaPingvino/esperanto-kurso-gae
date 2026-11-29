@@ -25,6 +25,7 @@ type userEntity struct {
 	Role         string    `datastore:"role"`
 	Lang         string    `datastore:"lang"`
 	UILang       string    `datastore:"ui_lang"`
+	SwitchedToEO bool      `datastore:"ui_switched_eo,noindex"` // model.User.SwitchedToEO
 	PasskeysJSON  []byte    `datastore:"passkeys_json,noindex"`
 	ProgressJSON  []byte    `datastore:"progress_json,noindex"`
 	FavoritesJSON []byte    `datastore:"favorites_json,noindex"`
@@ -77,6 +78,7 @@ func userToEntity(u *model.User) (*userEntity, error) {
 		Role:         u.Role,
 		Lang:         lang,
 		UILang:       uiLang,
+		SwitchedToEO: u.SwitchedToEO,
 		PasskeysJSON:  pkJSON,
 		ProgressJSON:  prJSON,
 		FavoritesJSON: favJSON,
@@ -123,6 +125,7 @@ func entityToUser(id string, e *userEntity) (*model.User, error) {
 		Role:       e.Role,
 		Lang:       lang,
 		UILang:     uiLang,
+		SwitchedToEO: e.SwitchedToEO,
 		KeepDataDays:  e.KeepDataDays,
 		StreakDays:    e.StreakDays,
 		StreakStartAt: e.StreakStartAt,
@@ -368,6 +371,8 @@ func (s *UserStore) MergeUsers(ctx context.Context, dstID, srcID string) error {
 	dst.Spuro = ripetoj.Merge(dst.Spuro, src.Spuro)
 	// The stacks of picks: per item the earlier pick (internal/stako).
 	dst.Stako = stako.Merge(dst.Stako, src.Stako, time.Now())
+	// Switched to Esperanto once on either: not again.
+	dst.SwitchedToEO = dst.SwitchedToEO || src.SwitchedToEO
 	// Keep username from src if dst has none.
 	if dst.Username == "" && src.Username != "" {
 		dst.Username = src.Username
@@ -624,6 +629,29 @@ func (s *UserStore) UpdateUILang(ctx context.Context, userID, lang string) error
 		return err
 	})
 	return err
+}
+
+// SwitchToEsperanto switches the user's interface to Esperanto, once
+// (model.User.SwitchedToEO): it reports whether it did now, false when it
+// had already.
+func (s *UserStore) SwitchToEsperanto(ctx context.Context, userID string) (bool, error) {
+	key := s.userKey(userID)
+	switched := false
+	_, err := s.db.RunInTransaction(ctx, func(tx *datastore.Transaction) error {
+		switched = false
+		var e userEntity
+		if err := tx.Get(key, &e); err != nil {
+			return err
+		}
+		if e.SwitchedToEO {
+			return nil
+		}
+		e.UILang, e.SwitchedToEO = "eo", true
+		_, err := tx.Put(key, &e)
+		switched = err == nil
+		return err
+	})
+	return switched && err == nil, err
 }
 
 func (s *UserStore) UpdateLastSeen(ctx context.Context, userID string) error {

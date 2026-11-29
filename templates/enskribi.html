@@ -43,7 +43,7 @@
   <h2>{{t .UILang "enskribi.profile_title"}}</h2>
   {{if .SentMsg}}<p class="success">{{ico "check"}} {{t .UILang "enskribi.msg_sent"}}</p>{{end}}
   <p>{{t .UILang "enskribi.level_label"}} <span class="cefr-badge cefr-{{.User.CEFRLevel}}">{{.User.CEFRLevel}}</span>
-     <span class="rating-badge">{{printf "%.0f" .User.Rating}}</span>
+     <span class="rating-badge">{{printf "%.0f" .User.ShownRating}}</span>
      {{if .User.StreakDays}}<span class="streak-badge">{{ico "flame"}} <strong>{{.User.StreakDays}}</strong></span>{{end}}</p>
 
   <h3>{{t .UILang "enskribi.username_title"}}</h3>

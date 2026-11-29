@@ -53,9 +53,10 @@ func NewContentHandler(
 // Optional query param ?etikedo=tag restricts to a specific tag (topic context).
 func (h *ContentHandler) RandomVocab(w http.ResponseWriter, r *http.Request) {
 	u := UserFromContext(r.Context())
-	var rating float64 = 1500
+	// Near the level shown (model.User.ShownRating), not the raw rating.
+	var rating float64 = 800
 	if u != nil {
-		rating = u.Rating
+		rating = u.ShownRating()
 	}
 	tag := r.URL.Query().Get("etikedo")
 	var items []*model.ContentItem

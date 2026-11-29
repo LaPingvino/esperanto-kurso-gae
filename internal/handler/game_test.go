@@ -77,7 +77,7 @@ func TestGameProgressHandler(t *testing.T) {
 	req = req.WithContext(context.WithValue(req.Context(), UserContextKey, &model.User{ID: "u", Rating: 1520, RD: 350}))
 	w := httptest.NewRecorder()
 	h.Progress(w, req)
-	if got := w.Body.String(); got != "L en\nR 1520\nS zagr-l01-teksto 3\nS zagr-l03-teksto 2\nF zagr-l02-fi01\n" || w.Code != http.StatusOK {
+	if got := w.Body.String(); got != "L en\nR 820\nS zagr-l01-teksto 3\nS zagr-l03-teksto 2\nF zagr-l02-fi01\n" || w.Code != http.StatusOK {
 		t.Errorf("%d %q", w.Code, got)
 	}
 	w = httptest.NewRecorder()

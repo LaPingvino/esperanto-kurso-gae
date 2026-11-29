@@ -43,7 +43,7 @@ type exerciseUsers interface {
 	Create(ctx context.Context, u *model.User) error
 	UpdateRating(ctx context.Context, userID string, rating, rd, volatility float64) error
 	UpdateStreakAndSeen(ctx context.Context, userID, slug string, grade int) (int, error)
-	UpdateUILang(ctx context.Context, userID, lang string) error
+	SwitchToEsperanto(ctx context.Context, userID string) (bool, error)
 	PushPick(ctx context.Context, userID string, p stako.Pick) (bool, error)
 	TakePicks(ctx context.Context, userID string) ([]stako.Pick, error)
 }
@@ -133,19 +133,31 @@ func (h *ExerciseHandler) SubmitAttempt(w http.ResponseWriter, r *http.Request) 
 // at once and settles the stack of picks before it; a pick (an answer
 // chosen among options, guess its chance by luck) waits on the stack; a
 // checkpoint choice (model.IsCheckpoint) is both, its own answer moving
-// the ratings at once, guess-corrected; a self-judgement (neither) moves
-// them at once and settles nothing, so a "bone" pressed on a card cannot
-// vouch for the picks.
+// the ratings at once, guess-corrected; a self-judgement (selfJudged) is a
+// pick too: it can be faked, so it waits for a checkpoint like the others.
 type counting struct {
 	pick       bool
 	guess      float64 // a pick's chance by luck
 	checkpoint bool
 }
 
-var (
-	typedAnswer   = counting{checkpoint: true}
-	selfJudgement = counting{}
-)
+var typedAnswer = counting{checkpoint: true}
+
+// selfJudged is how a self-judgement counts (a reading's or a card's "bone",
+// "facile", "malfacile", "ne sciis", and "Mi ne scias" on a typed item):
+// Joop's guideline, it relies on no knowledge the site can check, so it is
+// semi-trusted, a pick on the stack settled at the next checkpoint (one
+// "bone" on a B2 reading moved the rating +190 at once). A known-it
+// ("bone", "facile") counts as a guess among two (stako.MaxGuess): saying
+// so costs nothing, so it says less than a right answer; "malfacile" and
+// "ne sciis" are honest admissions, no luck in them.
+func selfJudged(score float64) counting {
+	c := counting{pick: true}
+	if score >= 1 {
+		c.guess = stako.MaxGuess
+	}
+	return c
+}
 
 // pickOf is how a pick on an item counts: guessed among its options, a
 // checkpoint when the item is one.
@@ -230,9 +242,19 @@ func (h *ExerciseHandler) verdict(w http.ResponseWriter, r *http.Request, item *
 	}
 	newUserR, newUserRD, streak, milestone := h.rate(ctx, u, item, score, correct, recorded, grade, c)
 	after := &model.User{Rating: newUserR, RD: newUserRD}
-	// The interface switches itself to Esperanto once the learner is established.
-	if after.Established() && u.UILang != "eo" && u.UILang != "" {
-		_ = h.users.UpdateUILang(ctx, u.ID, "eo")
+	// The interface switches itself to Esperanto once the learner is
+	// established (by the shown level), once: the verdict says so, in the
+	// language it leaves, with a way back (switchedFrom), and a learner who
+	// takes it is not switched again.
+	switchedFrom := ""
+	if after.Established() && !u.SwitchedToEO && u.UILang != "eo" && u.UILang != "" {
+		if ok, err := h.users.SwitchToEsperanto(ctx, u.ID); err != nil {
+			slog.Error("exercise: switching the interface to Esperanto", "user", u.ID, "err", err)
+		} else if ok {
+			switchedFrom = u.UILang
+			http.SetCookie(w, &http.Cookie{Name: "ui_lang", Value: "eo", Path: "/", HttpOnly: true,
+				SameSite: http.SameSiteLaxMode, Expires: time.Now().Add(365 * 24 * time.Hour)})
+		}
 	}
 
 	nextSlug, harderSlug, easierSlug := nextSlugs(ctx, newUserR, newUserRD, slug, h.content)
@@ -292,6 +314,7 @@ func (h *ExerciseHandler) verdict(w http.ResponseWriter, r *http.Request, item *
 		"StreakDays":      streak,
 		"StreakMilestone": milestone,
 		"UILang":          u.UILangOrDefault(),
+		"SwitchedFrom":    switchedFrom,
 		"CurrentVote":     currentVote,
 		"VoteScore":       item.VoteScore,
 	}
@@ -327,8 +350,8 @@ func levelNews(before, after *model.User) (up, handoff bool) {
 	return up, handoff
 }
 
-// settle applies an answer that moves the ratings at once (c: a checkpoint
-// or a self-judgement), and for a checkpoint the stack of picks before it
+// settle applies a checkpoint (c), which moves the ratings at once, and
+// with it the stack of picks before it
 // (internal/stako): the learner in one Glicko-2 rating period with the
 // answer and every pick, each guess-corrected and weighed by whether this
 // checkpoint was right (stako.Weight); each pick's item against the
@@ -448,7 +471,11 @@ func checkAnswer(item *model.ContentItem, answers []string) bool {
 }
 
 // nextSlugs returns the recommended, harder, and easier next exercise slugs.
+// Harder and easier are relative to the level the learner is shown
+// (model.User.ShownRating), not the raw rating: a newcomer shown A0 at a
+// raw 1500 was offered "harder" B2 items and "easier" ones above A0.
 func nextSlugs(ctx context.Context, userR, userRD float64, currentSlug string, cs recommend.Source) (next, harder, easier string) {
+	shown := (&model.User{Rating: userR, RD: userRD}).ShownRating()
 	if items, _ := recommend.GetForUser(ctx, userR, userRD, cs, 6); len(items) > 0 {
 		for _, it := range items {
 			if it.Slug != currentSlug {
@@ -457,10 +484,10 @@ func nextSlugs(ctx context.Context, userR, userRD float64, currentSlug string, c
 			}
 		}
 	}
-	if items, _ := recommend.GetHarder(ctx, userR, cs, 3, currentSlug); len(items) > 0 {
+	if items, _ := recommend.GetHarder(ctx, shown, cs, 3, currentSlug); len(items) > 0 {
 		harder = items[0].Slug
 	}
-	if items, _ := recommend.GetEasier(ctx, userR, cs, 3, currentSlug); len(items) > 0 {
+	if items, _ := recommend.GetEasier(ctx, shown, cs, 3, currentSlug); len(items) > 0 {
 		easier = items[0].Slug
 	}
 	return
@@ -512,9 +539,10 @@ func (h *ExerciseHandler) JudgeExercise(w http.ResponseWriter, r *http.Request) 
 		score, correct = 0.0, false
 	}
 
-	// "Mi ne scias" on a choice item is a wrong pick: it waits on the stack
-	// like any other; on anything else a self-judgement counts at once.
-	c := selfJudgement
+	// Every self-judgement waits on the stack (selfJudged); "Mi ne scias"
+	// on a choice item is a wrong pick among its options, a checkpoint
+	// when the item is one.
+	c := selfJudged(score)
 	if item.IsChoice() {
 		c = pickOf(item, len(item.Options()))
 	}

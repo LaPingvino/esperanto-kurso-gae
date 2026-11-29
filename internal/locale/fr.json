@@ -207,6 +207,8 @@
   "result.judgment_hard": "Difficile…",
   "result.judgment_unknown": "Je ne savais pas.",
   "result.level_up_prefix": "Vous avez atteint un nouveau niveau :",
+  "result.ui_switched": "Vous êtes maintenant un apprenant confirmé : l'interface est désormais en espéranto.",
+  "result.ui_back": "Revenir à",
   "result.milestone_prefix": "Palier :",
   "result.milestone_suffix": " jours d’affilée !",
   "result.suggest_alternative": "Proposer ma réponse comme alternative",
