@@ -1,5 +1,5 @@
 // test-ripetoj: the cards' order and the rebuild from the server's trace
-// (static/ripetoj.js over static/fsrs.js), run without a browser
+// and the session's fixed set (static/ripetoj.js over static/fsrs.js), run without a browser
 // (node tools/test-ripetoj.mjs; go test runs it too, node_test.go).
 import fs from "node:fs";
 import path from "node:path";
@@ -49,10 +49,10 @@ t("rebuild: a last Again is due within a day of the last answer (learning or rel
     assert.ok(c.t === F.LEARNING || c.t === F.RELEARNING);
   }
 });
-t("rebuild: one Good answer is learning, due 10 min after it, as a real first answer", () => {
+t("rebuild: one Good answer is a review card, as a real first answer (grade)", () => {
   const c = card(1, 1, GOOD);
-  assert.equal(c.t, F.LEARNING);
-  assert.equal(c.due - c.l, 10 * MIN);
+  assert.equal(c.t, F.REVIEW);
+  assert.ok(c.due - c.l >= DAY, `due ${(c.due - c.l) / MIN} min after`);
 });
 t("rebuild: from two Good/Easy answers on, a review card; more answers, a longer interval", () => {
   let prev = 0;
@@ -90,12 +90,16 @@ t("addMissing: adds the cards the state lacks and keeps the ones it has", () => 
   assert.ok(s.c.b && s.c.c);
   assert.equal(R.addMissing(F, s, null, NOW), 0);
 });
-t("new cards: a series opens card by card; the window is the three open ones nearest the rating", () => {
+t("new cards: a series opens card by card; the window is the three open ones nearest the rating, at or below it", () => {
   const chain = [{ id: "s1", r: 900 }, { id: "s2", r: 950 }, { id: "s3", r: 1000 }, { id: "s4", r: 1050 }];
   const single = [{ id: "x", r: 1800 }];
   const seen = (ids) => (id) => ids.includes(id);
-  assert.deepEqual([...R.window([chain, single], seen([]), 900).map((c) => c.id)], ["s1", "x"]);
-  assert.deepEqual([...R.window([chain, single], seen(["s1"]), 900).map((c) => c.id)], ["s2", "s3", "x"]);
+  assert.deepEqual([...R.window([chain, single], seen([]), 900).map((c) => c.id)], ["s1"], "nothing above the level while one below is open");
+  assert.deepEqual([...R.window([chain, single], seen([]), 2000).map((c) => c.id)], ["x", "s1"]);
+  assert.deepEqual([...R.window([chain, single], seen(["s1"]), 900).map((c) => c.id)], ["s2", "s3", "x"], "only above: the lowest");
+  // a high reading text's question (rating 1950) never reaches a learner at A2
+  const hard = [{ id: "kr", r: 1950 }], easy = [{ id: "a", r: 1100 }, { id: "b", r: 1150 }];
+  for (let i = 0; i < 20; i++) assert.notEqual(R.pickNew([hard, easy], seen([]), 1300, "s" + i).id, "kr");
   assert.deepEqual([...R.window([chain, single], seen(["s2"]), 1800).map((c) => c.id)], ["x", "s4", "s3"]);
   const pick = R.pickNew([chain], seen([]), 900, "2026-11-27:0");
   assert.equal(pick.id, "s1");
@@ -108,6 +112,131 @@ t("the day's limit of new cards, and +5 more", () => {
   R.moreNew(s, NOW, 5);
   assert.equal(R.newLeft(s, NOW, 10), 11);
   assert.equal(R.newLeft(s, NOW + 2 * DAY, 10), 10);
+});
+
+t("grade: a new card answered right graduates at once; wrong or hard keeps the steps; FSRS otherwise", () => {
+  const good = R.grade(F, null, GOOD, NOW);
+  assert.equal(good.t, F.REVIEW);
+  assert.equal(good.due - NOW, F.nextInterval(F.PARAMS[2]) * DAY);
+  assert.equal(R.grade(F, null, EASY, NOW).t, F.REVIEW);
+  const again = R.grade(F, null, AGAIN, NOW);
+  assert.equal(again.t, F.LEARNING);
+  assert.equal(again.due - NOW, 1 * MIN);
+  assert.equal(R.grade(F, null, HARD, NOW).t, F.LEARNING);
+  // a known card: exactly FSRS
+  assert.deepEqual(R.grade(F, again, GOOD, NOW + MIN), F.review(again, GOOD, NOW + MIN));
+  assert.deepEqual(R.grade(F, good, GOOD, good.due), F.review(good, GOOD, good.due));
+});
+
+// A deck of `k` single-card chains and a state of `due` review cards due now.
+const deck = (k) => {
+  const chains = [], ids = {};
+  for (let i = 0; i < k; i++) { chains.push([{ id: "c" + i, r: 900 + i }]); ids["c" + i] = true; }
+  return { chains, ids };
+};
+const withDue = (d, k) => {
+  const s = R.clean(null);
+  for (let i = 0; i < k; i++) {
+    const c = R.grade(F, null, GOOD, NOW - 30 * DAY);
+    s.c["r" + i] = c;
+    d.chains.push([{ id: "r" + i, r: 900 }]);
+    d.ids["r" + i] = true;
+  }
+  return s;
+};
+// Runs a session through: answers each current card with grade(id, round),
+// grading the state as eo-ripetoj.js does. → the answers given.
+const run = (s, state, gradeOf, now) => {
+  let n = 0;
+  for (let e = R.current(s); e; e = R.current(s)) {
+    const g = gradeOf(e.id, n);
+    if (e.n && !state.c[e.id]) R.countNew(state, now);
+    state.c[e.id] = R.grade(F, state.c[e.id] || null, g, now + n * MIN);
+    assert.ok(R.answer(s, e.id, g));
+    n++;
+    assert.ok(n < 1000, "the session does not end");
+  }
+  return n;
+};
+
+t("session: the set is what is due, then today's new cards, at most CAP; a new card every third", () => {
+  const d = deck(30);
+  const state = R.clean(null);
+  let s = R.plan(state, d.chains, d.ids, NOW, 10, 900);
+  assert.equal(s.set.length, 10, "ten new cards for a fresh learner");
+  assert.ok(s.set.every((e) => e.n));
+  assert.equal(new Set(s.set.map((e) => e.id)).size, 10, "a card twice in the set");
+  const d2 = deck(30), st2 = withDue(d2, 7);
+  s = R.plan(st2, d2.chains, d2.ids, NOW, 10, 900);
+  assert.equal(s.set.length, 17);
+  assert.deepEqual([...s.set.slice(0, 3).map((e) => !!e.n)], [false, false, true]);
+  const d3 = deck(5), st3 = withDue(d3, 25);
+  s = R.plan(st3, d3.chains, d3.ids, NOW, 10, 900);
+  assert.equal(s.set.length, R.CAP, "capped");
+  assert.ok(s.set.every((e) => !e.n), "due cards come before new ones");
+  assert.equal(R.plan(st3, d3.chains, d3.ids, NOW, 10, 900, 5).set.length, 5);
+});
+t("session: all answered right ends after exactly the set, and nothing is left for today (Joop's endless tail)", () => {
+  const d = deck(40), state = withDue(d, 6);
+  const s = R.plan(state, d.chains, d.ids, NOW, 10, 900);
+  const size = s.set.length;
+  assert.equal(size, 16);
+  assert.deepEqual({ ...R.progress(s) }, { done: 0, total: size, finished: false });
+  assert.equal(run(s, state, () => GOOD, NOW), size);
+  assert.deepEqual({ ...R.progress(s) }, { done: size, total: size, finished: true });
+  assert.equal(R.newLeft(state, NOW, 10), 0, "today's new cards counted");
+  for (const later of [NOW + 20 * MIN, NOW + 60 * MIN, NOW + 3 * 3600000]) {
+    const again = R.plan(state, d.chains, d.ids, later, R.newLeft(state, later, 10), 900);
+    assert.equal(again.set.length, 0, `a new session ${(later - NOW) / MIN} min later has ${again.set.length} cards`);
+  }
+});
+t("session: a wrong card comes back once, GAP later, counted in the set; then the set ends", () => {
+  const d = deck(20), state = R.clean(null);
+  const s = R.plan(state, d.chains, d.ids, NOW, 10, 900);
+  const first = s.set[0].id;
+  assert.ok(R.answer(s, first, AGAIN));
+  assert.equal(s.set.length, 11, "the wrong card counts in the set");
+  assert.equal(s.set[1 + R.GAP].id, first);
+  assert.ok(!s.set[1 + R.GAP].n, "the repeat is not a new card again");
+  // wrong every time: each card back once only
+  const s2 = R.plan(R.clean(null), d.chains, d.ids, NOW, 10, 900);
+  const n = run(s2, R.clean(null), () => AGAIN, NOW);
+  assert.equal(n, 20);
+  // the last card wrong: it comes straight back, then the end
+  const s3 = R.plan(R.clean(null), d.chains, d.ids, NOW, 2, 900);
+  R.answer(s3, s3.set[0].id, GOOD);
+  const last = s3.set[1].id;
+  R.answer(s3, last, AGAIN);
+  assert.equal(R.current(s3).id, last);
+  R.answer(s3, last, AGAIN);
+  assert.equal(R.current(s3), null);
+  assert.ok(R.progress(s3).finished);
+});
+t("session: only the current card moves it on (a second verdict, another page)", () => {
+  const d = deck(5);
+  const s = R.plan(R.clean(null), d.chains, d.ids, NOW, 3, 900);
+  const [a, b] = s.set.map((e) => e.id);
+  assert.equal(R.answer(s, b, GOOD), null);
+  assert.equal(s.i, 0);
+  assert.ok(R.answer(s, a, GOOD));
+  assert.equal(R.answer(s, a, GOOD), null, "the same card twice");
+  assert.equal(s.i, 1);
+  assert.equal(R.answer(null, a, GOOD), null);
+});
+t("session: a stored session, checked", () => {
+  assert.equal(R.cleanSession(null), null);
+  assert.equal(R.cleanSession({ set: [] }), null);
+  assert.equal(R.cleanSession({ set: [{ id: 3 }] }), null);
+  const s = R.cleanSession({ set: [{ id: "a" }, { id: "b", n: 1 }], i: 9 });
+  assert.equal(s.i, 2);
+  assert.ok(R.progress(s).finished);
+  assert.deepEqual({ ...R.progress(null) }, { done: 0, total: 0, finished: false });
+});
+t("due: a learning card waiting on its step is not due yet", () => {
+  const s = R.clean(null);
+  s.c.a = R.grade(F, null, AGAIN, NOW);
+  assert.deepEqual([...R.due(s, null, NOW).learn], []);
+  assert.deepEqual([...R.due(s, null, NOW + MIN).learn], ["a"]);
 });
 
 console.log(`test-ripetoj: ${n} testoj bone`);

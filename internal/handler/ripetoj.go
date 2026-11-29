@@ -9,6 +9,7 @@ import (
 	"sort"
 	"strconv"
 	"sync"
+	"unicode/utf8"
 
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/model"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/ripetoj"
@@ -37,6 +38,30 @@ func IsCard(item *model.ContentItem) bool {
 	}
 	switch item.Type {
 	case "reading", "video", "":
+		return false
+	}
+	return true
+}
+
+// longText is the length (in runes) from which an item's text is a passage
+// to read, not something to repeat.
+const longText = 300
+
+// InDeck reports whether an item belongs in the Ripetoj deck
+// (/ripetoj-api/kartoj), from which new cards are drawn: a card (IsCard) of
+// the course itself — words, phrases, short grammar, fill-in and choice
+// items. A question about a text or video (its series parent; texts holds
+// their slugs) is left out, as it means nothing without the text (Joop got a
+// Krestomatio question on kr-konjunktivito as a new card); the phrasebook's
+// situations stand alone and stay. So does any item carrying a long text.
+func InDeck(item *model.ContentItem, texts map[string]bool) bool {
+	if !IsCard(item) {
+		return false
+	}
+	if item.SeriesParent != "" && texts[item.SeriesParent] && item.Type != "phrasebook" {
+		return false
+	}
+	if t, ok := item.Content["text"].(string); ok && utf8.RuneCountInString(t) >= longText {
 		return false
 	}
 	return true
@@ -98,8 +123,14 @@ func (c *deckCache) get(items []*model.ContentItem) *deck {
 func buildDeck(items []*model.ContentItem) *deck {
 	bySeries := map[string][]*model.ContentItem{}
 	var chains [][]*model.ContentItem
+	texts := map[string]bool{}
 	for _, it := range items {
-		if !IsCard(it) {
+		if it != nil && (it.Type == "reading" || it.Type == "video") {
+			texts[it.Slug] = true
+		}
+	}
+	for _, it := range items {
+		if !InDeck(it, texts) {
 			continue
 		}
 		if it.SeriesSlug == "" {

@@ -144,3 +144,16 @@
 <span class="leg en" aria-hidden="true"><i class="off"></i><i class="off"></i><i class="off"></i></span>
 <span>{{t .UILang "path.after_b1"}} {{if and .User (.User.ReachedB1)}}<a href="/vojkrucigxo">angla.org</a>{{else}}<a href="https://angla.org/?de=esperanto-kurso">angla.org</a>{{end}}</span>
 {{end}}
+
+{{define "ripetojfadeno"}}
+{{- /* The Ripetoj session bar's middle, the same on /ripetoj and on every
+     card of a session (?ripeto=1): "Ripetoj · 7 / 20" and a thin bar,
+     filled in by static/eo-ripetoj.js from the session's fixed set. */}}
+<span class="count ripetoj-nombro" data-rb="nombro" lang="eo" aria-live="polite">Ripetoj</span>
+<div class="bar thin" role="progressbar" aria-label="Ripetoj" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0" data-rb="bar"><i style="width:0%"></i></div>
+{{end}}
+
+{{define "ripetojfini"}}
+{{- /* Fini: stop the session at any time; /ripetoj shows the summary (and visiting it ends the set). */}}
+<a class="btn quiet small ripetoj-fini" href="{{.}}" lang="eo">Fini</a>
+{{end}}

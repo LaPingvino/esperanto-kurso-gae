@@ -1,6 +1,6 @@
 /*
 ripetoj.js — spaced repetition (Ripetoj) without the page: which new card
-comes next, what is due, merging two saved states, and rebuilding a state
+comes next, what is due, a session's fixed set, merging two saved states, and rebuilding a state
 from the server's trace. Pure functions only (tested by
 tools/test-ripetoj.mjs); the scheduling itself is FSRS (fsrs.js), storage
 and the page side are in eo-ripetoj.js.
@@ -8,7 +8,8 @@ and the page side are in eo-ripetoj.js.
 Copied from angla.org (angla-kurso, wiki/plugins/angla-kurso/ripetoj.js)
 unchanged but for the wrapper (window.EoRipetoj in the browser), without its
 vocabulary-list parsing (this site's words are items, one card each), and
-with the rebuild from the trace added at the end.
+with the rebuild from the trace added at the end. The session (plan, answer)
+and graduation (grade) are the same on both sites.
 
 Cards are the site's items, by slug: /ripetoj-api/kartoj gives them as
 chains, one per series in authored order, each card [slug, rating].
@@ -17,11 +18,15 @@ New cards: at most a daily number; in each series the authored order is a
 weak chain (a card is open once one of the two before it has been seen); of
 the open cards the three nearest the learner's rating make the window, and
 one of them is taken by a seed, so the order is shuffled a little.
+
+Sessions: a fixed set chosen at Komenci (plan), at most CAP cards; it ends
+when the set is done (answer, progress). A new card answered right
+graduates at once (grade).
 */
 (function (exports) {
   "use strict";
 
-  var WINDOW = 3, MIX = 3, AHEAD = 20 * 60000, ROLLOVER_H = 4;
+  var WINDOW = 3, MIX = 3, CAP = 20, GAP = 3, ROLLOVER_H = 4;
 
   // A card in a chain is open when it is the first, or one of the two before it was seen.
   function open(chain, i, seen) {
@@ -33,16 +38,23 @@ one of them is taken by a seed, so the order is shuffled a little.
     for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
     return h;
   }
-  // The open, unseen cards nearest the rating (at most WINDOW), nearest first.
+  // The open, unseen cards nearest the rating (at most WINDOW), nearest
+  // first, at or below it: the rating is the learner's cautious level
+  // (model.User.SRSRating), and a new card never reaches above it while one
+  // at or below is open; only then the lowest above.
   function window_(chains, seen, rating, skip) {
-    var c = [], order = 0;
+    var c = [], order = 0, below = false;
     chains.forEach(function (chain) {
       chain.forEach(function (card, i) {
         var o = order++;
         if (seen(card.id) || (skip && skip(card)) || !open(chain, i, seen)) return;
-        c.push({ card: card, o: o, d: card.r === null || card.r === undefined ? Infinity : Math.abs(card.r - rating) });
+        var known = card.r !== null && card.r !== undefined;
+        var up = known && card.r > rating;
+        if (!up) below = true;
+        c.push({ card: card, o: o, up: up, d: known ? Math.abs(card.r - rating) : Infinity });
       });
     });
+    if (below) c = c.filter(function (x) { return !x.up; });
     c.sort(function (a, b) { return a.d - b.d || a.o - b.o; });
     return c.slice(0, WINDOW).map(function (x) { return x.card; });
   }
@@ -96,34 +108,91 @@ one of them is taken by a seed, so the order is shuffled a little.
     state.k.extra += n;
   }
 
-  // What is due among the known cards (ids in `ids`): learning cards (state 1
-  // or 3) and review cards due before the day ends.
+  // What is due now among the known cards (ids in `ids`): learning cards
+  // (state 1 or 3) whose step has passed, and review cards due before the
+  // day ends. A learning card still waiting on its step is not due yet.
   function due(state, ids, now) {
     var end = dayEnd(now), learn = [], rev = [];
     Object.keys(state.c).forEach(function (id) {
       if (ids && !ids[id]) return;
       var c = state.c[id];
-      if (c.t === 2) { if (c.due < end) rev.push(id); } else if (c.due < end) learn.push(id);
+      if (c.t === 2) { if (c.due < end) rev.push(id); } else if (c.due <= now) learn.push(id);
     });
     var by = function (a, b) { return state.c[a].due - state.c[b].due || (a < b ? -1 : 1); };
     learn.sort(by);
     rev.sort(by);
     return { learn: learn, rev: rev };
   }
-  // The next card of a session: "learn:id", "rev:id", "new" or "" (done).
-  // `sinceNew` counts the cards shown since the last new one.
-  function next(state, ids, now, canNew, sinceNew, skipId) {
+
+  // One answer through FSRS (F, fsrs.js; o its options). A new card
+  // answered right (Good or Easy) graduates straight to review: the course
+  // has already taught it, so it skips the learning steps' repeat 10 min on.
+  // Every other answer is plain FSRS.
+  function grade(F, old, g, now, o) {
+    var opts = {};
+    for (var k in o || {}) opts[k] = o[k];
+    if (!old && g >= F.GOOD) opts.learning = [];
+    return F.review(old, g, now, opts);
+  }
+
+  // ---- the session: a fixed set, chosen at Komenci
+  //
+  // { set: [{id, n}], i, re }: the cards in order (n: a new one), how many
+  // are done, the ids already brought back. A card answered wrong comes back
+  // once, GAP cards later, and counts in the set; the session ends when the
+  // set is done. Nothing joins it on the way: no look-ahead, no tail.
+
+  // The set for a session begun now: what is due (learning first, then
+  // reviews, by due time), then up to newLeft new cards, at most cap in all;
+  // every MIX-th card is a new one while both last.
+  function plan(state, chains, ids, now, newLeft, rating, cap) {
+    cap = cap || CAP;
     var d = due(state, ids, now);
-    var notSkip = function (id) { return id !== skipId; };
-    var ready = d.learn.filter(function (id) { return state.c[id].due <= now && notSkip(id); });
-    if (ready.length) return "learn:" + ready[0];
-    var rev = d.rev.filter(notSkip);
-    if (canNew && (!rev.length || sinceNew >= MIX)) return "new";
-    if (rev.length) return "rev:" + rev[0];
-    var ahead = d.learn.filter(function (id) { return state.c[id].due <= now + AHEAD && notSkip(id); });
-    if (ahead.length) return "learn:" + ahead[0];
-    if (skipId && state.c[skipId] && state.c[skipId].due <= now + AHEAD) return (state.c[skipId].t === 2 ? "rev:" : "learn:") + skipId;
-    return "";
+    var old = d.learn.concat(d.rev).slice(0, cap);
+    var picked = {}, fresh = [];
+    var seen = function (id) { return !!state.c[id] || !!picked[id]; };
+    var seed = dayKey(now) + ":" + (state.k.day === dayKey(now) ? state.k.n : 0);
+    var want = Math.min(Math.max(0, newLeft), cap - old.length);
+    while (fresh.length < want) {
+      var c = pickNew(chains, seen, rating, seed + ":" + fresh.length);
+      if (!c) break;
+      picked[c.id] = true;
+      fresh.push(c.id);
+    }
+    var set = [], i = 0, j = 0;
+    while (i < old.length || j < fresh.length) {
+      if (j < fresh.length && (i >= old.length || set.length % MIX === MIX - 1)) set.push({ id: fresh[j++], n: 1 });
+      else set.push({ id: old[i++] });
+    }
+    return { set: set, i: 0, re: {} };
+  }
+  // A stored session, checked (null when there is none).
+  function cleanSession(s) {
+    if (!s || !Array.isArray(s.set) || !s.set.length) return null;
+    var set = s.set.filter(function (e) { return e && typeof e.id === "string"; });
+    if (!set.length) return null;
+    var i = Math.max(0, Math.min(set.length, parseInt(s.i, 10) || 0));
+    return { set: set, i: i, re: s.re && typeof s.re === "object" ? s.re : {} };
+  }
+  // The card to show now, or null when the set is done.
+  function current(s) { return s && s.i < s.set.length ? s.set[s.i] : null; }
+  // An answer to card `id` with grade g: when it is the current card, the
+  // session moves on (a wrong first answer brings it back once) → the entry
+  // answered; any other card (another page, a second verdict) → null.
+  function answer(s, id, g) {
+    var e = current(s);
+    if (!e || e.id !== id) return null;
+    s.i++;
+    if (g === 1 && !s.re[id]) {
+      s.re[id] = 1;
+      s.set.splice(Math.min(s.i + GAP, s.set.length), 0, { id: id });
+    }
+    return e;
+  }
+  // {done, total, finished} for the bar.
+  function progress(s) {
+    if (!s) return { done: 0, total: 0, finished: false };
+    return { done: s.i, total: s.set.length, finished: s.i >= s.set.length };
   }
 
   // Two saved states as one: per card the one reviewed last; the day count of `a`.
@@ -161,19 +230,19 @@ one of them is taken by a seed, so the order is shuffled a little.
 
   // A reasonable card from the server's rough trace of one item (its
   // answers, the day of the last, the last grade): a synthetic history
-  // replayed through FSRS (F, fsrs.js), each answer Good at the time the
+  // replayed through FSRS (F, fsrs.js; by grade(), as real answers), each answer Good at the time the
   // one before made it due and the last one the grade given, then moved so
   // the last answer falls at noon (UTC) of its day. Never later than now.
-  function rebuildCard(F, day, count, grade, now) {
+  function rebuildCard(F, day, count, lastGrade, now) {
     var last = Math.min(day * F.DAY + F.DAY / 2, now);
     var n = Math.max(1, Math.min(count | 0, REPLAY));
-    var g = grade >= 1 && grade <= 4 ? grade : F.GOOD;
+    var g = lastGrade >= 1 && lastGrade <= 4 ? lastGrade : F.GOOD;
     var card = null, t = last; // any real moment: fsrs.js reads a last review of 0 as none
     for (var i = 0; i < n - 1; i++) {
-      card = F.review(card, F.GOOD, t);
+      card = grade(F, card, F.GOOD, t);
       t = card.due;
     }
-    card = F.review(card, g, t);
+    card = grade(F, card, g, t);
     var shift = last - card.l;
     card.l += shift;
     card.due += shift;
@@ -205,7 +274,14 @@ one of them is taken by a seed, so the order is shuffled a little.
   exports.countNew = countNew;
   exports.moreNew = moreNew;
   exports.due = due;
-  exports.next = next;
+  exports.CAP = CAP;
+  exports.GAP = GAP;
+  exports.grade = grade;
+  exports.plan = plan;
+  exports.cleanSession = cleanSession;
+  exports.current = current;
+  exports.answer = answer;
+  exports.progress = progress;
   exports.merge = merge;
   exports.wait = wait;
   exports.REPLAY = REPLAY;

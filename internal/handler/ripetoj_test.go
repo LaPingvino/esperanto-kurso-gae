@@ -19,7 +19,8 @@ type deckJSON struct {
 	C [][][2]json.RawMessage `json:"c"`
 }
 
-// /ripetoj-api/kartoj: every card of the seed but the texts and videos, a
+// /ripetoj-api/kartoj: every card of the seed but the texts and videos and
+// the questions about them (InDeck), a
 // series as one chain in its authored order, cacheable (ETag, 304), no
 // cookie; built once for the same content.
 func TestRipetojCards(t *testing.T) {
@@ -45,12 +46,23 @@ func TestRipetojCards(t *testing.T) {
 		t.Fatal(err)
 	}
 	bySlug := map[string]*model.ContentItem{}
-	want := 0
+	texts := map[string]bool{}
 	for _, it := range items {
 		bySlug[it.Slug] = it
-		if IsCard(it) {
-			want++
+		if it.Type == "reading" || it.Type == "video" {
+			texts[it.Slug] = true
 		}
+	}
+	want, onText := 0, 0
+	for _, it := range items {
+		if InDeck(it, texts) {
+			want++
+		} else if IsCard(it) {
+			onText++
+		}
+	}
+	if onText < 50 {
+		t.Errorf("only %d questions on texts left out", onText)
 	}
 	got := 0
 	for _, ch := range d.C {
@@ -59,7 +71,7 @@ func TestRipetojCards(t *testing.T) {
 			var slug string
 			json.Unmarshal(c[0], &slug)
 			it := bySlug[slug]
-			if it == nil || !IsCard(it) {
+			if it == nil || !InDeck(it, texts) {
 				t.Fatalf("card %q is no card item", slug)
 			}
 			if it.SeriesSlug != bySlug[mustSlug(ch[0])].SeriesSlug {
@@ -181,6 +193,30 @@ func TestVerdictWritesTrace(t *testing.T) {
 	}
 	if n := ripetoj.Len(fu.m[u.ID].Spuro); n != 2 {
 		t.Errorf("%d records for two items", n)
+	}
+}
+
+// InDeck: no question about a text (kr-konjunktivito's), phrasebook
+// situations yes, nothing with a long text.
+func TestInDeck(t *testing.T) {
+	texts := map[string]bool{"kr-konjunktivito": true}
+	long := strings.Repeat("vorto ", 60)
+	for _, c := range []struct {
+		it   *model.ContentItem
+		want bool
+	}{
+		{&model.ContentItem{Type: "multiplechoice", SeriesParent: "kr-konjunktivito"}, false},
+		{&model.ContentItem{Type: "fillin", SeriesParent: "kr-konjunktivito"}, false},
+		{&model.ContentItem{Type: "phrasebook", SeriesParent: "kr-konjunktivito"}, true},
+		{&model.ContentItem{Type: "multiplechoice", SeriesParent: "alia-serio"}, true},
+		{&model.ContentItem{Type: "vocab"}, true},
+		{&model.ContentItem{Type: "reading"}, false},
+		{&model.ContentItem{Type: "fillin", Content: map[string]interface{}{"text": long}}, false},
+		{&model.ContentItem{Type: "fillin", Content: map[string]interface{}{"text": "Mi ___ hejme."}}, true},
+	} {
+		if got := InDeck(c.it, texts); got != c.want {
+			t.Errorf("InDeck(%s, parent %q) = %v", c.it.Type, c.it.SeriesParent, got)
+		}
 	}
 }
 

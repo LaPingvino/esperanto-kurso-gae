@@ -48,14 +48,10 @@ type User struct {
 // SpuroN is the number of items in the repetition trace.
 func (u *User) SpuroN() int { return ripetoj.Len(u.Spuro) }
 
-// SRSRating is the rating new repetition cards are picked near: the
-// learner's, or A0's for one not yet placed (Placed).
-func (u *User) SRSRating() int {
-	if !u.Placed() {
-		return 900
-	}
-	return int(u.Rating + 0.5)
-}
+// SRSRating is the rating new repetition cards are picked at or below: the
+// cautious one the level is shown from (ShownRating), so Ripetoj never
+// reaches above the level the learner has earned; A0 for a new account.
+func (u *User) SRSRating() int { return int(u.ShownRating() + 0.5) }
 
 // IsFavorite returns true if the given slug is in the user's favorites.
 func (u *User) IsFavorite(slug string) bool {

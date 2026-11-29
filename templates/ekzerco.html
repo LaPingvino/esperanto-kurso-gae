@@ -20,7 +20,9 @@
 
 <div class="stage-top">
   <a class="home-mark" href="/" aria-label="Esperanto-kurso"><svg class="mark" aria-hidden="true"><use href="#m-eo"/></svg></a>
-  {{if and .Item.SeriesSlug .SeriesTotal}}
+  {{if .Ripeto}}
+  {{template "ripetojfadeno"}}
+  {{else if and .Item.SeriesSlug .SeriesTotal}}
   <div class="bar" role="progressbar" aria-label="{{t $L "stage.progress"}}" aria-valuemin="0" aria-valuemax="{{.SeriesTotal}}" aria-valuenow="{{.SeriesPos}}"><i style="width:{{percent .SeriesPos .SeriesTotal}}%"></i></div>
   <span class="count">{{.SeriesPos}}/{{.SeriesTotal}}</span>
   {{else}}
@@ -62,8 +64,8 @@
       {{end}}{{end}}
     </div>
   </details>
-  {{if .Ripeto}}<span class="chip ripetoj-chip" data-ripetoj-nombro title="Ripetoj"></span>{{end}}
-  <a class="icon-btn" href="{{if .Ripeto}}/ripetoj{{else}}/{{end}}" aria-label="{{t $L "stage.close"}}" title="{{t $L "stage.close"}}">{{ico "x"}}</a>
+  {{if .Ripeto}}{{template "ripetojfini" "/ripetoj"}}{{else}}
+  <a class="icon-btn" href="/" aria-label="{{t $L "stage.close"}}" title="{{t $L "stage.close"}}">{{ico "x"}}</a>{{end}}
 </div>
 
 <div class="stage-body{{if $passive}} reading{{end}}">

@@ -662,3 +662,6 @@ table td, table th { padding: var(--space-2) var(--space-3); }
 .ripetoj-fino { display: grid; gap: var(--space-3); }
 .ripetoj-butonoj { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-2); }
 .ripetoj-chip[hidden] { display: none; }
+/* The session bar (base.html ripetojfadeno/ripetojfini): the stage's top bar, the same on /ripetoj and each card. */
+.bar.thin { height: 6px; }
+.ripetoj-fini { flex: none; }

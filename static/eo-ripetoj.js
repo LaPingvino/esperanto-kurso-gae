@@ -18,9 +18,12 @@ internal/handler/ripetoj.go.
            rebuilt by FSRS from its rough record (ripetoj.js rebuildCard).
   header   the count beside "Ripetoj": due cards and new ones still allowed
            today, from the state alone (no request).
-  session  /ripetoj picks the next card (due learning, due reviews, every
-           third a new one) and shows it on its exercise page (?ripeto=1);
-           Daŭrigi leads to the next. The deck is /ripetoj-api/kartoj.
+  session  Komenci on /ripetoj fixes the set (ripetoj.js plan: what is due
+           now, then today's new cards, at most 20) and shows each card on
+           its exercise page (?ripeto=1), under the session bar ("Ripetoj ·
+           7 / 20", Fini); Daŭrigi leads to the next and, when the set is
+           done, to the end screen. A wrong card comes back once. The deck
+           is /ripetoj-api/kartoj.
   backup   Elŝuti / Restarigi save and merge the state as a file;
            Forgesi clears it here and the trace on the server.
 */
@@ -44,7 +47,7 @@ internal/handler/ripetoj.go.
   var meta = (function () {
     var m = document.querySelector('meta[name="eo-ripetoj"]');
     var p = m ? (m.getAttribute("content") || "").split(" ") : [];
-    return { owner: p[0] || "", trace: parseInt(p[1], 10) || 0, rating: parseInt(p[2], 10) || 900 };
+    return { owner: p[0] || "", trace: parseInt(p[1], 10) || 0, rating: isNaN(parseInt(p[2], 10)) ? 800 : parseInt(p[2], 10) };
   })();
 
   var raw = readJSON(ls(), KEY);
@@ -82,11 +85,11 @@ internal/handler/ripetoj.go.
   }
 
   // ---- grading
-  function respondi(id, grade, now) {
+  function respondi(id, g, now) {
     now = now || Date.now();
     var old = state.c[id] || null;
     var h = R.hash(id + ":" + (old ? old.r : 0));
-    state.c[id] = F.review(old, grade, now, { fuzz: function () { return (h % 100000) / 100000; } });
+    state.c[id] = R.grade(F, old, g, now, { fuzz: function () { return (h % 100000) / 100000; } });
     store();
     return state.c[id];
   }
@@ -112,36 +115,49 @@ internal/handler/ripetoj.go.
     return deckPromise;
   }
 
-  // ---- the session
-  function session() { return readJSON(ss(), SESSION) || { sinceNew: 0, lastId: null, done: 0, nova: null }; }
+  // ---- the session: a fixed set (ripetoj.js plan), kept in this tab
+  function session() { return R.cleanSession(readJSON(ss(), SESSION)); }
   function saveSession(s) { writeJSON(ss(), SESSION, s); }
-
-  // The next card: {id, nova} or null (done for today).
-  function sekva(deck, now, s) {
-    var canNew = R.newLeft(state, now, NEW_PER_DAY) > 0;
-    var n = R.next(state, deck.ids, now, canNew, s.sinceNew, s.lastId);
-    if (n === "new") {
-      var seed = R.dayKey(now) + ":" + (state.k.day === R.dayKey(now) ? state.k.n : 0);
-      var card = R.pickNew(deck.chains, function (id) { return !!state.c[id]; }, meta.rating, seed);
-      if (card) return { id: card.id, nova: true };
-      n = R.next(state, deck.ids, now, false, s.sinceNew, s.lastId);
-    }
-    if (!n) return null;
-    return { id: n.slice(n.indexOf(":") + 1), nova: false };
+  function newSession(deck) {
+    var now = Date.now();
+    return R.plan(state, deck.chains, deck.ids, now, R.newLeft(state, now, NEW_PER_DAY), meta.rating);
   }
-  function cardHref(n) { return "/ekzerco/" + encodeURIComponent(n.id) + "?ripeto=1"; }
-  function go(deck, replace) {
-    var s = session(), n = sekva(deck, Date.now(), s);
-    if (!n) return false;
-    s.nova = n.nova ? n.id : null;
+  function cardHref(e) { return "/ekzerco/" + encodeURIComponent(e.id) + "?ripeto=1"; }
+  // Where Daŭrigi leads: the set's next card, or the end screen.
+  function nextHref(s) { var e = R.current(s); return e ? cardHref(e) : "/ripetoj?plu=1"; }
+  function begin(s) {
+    if (!s || !R.current(s)) return false;
     saveSession(s);
-    if (replace) location.replace(cardHref(n)); else location.href = cardHref(n);
+    location.href = cardHref(R.current(s));
     return true;
   }
+
+  // The session bar (base.html "ripetojfadeno"): "Ripetoj · 7 / 20" and
+  // the progress bar; plain "Ripetoj" with no set.
+  function showBar(pos, total, done) {
+    var text = total ? "Ripetoj · " + pos + " / " + total : "Ripetoj";
+    document.querySelectorAll('[data-rb="nombro"]').forEach(function (el) { el.textContent = text; });
+    document.querySelectorAll('[data-rb="bar"]').forEach(function (el) {
+      el.setAttribute("aria-valuemax", String(total));
+      el.setAttribute("aria-valuenow", String(done));
+      el.setAttribute("aria-valuetext", total ? done + " el " + total : "");
+      var i = el.querySelector("i");
+      if (i) i.style.width = (total ? Math.round(100 * done / total) : 0) + "%";
+    });
+  }
   var inSession = /[?&]ripeto=1(&|$)/.test(location.search);
+  var here = (function () {
+    var m = /^\/ekzerco\/([^/?#]+)/.exec(location.pathname);
+    try { return m ? decodeURIComponent(m[1]) : ""; } catch (e) { return ""; }
+  })();
+  // A card page of the session: its place in the set.
+  function showCardBar() {
+    var s = session(), e = R.current(s);
+    if (e && e.id === here) showBar(s.i + 1, s.set.length, s.i); else if (s) showBar(s.i, s.set.length, s.i); else showBar(0, 0, 0);
+  }
 
   // A verdict swapped into the stage's dock: grade its card; in a session,
-  // count it and point Daŭrigi at the next card.
+  // move the set on (only for its current card) and point Daŭrigi at the next.
   document.addEventListener("htmx:afterSwap", function (evt) {
     var dock = evt.detail && evt.detail.target;
     if (!dock || dock.id !== "dock") return;
@@ -152,22 +168,16 @@ internal/handler/ripetoj.go.
     var wasNew = !state.c[id];
     respondi(id, g);
     if (inSession) {
-      var s = session();
-      if (wasNew && s.nova === id) { R.countNew(state, Date.now()); store(); s.sinceNew = 0; } else s.sinceNew++;
-      s.done++;
-      s.lastId = id;
-      s.nova = null;
-      saveSession(s);
+      var s = session(), e = R.answer(s, id, g);
+      if (e) {
+        if (e.n && wasNew) { R.countNew(state, Date.now()); store(); }
+        saveSession(s);
+        showBar(Math.min(s.i, s.set.length), s.set.length, s.i);
+      }
       var cont = dock.querySelector("[data-continue]");
-      loadDeck().then(function (deck) {
-        showCount(deck);
-        if (!cont) return;
-        var n = sekva(deck, Date.now(), s);
-        if (!n) { cont.setAttribute("href", "/ripetoj?plu=1"); return; }
-        cont.setAttribute("href", cardHref(n));
-        cont.addEventListener("click", function () { var t = session(); t.nova = n.nova ? n.id : null; saveSession(t); });
-      }).catch(function () {});
-    } else showCount(null);
+      if (cont && s) cont.setAttribute("href", nextHref(s));
+    }
+    showCount(null);
   });
 
   // ---- rebuilding from the server's trace
@@ -213,31 +223,39 @@ internal/handler/ripetoj.go.
     return fetch("/ripetoj/forgesi", { method: "POST", headers: headers(), credentials: "same-origin" });
   }
 
-  // ---- the page /ripetoj
+  // ---- the page /ripetoj: the summary before, the end screen after.
+  // Only Komenci and +5 novaj make a set; ?plu=1 (Daŭrigi) goes on with the
+  // stored one or shows its end; any other visit (Fini, the menu) ends it.
   function page(root) {
     var $ = function (k) { return root.querySelector('[data-r="' + k + '"]'); };
-    var note = $("noto");
+    var note = $("noto"), plu = root.hasAttribute("data-plu");
+    var s0 = session();
+    if (plu && s0 && R.current(s0)) { location.replace(cardHref(R.current(s0))); return; }
+    var finished = !!(plu && s0 && R.progress(s0).finished);
+    if (!finished) saveSession(null);
     function render(deck) {
-      var c = showCount(deck), s = session();
+      var c = showCount(deck), ahead = newSession(deck).set.length;
       $("ripetoj").textContent = String(c.ripetoj);
       $("novaj").textContent = String(c.novaj);
       $("konataj").textContent = String(c.konataj);
-      var done = !c.nun;
-      $("komenci").hidden = done;
-      $("fino").hidden = !done;
-      $("fino-teksto").textContent = s.done ? "Bone farite!" : "Nenio por hodiaŭ.";
-      $("pli").hidden = !done || c.konataj >= deck.size;
+      if (finished) showBar(s0.set.length, s0.set.length, s0.set.length); else showBar(0, ahead, 0);
+      var end = finished || !ahead;
+      $("komenci").hidden = !ahead;
+      $("komenci-teksto").textContent = finished ? "Pliaj ripetoj" : "Komenci";
+      $("komenci").classList.toggle("quiet", finished);
+      $("fino").hidden = !end;
+      $("fino-teksto").textContent = finished ? "Bone farite!" : "Nenio por hodiaŭ.";
+      $("pli").hidden = !end || ahead > 0 || c.konataj >= deck.size;
       root.removeAttribute("aria-busy");
     }
     loadDeck().then(function (deck) {
-      if (root.hasAttribute("data-plu") && go(deck, true)) return;
       render(deck);
-      $("komenci").addEventListener("click", function () {
-        var s = session();
-        if (!root.hasAttribute("data-plu")) { s.done = 0; s.sinceNew = 0; s.lastId = null; saveSession(s); }
-        if (!go(deck, false)) render(deck);
+      $("komenci").addEventListener("click", function () { if (!begin(newSession(deck))) render(deck); });
+      $("pli").addEventListener("click", function () {
+        R.moreNew(state, Date.now(), MORE);
+        store();
+        if (!begin(newSession(deck))) render(deck);
       });
-      $("pli").addEventListener("click", function () { R.moreNew(state, Date.now(), MORE); store(); go(deck, false) || render(deck); });
       $("elsxuti").addEventListener("click", function () {
         try {
           var a = document.createElement("a");
@@ -272,6 +290,7 @@ internal/handler/ripetoj.go.
 
   function start() {
     showCount(null);
+    if (inSession) showCardBar();
     rebuild().then(function (n) {
       if (n) showCount(null);
       var root = document.getElementById("ripetoj");

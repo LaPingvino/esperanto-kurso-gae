@@ -19,7 +19,7 @@ func TestRipetojRender(t *testing.T) {
 	u := &model.User{ID: "u-srs", Token: "tok", UILang: "eo", Rating: 1234, RD: 100,
 		Spuro: ripetoj.Note(ripetoj.Note(nil, "a", 3, time.Now()), "b", 1, time.Now())}
 	html := render(t, "hejmo.html", map[string]interface{}{"User": u})
-	if !strings.Contains(html, `<meta name="eo-ripetoj" content="`+handler.SRSOwner(u)+` 2 1234">`) {
+	if !strings.Contains(html, `<meta name="eo-ripetoj" content="`+handler.SRSOwner(u)+` 2 1034">`) {
 		t.Error("the page lacks the repetition meta")
 	}
 	if !strings.Contains(html, `href="/ripetoj"`) || !strings.Contains(html, "data-ripetoj-nombro") {
@@ -31,8 +31,8 @@ func TestRipetojRender(t *testing.T) {
 		}
 	}
 	unplaced := &model.User{ID: "n", RD: 350, Rating: 1500}
-	if html := render(t, "hejmo.html", map[string]interface{}{"User": unplaced}); !strings.Contains(html, ` 0 900">`) {
-		t.Error("an unplaced learner's cards are not picked near A0")
+	if html := render(t, "hejmo.html", map[string]interface{}{"User": unplaced}); !strings.Contains(html, ` 0 800">`) {
+		t.Error("an unplaced learner's cards are not picked at A0")
 	}
 	page := render(t, "ripetoj.html", map[string]interface{}{"User": u, "Plu": true})
 	for _, want := range []string{`id="ripetoj"`, "data-plu", `data-r="komenci"`, `data-r="elsxuti"`, `data-r="restarigi"`, `data-r="forgesi"`} {
@@ -60,9 +60,26 @@ func TestRipetojRender(t *testing.T) {
 	if strings.Join(order, ",") != strings.Join(want, ",") || strings.Join(order, ",") == strings.Join(opts, ",") {
 		t.Errorf("choices %v, want the shuffle %v", order, want)
 	}
-	if plain := render(t, "ekzerco.html", map[string]interface{}{"User": u, "Item": item}); strings.Contains(plain, `name="ripeto"`) {
-		t.Error("a card outside a session says ripeto")
+	if plain := render(t, "ekzerco.html", map[string]interface{}{"User": u, "Item": item}); strings.Contains(plain, `name="ripeto"`) || strings.Contains(plain, `data-rb=`) {
+		t.Error("a card outside a session says ripeto or shows the session bar")
 	}
+
+	// One session bar, the same on the page and on each card: the count, the
+	// thin bar and Fini, in the stage's top bar; no site header on either.
+	bar := func(where, html, fini string) {
+		top := html[strings.Index(html, `class="stage-top"`):]
+		top = top[:strings.Index(top, `class="stage-body`)]
+		for _, want := range []string{`data-rb="nombro"`, `>Ripetoj</span>`, `class="bar thin" role="progressbar"`, `data-rb="bar"`, `class="btn quiet small ripetoj-fini" href="` + fini + `"`, `>Fini</a>`} {
+			if !strings.Contains(top, want) {
+				t.Errorf("%s: the session bar lacks %s", where, want)
+			}
+		}
+		if strings.Contains(html, `<header class="sh"`) {
+			t.Errorf("%s: the site header shows on the stage", where)
+		}
+	}
+	bar("a card", ex, "/ripetoj")
+	bar("/ripetoj", page, "/")
 
 	v := render(t, "rezulto.html", map[string]interface{}{"User": u, "Item": item, "Correct": true, "SRSSlug": item.Slug, "Grade": 3, "ContinueHref": "/ripetoj?plu=1"})
 	if !strings.Contains(v, `data-srs="mc-a1-001" data-grade="3"`) {

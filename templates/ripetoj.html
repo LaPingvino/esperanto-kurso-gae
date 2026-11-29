@@ -1,12 +1,24 @@
 {{template "base" .}}
 
 {{define "title"}}Ripetoj — Esperanto-kurso{{end}}
+{{define "korpo"}}on-stage{{end}}
+{{define "kapo"}}<!-- on the stage, as its cards: without the site header -->{{end}}
+{{define "piedo"}}<!-- and without the footer -->{{end}}
+{{define "mainclass"}} class="stage"{{end}}
 
-{{- /* Spaced repetition (handler/ripetoj.go; the work is in static/eo-ripetoj.js):
-     today's counts and one button. Each card shows on its own exercise page
-     (?ripeto=1), whose Daŭrigi leads to the next; ?plu=1 goes straight on.
-     In Esperanto, as the course's name for it. */}}
+{{- /* Spaced repetition (handler/ripetoj.go; the work is in static/eo-ripetoj.js).
+     On the stage with the session bar, as each of its cards: before, today's
+     counts and Komenci, which fixes the session's set (at most 20 cards);
+     each card shows on its own exercise page (?ripeto=1), whose Daŭrigi
+     leads to the next; ?plu=1 goes on with the set, or shows its end
+     ("Bone farite!"). In Esperanto, as the course's name for it. */}}
 {{define "content"}}
+<div class="stage-top">
+  <a class="home-mark" href="/" aria-label="Esperanto-kurso"><svg class="mark" aria-hidden="true"><use href="#m-eo"/></svg></a>
+  {{template "ripetojfadeno"}}
+  {{template "ripetojfini" "/"}}
+</div>
+<div class="stage-body">
 <section class="ripetoj" id="ripetoj" lang="eo" aria-busy="true"{{if .Plu}} data-plu{{end}}>
   <h1>{{ico "flip"}} Ripetoj</h1>
   <dl class="ripetoj-nombroj">
@@ -14,12 +26,12 @@
     <div><dt>Novaj</dt><dd data-r="novaj">–</dd></div>
     <div><dt>Konataj</dt><dd data-r="konataj">–</dd></div>
   </dl>
-  <button type="button" class="btn big" data-r="komenci" hidden>Komenci {{ico "right"}}</button>
   <div class="ripetoj-fino" data-r="fino" hidden>
     <p class="ask" data-r="fino-teksto">Nenio por hodiaŭ.</p>
     <a class="btn big" href="/">Daŭrigi {{ico "right"}}</a>
     <button type="button" class="btn quiet" data-r="pli" hidden>+5 novaj</button>
   </div>
+  <button type="button" class="btn big" data-r="komenci" hidden><span data-r="komenci-teksto">Komenci</span> {{ico "right"}}</button>
   <details class="ripetoj-iloj">
     <summary>{{ico "more"}} Kopio</summary>
     <div class="ripetoj-butonoj">
@@ -32,4 +44,5 @@
   </details>
   <noscript><p>Ripetoj bezonas JavaScript.</p></noscript>
 </section>
+</div>
 {{end}}
