@@ -546,8 +546,8 @@ document.addEventListener('DOMContentLoaded', function () {
     if (judge) { judge.hidden = false; var first = judge.querySelector('button'); if (first) first.focus({ preventScroll: true }); }
   }
   // A listening item's recording (#sono): from its play buttons, or the 0
-  // key anywhere on the stage (no Esperanto word has a digit, and tiles
-  // take 1–9), Space where it types nothing. Only on a deliberate press.
+  // key on the stage and in the answer field (no Esperanto word has a
+  // digit, and tiles take 1–9), Space where it types nothing. Only on a deliberate press.
   function play(rate) {
     var a = document.getElementById('sono');
     if (!a) return false;
@@ -568,7 +568,8 @@ document.addEventListener('DOMContentLoaded', function () {
   document.addEventListener('keydown', function (e) {
     if (!document.body.classList.contains('on-stage') || e.ctrlKey || e.metaKey || e.altKey) return;
     var t = e.target;
-    if (e.key === '0' && document.getElementById('sono')) {
+    var typing = t && (t.tagName === 'INPUT' && t.type !== 'radio' || t.tagName === 'TEXTAREA' || t.isContentEditable);
+    if (e.key === '0' && document.getElementById('sono') && (!typing || t.closest('#answer-form'))) { // not in a comment or translation field
       e.preventDefault(); play(1); return;
     }
     if (t && (t.tagName === 'INPUT' && t.type !== 'radio' || t.tagName === 'TEXTAREA')) return;
