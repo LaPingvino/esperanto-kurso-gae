@@ -10,7 +10,7 @@ const (
 	ExerciseSubmit   = "Sendi"
 	ExerciseNext     = "Sekva ekzerco"
 	ExerciseHint     = "Indiko"
-	LoadingMsg       = "Ŝarĝas..."
+	LoadingMsg       = "Ŝargas..."
 	SaveProgress     = "Konservu vian progreson"
 	MagicLinkLabel   = "Via sekreta ligo"
 	PasskeyRegister  = "Registri ensalutŝlosilon"

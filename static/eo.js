@@ -177,7 +177,7 @@ async function loginPasskey(mediation) {
     if (data.token) {
       window.setEoToken(data.token);
       if (!mediation || mediation === 'optional') {
-        status('Ensaluto sukcesa! Reŝarĝas…');
+        status('Ensaluto sukcesa! Reŝargas…');
         setTimeout(() => window.location.href = '/', 800);
       } else {
         // Silent/conditional: just reload to pick up the new token.
