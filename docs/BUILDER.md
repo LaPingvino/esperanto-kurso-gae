@@ -155,4 +155,4 @@ scripts/builder.sh seed-apply FP             # carry it out; prints the run id (
 scripts/builder.sh seed-undo ss-…            # the undo
 ```
 
-Runs: `ss-20261129T…` (see GAPS.md, "A0 meanings"): the 116 A0 meanings.
+Runs: `ss-20261129T143158-7c48af`: the 116 A0 meanings (GAPS.md, "A0 meanings").

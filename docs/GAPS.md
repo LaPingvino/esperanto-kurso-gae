@@ -404,8 +404,8 @@ their live state with only the meanings changed. The 116 seed cards
 (`vortaro-*`) are the seed's: they go live through the builder's seed
 sync (docs/BUILDER.md, "Seed changes"; earlier versions in
 `seed/was/20261129-d967ce5.json`), which writes only their meanings and
-skips any card edited on the site since. Applied 2026-11-29 (see the run
-below).
+skips any card edited on the site since. Applied 2026-11-29, run `ss-20261129T143158-7c48af`:
+116 patched, none skipped (`scripts/builder.sh seed-undo ss-20261129T143158-7c48af` undoes it).
 
 **For a native check** (left as they are):
 
