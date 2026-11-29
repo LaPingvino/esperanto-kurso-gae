@@ -72,8 +72,9 @@ excerpts (8, B1–C1), Mazi and Pasporto videos, two articles (C1).
    Hindi, Lao, Burmese, Yoruba, Toki Pona… = English); the site now treats
    those as missing and shows ReVo's translation instead.
 7. **Topics:** ~~no everyday-situation series past A2~~ (closed 2026-11-28:
-   *Ĉiutagaj situacioj*, below); still no Esperanto culture/history
-   series beyond a few readings.
+   *Ĉiutagaj situacioj*, below); ~~no Esperanto culture/history series
+   beyond a few readings~~ (closed 2026-11-29: *Kulturo kaj historio*,
+   below).
 
 ## Prerequisites of the English course (2026-11-26)
 
@@ -240,6 +241,52 @@ ambiguity and the answer keys, and its fixes are in. Among them: pagas la
 kostojn, pruntedoni (not the two-way prunti), mezgranda, "Mi esperas baldaŭ
 ricevi vian respondon" (not the "aŭdi de vi" calque), the formal request kept
 in -us throughout, and four A1–A2 items lifted to B1.
+
+## Esperanto culture and history (2026-11-29, gap 7)
+
+`content/builder/90-kulturo.json`, made by `content/builder/kulturo.py`
+(self-written, no copied text), 107 items. The readings are one series,
+`kulturo-kaj-historio` ("Kulturo kaj historio de Esperanto (B1–C1)"), each
+with its own exercise series `<slug>-ekz` under it (`series_parent`):
+comprehension multiple choice and one-word fill-ins.
+
+| Reading (start) | Topic | Exercises |
+|---|---|---:|
+| `kulturo-zamenhof` (B1) | Zamenhof and the Unua Libro (1887) | 8 |
+| `kulturo-bulonjo` (B1) | Boulogne 1905 and the congress tradition | 9 |
+| `kulturo-fundamento` (B2) | the Fundamento, the Lingva Komitato and the Akademio | 9 |
+| `kulturo-uea-tejo` (B2) | UEA, delegitoj, TEJO, IJK | 9 |
+| `kulturo-persekutoj` (C1) | persecution under Hitler and Stalin | 9 |
+| `kulturo-unesko` (C1) | the UNESCO resolutions of 1954 and 1985 | 9 |
+| `kulturo-literaturo` (C1) | Kalocsay, Baghy, Schwartz, Auld | 9 |
+| `kulturo-muziko-vojagxoj` (B1) | Vinilkosmo and Pasporta Servo | 8 |
+| `kulturo-komunumoj` (B2) | Brazil (the spiritists) and China (El Popola Ĉinio) | 9 |
+| `kulturo-reto` (B1) | Vikipedio, lernu!, Duolingo | 8 |
+| `kulturo-denaskuloj` (B2) | native speakers | 9 |
+
+Facts were checked on 2026-11-28/29 against the sources named in comments
+above each reading in `kulturo.py`: mostly English and Esperanto Wikipedia
+(the articles on Zamenhof, the Unua Libro, the first and later congresses,
+the Fundamento, the Lingva Komitato and Akademio, UEA, TEJO, Drezen, SEU,
+Adam and Lidia Zamenhof, the Montevideo Resolution, Lapenna, the four
+writers, Vinilkosmo, Pasporta Servo, the Brazilian Spiritist Federation, El
+Popola Ĉinio, Esperanto Wikipedia, lernu!, native speakers), plus the UNESCO
+resolution texts (unesdoc 114586e, 068427e), Lins's *La danĝera lingvo* as
+summarised on libcom.org, Esperanto-USA's bulletin and Harvard Magazine
+(Duolingo, 2015), and Pardue (2001) on Brazil. A fact no source confirmed
+was left out. One point is disputed: whether the German Esperanto
+Association dissolved itself in 1936 (Lins) or the police dissolved the last
+associations (de.wikipedia). The reading tells only the common ground. The
+literary works are named, never quoted.
+
+The starting ratings are the middle of B1, B2 or C1. Glicko settles them.
+Every word was checked with `legvortoj.Valid`; the only failures were proper
+names, acronyms and numerals. An independent review of the JSON found no
+wrong keys, and its fixes are in. These were Drezen as SEU's general
+secretary (not president), the Lingva Komitato founded at Boulogne itself
+(its Akademio in 1908), the 2020–21 congresses as virtual replacements, 40
+pages for the Unua Libro, *transponti* (not *pontigi*), *ekregado*, and C1
+hints that no longer spell out the answer.
 
 ## Modern C1–C2 vocabulary: Esperanto Wikipedia
 

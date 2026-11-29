@@ -1,0 +1,2571 @@
+[
+ {
+  "slug": "kulturo-zamenhof",
+  "type": "reading",
+  "rating": 1500,
+  "content": {
+   "title": "Zamenhof kaj la Unua Libro",
+   "text": "Ludoviko Lazaro Zamenhof naskiĝis la 15-an de decembro 1859 en Bjalistoko, urbo, kiu tiam apartenis al la Rusa Imperio kaj hodiaŭ troviĝas en Pollando. En la urbo loĝis pluraj popoloj, kiuj parolis malsamajn lingvojn kaj ofte malfidis unu la alian. Jam kiel knabo Zamenhof revis pri komuna lingvo, kiu helpus al la homoj kompreni unu la alian.\n\nKiel gimnaziano en Varsovio li laboris pri sia projekto, kaj en 1878 li jam havis unuan version. Poste li studis medicinon kaj fariĝis okulkuracisto. La lingvon li tamen ne forgesis: dum jaroj li tradukis kaj verkis en ĝi, por kontroli, ĉu ĝi vere taŭgas por ĉio.\n\nPor presi libron mankis al li mono. Lia estonta bopatro konsilis al li uzi la doton de sia fianĉino, Klara Silbernik, kaj tiel la 26-an de julio 1887 en Varsovio aperis la unua lernolibro, en la rusa lingvo. Zamenhof ne subskribis ĝin per sia nomo, sed per la pseŭdonimo „Doktoro Esperanto“: doktoro, kiu esperas. Post kelkaj jaroj la homoj komencis nomi la lingvon mem „Esperanto“. Ankoraŭ en 1887 aperis eldonoj en la pola, la franca kaj la germana.\n\nHodiaŭ oni nomas tiun libron simple la Unua Libro. Ĝi estas maldika, ĝi havas nur kvardek paĝojn, sed ĝi enhavas la ĉefan: la alfabeton, gramatikon el dek ses reguloj kaj vortaron de 917 radikoj. Krome estas en ĝi kelkaj tekstoj, ekzemple la preĝo Patro nia, letero kaj poemoj. En la libro troviĝis ankaŭ promesiloj: la leganto subskribu, ke li lernos la lingvon, se dek milionoj da aliaj homoj promesos la samon. Tiom da promesoj neniam venis, sed la lingvo disvastiĝis tamen.\n\nZamenhof ne volis esti la posedanto de la lingvo. Li rezignis pri ĉiuj rajtoj je ĝi, ĉar ĝi apartenu al ĉiuj."
+  },
+  "tags": [
+   "legado",
+   "kulturo",
+   "historio",
+   "zamenhof"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-kaj-historio",
+  "series_order": 1,
+  "series_label": "Kulturo kaj historio de Esperanto (B1–C1)"
+ },
+ {
+  "slug": "kulturo-zamenhof-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1480,
+  "content": {
+   "question": "Kie naskiĝis Zamenhof?",
+   "options": [
+    "En Bjalistoko",
+    "En Varsovio",
+    "En Vieno",
+    "En Parizo"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "zamenhof",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-zamenhof-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Zamenhof kaj la Unua Libro",
+  "series_parent": "kulturo-zamenhof"
+ },
+ {
+  "slug": "kulturo-zamenhof-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1500,
+  "content": {
+   "question": "En kiu lingvo aperis la unua eldono de la Unua Libro?",
+   "options": [
+    "En la pola",
+    "En la franca",
+    "En Esperanto mem",
+    "En la rusa"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "zamenhof",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-zamenhof-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Zamenhof kaj la Unua Libro",
+  "series_parent": "kulturo-zamenhof"
+ },
+ {
+  "slug": "kulturo-zamenhof-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kion signifas la pseŭdonimo „Doktoro Esperanto“?",
+   "options": [
+    "Doktoro, kiu lernas lingvojn",
+    "Doktoro el Hispanio",
+    "Doktoro, kiu esperas",
+    "Doktoro de la okuloj"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "zamenhof",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-zamenhof-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Zamenhof kaj la Unua Libro",
+  "series_parent": "kulturo-zamenhof"
+ },
+ {
+  "slug": "kulturo-zamenhof-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1540,
+  "content": {
+   "question": "Kion promesis tiu, kiu subskribis promesilon el la Unua Libro?",
+   "options": [
+    "Aĉeti dek ekzemplerojn de la libro",
+    "Instrui la lingvon al siaj infanoj",
+    "Lerni la lingvon, se dek milionoj da aliaj homoj promesos la samon",
+    "Traduki unu libron en la novan lingvon"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "zamenhof",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-zamenhof-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Zamenhof kaj la Unua Libro",
+  "series_parent": "kulturo-zamenhof"
+ },
+ {
+  "slug": "kulturo-zamenhof-ekz-05",
+  "type": "fillin",
+  "rating": 1460,
+  "content": {
+   "question": "Zamenhof studis medicinon kaj fariĝis ___.",
+   "answer": "okulkuracisto",
+   "hint": "vorto el la teksto: kuracisto de la okuloj"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "zamenhof",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-zamenhof-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Zamenhof kaj la Unua Libro",
+  "series_parent": "kulturo-zamenhof"
+ },
+ {
+  "slug": "kulturo-zamenhof-ekz-06",
+  "type": "fillin",
+  "rating": 1480,
+  "content": {
+   "question": "La vortaro de la Unua Libro enhavas 917 ___.",
+   "answer": "radikojn",
+   "hint": "radik-; objekto, pluralo"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "zamenhof",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-zamenhof-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Zamenhof kaj la Unua Libro",
+  "series_parent": "kulturo-zamenhof"
+ },
+ {
+  "slug": "kulturo-zamenhof-ekz-07",
+  "type": "fillin",
+  "rating": 1500,
+  "content": {
+   "question": "La popoloj de Bjalistoko ofte ___ unu la alian. (fid-)",
+   "answer": "malfidis",
+   "hint": "mal- + fid-; pasinteco"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "zamenhof",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-zamenhof-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Zamenhof kaj la Unua Libro",
+  "series_parent": "kulturo-zamenhof"
+ },
+ {
+  "slug": "kulturo-zamenhof-ekz-08",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kial Zamenhof rezignis pri ĉiuj rajtoj je la lingvo?",
+   "options": [
+    "Ĉar li volis vendi ilin al eldonejo",
+    "Ĉar la rusa registaro malpermesis la lingvon",
+    "Ĉar la lingvo apartenu al ĉiuj",
+    "Ĉar li ne plu interesiĝis pri ĝi"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "zamenhof",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-zamenhof-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Zamenhof kaj la Unua Libro",
+  "series_parent": "kulturo-zamenhof"
+ },
+ {
+  "slug": "kulturo-bulonjo",
+  "type": "reading",
+  "rating": 1500,
+  "content": {
+   "title": "La unua kongreso: Bulonjo, 1905",
+   "text": "Dum la unuaj dek ok jaroj la esperantistoj plejparte skribis leterojn kaj legis gazetojn. Sed ĉu la lingvo funkcius ankaŭ parole, inter homoj el malsamaj landoj? Tion montris la unua Universala Kongreso de Esperanto, en aŭgusto 1905 en Bulonjo-ĉe-Maro, havenurbo en norda Francio. Ĝin organizis Alfred Michaux, advokato kaj estro de la loka Esperanto-grupo.\n\nVenis 688 esperantistoj el dudek landoj. Kaj la lingvo funkciis: ili interparolis kaj komprenis unu la alian sen tradukistoj. En la urba teatro Zamenhof faris sian unuan publikan paroladon. Amatoraj aktoroj prezentis teatraĵojn; en unu el ili ludis dek aktoroj el ok landoj.\n\nLa kongreso akceptis ankaŭ gravan dokumenton, la Bulonjan Deklaracion. Ĝi diras, ke Esperanto estas nenies propraĵo, kaj ke la sola deviga bazo de la lingvo estas la libro Fundamento de Esperanto.\n\nDe tiam la Universala Kongreso okazas ĉiujare, ĉiam en alia lando. La mondmilitoj interrompis la tradicion: en 1914 kaj de 1916 ĝis 1919, kaj denove de 1940 ĝis 1946, ne okazis kongreso. En 2020 kaj 2021, dum la kronvirusa pandemio, anstataŭ la kongresoj okazis virtualaj kongresoj rete. En 2024 la kongreso okazis en Aruŝo, en Tanzanio: la unuan fojon en Afriko.\n\nKongreso daŭras proksimume unu semajnon. Estas prelegoj, koncertoj, teatro, ekskursoj kaj kunsidoj de fakaj asocioj. Por multaj partoprenantoj la plej grava afero tamen estas renkonti malnovajn kaj novajn amikojn el la tuta mondo."
+  },
+  "tags": [
+   "legado",
+   "kulturo",
+   "historio",
+   "kongreso"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-kaj-historio",
+  "series_order": 2,
+  "series_label": "Kulturo kaj historio de Esperanto (B1–C1)"
+ },
+ {
+  "slug": "kulturo-bulonjo-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1480,
+  "content": {
+   "question": "Kie okazis la unua Universala Kongreso?",
+   "options": [
+    "En Parizo",
+    "En Varsovio",
+    "En Ĝenevo",
+    "En Bulonjo-ĉe-Maro, en Francio"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "kongreso",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-bulonjo-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: La unua kongreso",
+  "series_parent": "kulturo-bulonjo"
+ },
+ {
+  "slug": "kulturo-bulonjo-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1500,
+  "content": {
+   "question": "Kiu organizis la unuan kongreson?",
+   "options": [
+    "La franca registaro",
+    "Alfred Michaux, advokato kaj estro de la loka grupo",
+    "La urbestro de Parizo",
+    "Zamenhof kaj lia edzino sole"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "kongreso",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-bulonjo-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: La unua kongreso",
+  "series_parent": "kulturo-bulonjo"
+ },
+ {
+  "slug": "kulturo-bulonjo-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kion montris la kongreso de 1905?",
+   "options": [
+    "Ke Esperanto bezonas tradukistojn",
+    "Ke la lingvo funkcias ankaŭ parole, sen tradukistoj",
+    "Ke oni povas uzi ĝin nur skribe",
+    "Ke venis pli ol dek mil homoj"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "kongreso",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-bulonjo-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: La unua kongreso",
+  "series_parent": "kulturo-bulonjo"
+ },
+ {
+  "slug": "kulturo-bulonjo-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1540,
+  "content": {
+   "question": "Kial ne okazis kongreso en 1914?",
+   "options": [
+    "Pro pandemio",
+    "Ĉar mankis mono",
+    "Ĉar Zamenhof estis malsana",
+    "Pro la Unua Mondmilito"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "kongreso",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-bulonjo-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: La unua kongreso",
+  "series_parent": "kulturo-bulonjo"
+ },
+ {
+  "slug": "kulturo-bulonjo-ekz-05",
+  "type": "fillin",
+  "rating": 1460,
+  "content": {
+   "question": "La sola deviga ___ de la lingvo estas la Fundamento de Esperanto.",
+   "answer": "bazo",
+   "hint": "vorto el la teksto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "kongreso",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-bulonjo-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: La unua kongreso",
+  "series_parent": "kulturo-bulonjo"
+ },
+ {
+  "slug": "kulturo-bulonjo-ekz-06",
+  "type": "fillin",
+  "rating": 1480,
+  "content": {
+   "question": "En la urba teatro Zamenhof faris sian unuan ___ paroladon.",
+   "answer": "publikan",
+   "hint": "vorto el la teksto; a-vorto kun -n"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "kongreso",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-bulonjo-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: La unua kongreso",
+  "series_parent": "kulturo-bulonjo"
+ },
+ {
+  "slug": "kulturo-bulonjo-ekz-07",
+  "type": "fillin",
+  "rating": 1500,
+  "content": {
+   "question": "De tiam la kongreso okazas ___, ĉiam en alia lando. (jar-)",
+   "answer": "ĉiujare",
+   "hint": "ĉiu- + jar- + -e"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "kongreso",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-bulonjo-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: La unua kongreso",
+  "series_parent": "kulturo-bulonjo"
+ },
+ {
+  "slug": "kulturo-bulonjo-ekz-08",
+  "type": "fillin",
+  "rating": 1520,
+  "content": {
+   "question": "En 2020 kaj 2021 la kongresoj okazis nur ___.",
+   "answer": "rete",
+   "hint": "vorto el la teksto: per la interreto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "kongreso",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-bulonjo-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: La unua kongreso",
+  "series_parent": "kulturo-bulonjo"
+ },
+ {
+  "slug": "kulturo-bulonjo-ekz-09",
+  "type": "multiplechoice",
+  "rating": 1540,
+  "content": {
+   "question": "Kie okazis la unua Universala Kongreso en Afriko, en 2024?",
+   "options": [
+    "En Kairo, Egiptio",
+    "En Aruŝo, Tanzanio",
+    "En Dakaro, Senegalo",
+    "En Lagoso, Niĝerio"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "kongreso",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-bulonjo-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: La unua kongreso",
+  "series_parent": "kulturo-bulonjo"
+ },
+ {
+  "slug": "kulturo-fundamento",
+  "type": "reading",
+  "rating": 1700,
+  "content": {
+   "title": "La Fundamento kaj la Akademio",
+   "text": "Lingvo, kiun neniu ŝtato protektas, facile disfalas en dialektojn: ĉiu grupo ŝanĝas iom, kaj post kelkaj jardekoj oni ne plu komprenas unu la alian. Zamenhof konsciis pri tiu danĝero. En 1905 aperis lia libro Fundamento de Esperanto, kiu havas kvar partojn: antaŭparolon, gramatikon, ekzercaron kaj la Universalan Vortaron. En la sama jaro la Bulonja Deklaracio faris ĝin la sola deviga bazo de la lingvo, en kiu neniu rajtas fari ŝanĝon.\n\nNetuŝebla tamen ne signifas fermita. En la antaŭparolo Zamenhof klarigas, ke oni rajtas riĉigi la lingvon per novaj vortoj, se oni ilin rekomendas kaj ne altrudas. Eĉ se iu formo montriĝus malbona, oni ne forigu ĝin; oni povas proponi novan formon, kiun oni uzu apud la malnova. Tiel la lingvo evoluas, sed la malnovaj libroj restas legeblaj.\n\nPor gardi la unuecon de la lingvo, jam ĉe la unua kongreso, en 1905, estis fondita la Lingva Komitato. En 1908 ĝi ricevis pli altan komisionon, kiun oni nomis Akademio. En 1948, dum ĝenerala reorganizo, ambaŭ kuniĝis en la Akademion de Esperanto.\n\nLa Akademio havas 45 membrojn, elektatajn por naŭ jaroj; ĉiun trian jaron oni elektas trionon de ili. Ĝi ne inventas la lingvon: ĝia tasko estas observi, kiel la esperantistoj efektive parolas kaj skribas, kaj gardi, ke la evoluo restu konforma al la Fundamento. De tempo al tempo ĝi publikigas Oficialajn Aldonojn, listojn de vortoj, kiuj per tio fariĝas oficialaj."
+  },
+  "tags": [
+   "legado",
+   "kulturo",
+   "historio",
+   "fundamento",
+   "akademio"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-kaj-historio",
+  "series_order": 3,
+  "series_label": "Kulturo kaj historio de Esperanto (B1–C1)"
+ },
+ {
+  "slug": "kulturo-fundamento-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1680,
+  "content": {
+   "question": "Kiu el ĉi tiuj NE estas parto de la Fundamento de Esperanto?",
+   "options": [
+    "Vortaro de fakaj terminoj",
+    "La antaŭparolo",
+    "La ekzercaro",
+    "La Universala Vortaro"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "fundamento",
+   "akademio",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-fundamento-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: La Fundamento kaj la Akademio",
+  "series_parent": "kulturo-fundamento"
+ },
+ {
+  "slug": "kulturo-fundamento-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1700,
+  "content": {
+   "question": "Kion permesas la antaŭparolo de la Fundamento?",
+   "options": [
+    "Ŝanĝi la gramatikajn regulojn, se la plimulto volas",
+    "Forigi vortojn, kiuj montriĝis malbonaj",
+    "Nenion: la lingvo devas resti tute fermita",
+    "Riĉigi la lingvon per novaj vortoj, rekomendataj kaj ne altrudataj"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "fundamento",
+   "akademio",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-fundamento-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: La Fundamento kaj la Akademio",
+  "series_parent": "kulturo-fundamento"
+ },
+ {
+  "slug": "kulturo-fundamento-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1720,
+  "content": {
+   "question": "Kial lingvo sen ŝtata protekto bezonas fiksitan bazon, laŭ la teksto?",
+   "options": [
+    "Ĉar alie ĝi facile disfalas en dialektojn",
+    "Ĉar alie neniu lernus ĝin en lernejoj",
+    "Ĉar la registaroj postulas tion",
+    "Ĉar alie ĝi ne havus vortaron"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "fundamento",
+   "akademio",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-fundamento-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: La Fundamento kaj la Akademio",
+  "series_parent": "kulturo-fundamento"
+ },
+ {
+  "slug": "kulturo-fundamento-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kio okazis en 1948?",
+   "options": [
+    "Aperis la Fundamento de Esperanto",
+    "Zamenhof fondis la Lingvan Komitaton",
+    "La Akademio publikigis la Unuan Libron",
+    "La Lingva Komitato kaj ĝia Akademio kuniĝis en la Akademion de Esperanto"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "fundamento",
+   "akademio",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-fundamento-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: La Fundamento kaj la Akademio",
+  "series_parent": "kulturo-fundamento"
+ },
+ {
+  "slug": "kulturo-fundamento-ekz-05",
+  "type": "fillin",
+  "rating": 1660,
+  "content": {
+   "question": "Oni rajtas ___ la lingvon per novaj vortoj. (riĉ-)",
+   "answer": "riĉigi",
+   "hint": "riĉ- + -ig-; i-formo"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "fundamento",
+   "akademio",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-fundamento-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: La Fundamento kaj la Akademio",
+  "series_parent": "kulturo-fundamento"
+ },
+ {
+  "slug": "kulturo-fundamento-ekz-06",
+  "type": "fillin",
+  "rating": 1680,
+  "content": {
+   "question": "La Fundamento estas ___: neniu rajtas ŝanĝi ĝin. (tuŝ-)",
+   "answer": "netuŝebla",
+   "hint": "ne- + tuŝ- + -ebl-; a-vorto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "fundamento",
+   "akademio",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-fundamento-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: La Fundamento kaj la Akademio",
+  "series_parent": "kulturo-fundamento"
+ },
+ {
+  "slug": "kulturo-fundamento-ekz-07",
+  "type": "fillin",
+  "rating": 1700,
+  "content": {
+   "question": "Ĉiun trian jaron oni elektas ___ de la membroj de la Akademio.",
+   "answer": "trionon",
+   "hint": "tri- + -on-; objekto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "fundamento",
+   "akademio",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-fundamento-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: La Fundamento kaj la Akademio",
+  "series_parent": "kulturo-fundamento"
+ },
+ {
+  "slug": "kulturo-fundamento-ekz-08",
+  "type": "fillin",
+  "rating": 1720,
+  "content": {
+   "question": "Novajn vortojn oni rekomendu, sed ne ___. (trud-)",
+   "answer": "altrudu",
+   "hint": "al- + trud-; u-modo"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "fundamento",
+   "akademio",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-fundamento-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: La Fundamento kaj la Akademio",
+  "series_parent": "kulturo-fundamento"
+ },
+ {
+  "slug": "kulturo-fundamento-ekz-09",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kio estas la tasko de la Akademio laŭ la teksto?",
+   "options": [
+    "Inventi la plej multajn novajn vortojn de la lingvo",
+    "Observi la efektivan uzadon kaj gardi, ke la evoluo restu konforma al la Fundamento",
+    "Verki novan Fundamenton ĉiujn naŭ jarojn",
+    "Organizi la Universalajn Kongresojn"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "fundamento",
+   "akademio",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-fundamento-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: La Fundamento kaj la Akademio",
+  "series_parent": "kulturo-fundamento"
+ },
+ {
+  "slug": "kulturo-uea-tejo",
+  "type": "reading",
+  "rating": 1700,
+  "content": {
+   "title": "UEA kaj TEJO",
+   "text": "En 1908 la svisa ĵurnalisto Hector Hodler kaj liaj kunlaborantoj fondis en Ĝenevo la Universalan Esperanto-Asocion, mallonge UEA. Hodler jam de 1907 eldonis la revuon Esperanto, kiun Paul Berthelot fondis en 1905. En 1908 ĝi fariĝis la oficiala organo de la nova asocio, kaj ĝi aperas ĝis hodiaŭ.\n\nLa forto de UEA estis ĝia reto de delegitoj. En multaj urboj loka esperantisto fariĝis delegito: li kolektis la kotizojn de la membroj, sendis ilin al la centro kaj reprezentis la lokajn membrojn. Ĉefdelegito faris la samon por tuta lando. Tiel eĉ malgranda grupo en malproksima urbo havis rektan ligon kun la mondo.\n\nUnue la sidejo de UEA estis en Ĝenevo. Post kelkaj jaroj en Anglio ĝi translokiĝis en la 1950-aj jaroj al Roterdamo, en Nederlando, kie ĝi troviĝas ankoraŭ hodiaŭ. UEA organizas la Universalajn Kongresojn kaj havas oficialajn rilatojn kun la Unuiĝintaj Nacioj. Ĉirkaŭ 2015 ĝi havis 5501 individuajn membrojn en 121 landoj.\n\nLa junuloj havas propran organizon: TEJO, la Tutmonda Esperantista Junulara Organizo. Ĝi estis fondita la 14-an de aŭgusto 1938 en Groet, en Nederlando, kaj en 1956 ĝi fariĝis la junulara sekcio de UEA. Ĉiujare TEJO organizas la Internacian Junularan Kongreson (IJK): semajnon da koncertoj, prelegoj kaj ekskursoj, ĉiufoje en alia loko. Ĝi eldonas ankaŭ la revuon Kontakto kaj la gastigan reton Pasporta Servo."
+  },
+  "tags": [
+   "legado",
+   "kulturo",
+   "historio",
+   "movado",
+   "uea",
+   "tejo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-kaj-historio",
+  "series_order": 4,
+  "series_label": "Kulturo kaj historio de Esperanto (B1–C1)"
+ },
+ {
+  "slug": "kulturo-uea-tejo-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1680,
+  "content": {
+   "question": "Kiu fondis UEA-n kune kun aliaj, kaj kie?",
+   "options": [
+    "Hector Hodler, en Ĝenevo",
+    "Zamenhof, en Varsovio",
+    "Paul Berthelot, en Parizo",
+    "Alfred Michaux, en Bulonjo-ĉe-Maro"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "uea",
+   "tejo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-uea-tejo-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: UEA kaj TEJO",
+  "series_parent": "kulturo-uea-tejo"
+ },
+ {
+  "slug": "kulturo-uea-tejo-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1700,
+  "content": {
+   "question": "Kion faris delegito de UEA laŭ la teksto?",
+   "options": [
+    "Li tradukis la revuon Esperanto en sian lingvon",
+    "Li kolektis la kotizojn de la lokaj membroj, sendis ilin al la centro kaj reprezentis la membrojn",
+    "Li elektis la membrojn de la Akademio",
+    "Li gvidis la Universalan Kongreson en sia lando"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "uea",
+   "tejo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-uea-tejo-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: UEA kaj TEJO",
+  "series_parent": "kulturo-uea-tejo"
+ },
+ {
+  "slug": "kulturo-uea-tejo-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1720,
+  "content": {
+   "question": "Kie troviĝas la sidejo de UEA hodiaŭ?",
+   "options": [
+    "En Ĝenevo",
+    "En Roterdamo",
+    "En Londono",
+    "En Groet"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "uea",
+   "tejo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-uea-tejo-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: UEA kaj TEJO",
+  "series_parent": "kulturo-uea-tejo"
+ },
+ {
+  "slug": "kulturo-uea-tejo-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kio estas TEJO?",
+   "options": [
+    "La revuo de UEA",
+    "La kongreso de la junuloj",
+    "La lingva instanco de Esperanto",
+    "La junulara organizo de la movado, ekde 1956 la junulara sekcio de UEA"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "uea",
+   "tejo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-uea-tejo-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: UEA kaj TEJO",
+  "series_parent": "kulturo-uea-tejo"
+ },
+ {
+  "slug": "kulturo-uea-tejo-ekz-05",
+  "type": "fillin",
+  "rating": 1660,
+  "content": {
+   "question": "Ĉefdelegito faris la samon por tuta ___.",
+   "answer": "lando",
+   "hint": "vorto el la teksto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "uea",
+   "tejo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-uea-tejo-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: UEA kaj TEJO",
+  "series_parent": "kulturo-uea-tejo"
+ },
+ {
+  "slug": "kulturo-uea-tejo-ekz-06",
+  "type": "fillin",
+  "rating": 1680,
+  "content": {
+   "question": "En 1956 TEJO fariĝis la junulara ___ de UEA.",
+   "answer": "sekcio",
+   "hint": "vorto el la teksto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "uea",
+   "tejo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-uea-tejo-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: UEA kaj TEJO",
+  "series_parent": "kulturo-uea-tejo"
+ },
+ {
+  "slug": "kulturo-uea-tejo-ekz-07",
+  "type": "fillin",
+  "rating": 1700,
+  "content": {
+   "question": "La sidejo de UEA ___ en la 1950-aj jaroj al Roterdamo. (lok-)",
+   "answer": "translokiĝis",
+   "hint": "trans- + lok- + -iĝ-; pasinteco"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "uea",
+   "tejo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-uea-tejo-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: UEA kaj TEJO",
+  "series_parent": "kulturo-uea-tejo"
+ },
+ {
+  "slug": "kulturo-uea-tejo-ekz-08",
+  "type": "fillin",
+  "rating": 1720,
+  "content": {
+   "question": "Li kolektis la ___ de la membroj kaj sendis ilin al la centro.",
+   "answer": "kotizojn",
+   "hint": "kotiz-; objekto, pluralo"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "uea",
+   "tejo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-uea-tejo-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: UEA kaj TEJO",
+  "series_parent": "kulturo-uea-tejo"
+ },
+ {
+  "slug": "kulturo-uea-tejo-ekz-09",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kion signifas la mallongigo IJK?",
+   "options": [
+    "Internacia Juna Komitato",
+    "Internacia Junulara Kongreso",
+    "Instituto por Junulara Kulturo",
+    "Internacia Junulara Kontakto"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "uea",
+   "tejo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-uea-tejo-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: UEA kaj TEJO",
+  "series_parent": "kulturo-uea-tejo"
+ },
+ {
+  "slug": "kulturo-persekutoj",
+  "type": "reading",
+  "rating": 1900,
+  "content": {
+   "title": "La danĝera lingvo: Esperanto sub Hitler kaj Stalin",
+   "text": "Lingvo, kiu celas transponti la limojn inter la popoloj, ne povis plaĉi al reĝimoj, kiuj nutris sin per suspekto kaj malamo. En la 1930-aj jaroj du el la plej potencaj diktatoroj de la jarcento, Hitler kaj Stalin, traktis Esperanton kiel danĝeron.\n\nJam en Mein Kampf Hitler nomis Esperanton lingvo, kiun povus uzi supozata tutmonda juda konspiro; ne hazarde, ĉar ĝia aŭtoro estis judo. Post la nazia ekregado oni unue subpremis la laboristajn Esperanto-asociojn: inter marto kaj decembro 1933 la polico konfiskis ilian havaĵon. La 17-an de majo 1935 la ministro Bernhard Rust malpermesis instrui Esperanton en la germanaj lernejoj. En junio 1936, post ordono de la polico, ĉesis ekzisti la lastaj Esperanto-asocioj en Germanio.\n\nLa plej kruela sorto trafis la familion de Zamenhof. Lia filo Adam, okulkuracisto kiel la patro, estis arestita en oktobro 1939 kaj murdita en januaro 1940 en Palmiry, apud Varsovio. Ambaŭ filinoj, Zofia kaj Lidia, pereis en la ekstermejo Treblinka. Lidia, bahaanino, antaŭe instruis Esperanton en multaj landoj.\n\nEn Sovetunio la ŝanĝo venis subite. Dum la 1920-aj jaroj la Sovetrespublikara Esperantista Unio (SEU) povis labori libere. Sed en 1937, dum la Granda Purigo, Stalin tute renversis la politikon. Ernest Drezen, kiu gvidis la union kiel ĝenerala sekretario ekde ĝia fondiĝo en 1921, estis arestita la 17-an de aprilo 1937 kaj pafmortigita la 27-an de oktobro de la sama jaro. La plej multaj gvidantoj de SEU estis mortigitaj aŭ enprizonigitaj, kaj la unio malaperis. Ĝis la fino de la stalina epoko estis danĝere uzi Esperanton en Sovetunio; nur en 1957 la ŝtato rehabilitis Drezen.\n\nLa historiisto Ulrich Lins priskribis tiun periodon en sia libro La danĝera lingvo. La titolo resumas la paradokson: lingvo sen armeo kaj sen ŝtato timigis du totalismajn reĝimojn, ĝuste ĉar ĝi ebligis al ordinaraj homoj paroli trans la limoj."
+  },
+  "tags": [
+   "legado",
+   "kulturo",
+   "historio",
+   "persekutoj",
+   "dudeka-jarcento"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-kaj-historio",
+  "series_order": 5,
+  "series_label": "Kulturo kaj historio de Esperanto (B1–C1)"
+ },
+ {
+  "slug": "kulturo-persekutoj-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1880,
+  "content": {
+   "question": "Kiujn Esperanto-asociojn la nazioj subpremis unue, en 1933?",
+   "options": [
+    "La katolikajn",
+    "La studentajn",
+    "La Germanan Esperanto-Asocion",
+    "La laboristajn"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "persekutoj",
+   "dudeka-jarcento",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-persekutoj-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Esperanto sub Hitler kaj Stalin",
+  "series_parent": "kulturo-persekutoj"
+ },
+ {
+  "slug": "kulturo-persekutoj-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1900,
+  "content": {
+   "question": "Kion malpermesis la ministro Bernhard Rust en majo 1935?",
+   "options": [
+    "Ĉian uzon de Esperanto, ankaŭ private",
+    "Instrui Esperanton en la germanaj lernejoj",
+    "Vojaĝi al la Universalaj Kongresoj",
+    "Presi librojn en Esperanto"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "persekutoj",
+   "dudeka-jarcento",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-persekutoj-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Esperanto sub Hitler kaj Stalin",
+  "series_parent": "kulturo-persekutoj"
+ },
+ {
+  "slug": "kulturo-persekutoj-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1920,
+  "content": {
+   "question": "Kio okazis al Ernest Drezen?",
+   "options": [
+    "Li estis arestita kaj pafmortigita en 1937, kaj rehabilitita en 1957",
+    "Li fuĝis eksterlanden en 1937",
+    "Li fariĝis prezidanto de UEA",
+    "Li estis liberigita post la morto de Stalin kaj gvidis SEU denove"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "persekutoj",
+   "dudeka-jarcento",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-persekutoj-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Esperanto sub Hitler kaj Stalin",
+  "series_parent": "kulturo-persekutoj"
+ },
+ {
+  "slug": "kulturo-persekutoj-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1940,
+  "content": {
+   "question": "Kian paradokson esprimas la titolo „La danĝera lingvo“ laŭ la teksto?",
+   "options": [
+    "Ke Esperanto estis uzata de spionoj",
+    "Ke la lingvo estas malfacile lernebla",
+    "Ke la esperantistoj mem estis perfortaj",
+    "Ke lingvo sen armeo kaj sen ŝtato timigis du potencajn reĝimojn"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "persekutoj",
+   "dudeka-jarcento",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-persekutoj-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Esperanto sub Hitler kaj Stalin",
+  "series_parent": "kulturo-persekutoj"
+ },
+ {
+  "slug": "kulturo-persekutoj-ekz-05",
+  "type": "fillin",
+  "rating": 1860,
+  "content": {
+   "question": "Post la nazia ___ en 1933 oni unue subpremis la laboristajn asociojn.",
+   "answer": "ekregado",
+   "hint": "vorto el la teksto: la komenco de ilia regado"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "persekutoj",
+   "dudeka-jarcento",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-persekutoj-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Esperanto sub Hitler kaj Stalin",
+  "series_parent": "kulturo-persekutoj"
+ },
+ {
+  "slug": "kulturo-persekutoj-ekz-06",
+  "type": "fillin",
+  "rating": 1880,
+  "content": {
+   "question": "En junio 1936 ĉesis ___ la lastaj Esperanto-asocioj en Germanio.",
+   "answer": "ekzisti",
+   "hint": "vorto el la teksto; i-formo"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "persekutoj",
+   "dudeka-jarcento",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-persekutoj-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Esperanto sub Hitler kaj Stalin",
+  "series_parent": "kulturo-persekutoj"
+ },
+ {
+  "slug": "kulturo-persekutoj-ekz-07",
+  "type": "fillin",
+  "rating": 1900,
+  "content": {
+   "question": "Nur en 1957 la ŝtato ___ Drezen: ĝi oficiale deklaris lin senkulpa. (rehabilit-)",
+   "answer": "rehabilitis",
+   "hint": "pasinteco"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "persekutoj",
+   "dudeka-jarcento",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-persekutoj-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Esperanto sub Hitler kaj Stalin",
+  "series_parent": "kulturo-persekutoj"
+ },
+ {
+  "slug": "kulturo-persekutoj-ekz-08",
+  "type": "fillin",
+  "rating": 1920,
+  "content": {
+   "question": "Ambaŭ filinoj de Zamenhof pereis en la ___ Treblinka.",
+   "answer": "ekstermejo",
+   "hint": "vorto el la teksto: loko, kie oni amase mortigis homojn"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "persekutoj",
+   "dudeka-jarcento",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-persekutoj-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Esperanto sub Hitler kaj Stalin",
+  "series_parent": "kulturo-persekutoj"
+ },
+ {
+  "slug": "kulturo-persekutoj-ekz-09",
+  "type": "multiplechoice",
+  "rating": 1940,
+  "content": {
+   "question": "Kiu frazo plej bone resumas la sovetian parton de la teksto?",
+   "options": [
+    "Post jaroj de libera laboro, la Granda Purigo de 1937 detruis la sovetian Esperanto-movadon",
+    "Stalin ĉiam subtenis Esperanton",
+    "Sovetunio malpermesis Esperanton jam en 1921",
+    "La sovetiaj esperantistoj estis persekutataj nur post 1957"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "persekutoj",
+   "dudeka-jarcento",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-persekutoj-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: Esperanto sub Hitler kaj Stalin",
+  "series_parent": "kulturo-persekutoj"
+ },
+ {
+  "slug": "kulturo-unesko",
+  "type": "reading",
+  "rating": 1900,
+  "content": {
+   "title": "Unesko kaj Esperanto: 1954 kaj 1985",
+   "text": "La 10-an de decembro 1954 la Ĝenerala Konferenco de Unesko, kunveninta por sia oka sesio en Montevideo, akceptis rezolucion pri Esperanto. La rezolucio notas la rezultojn, kiujn Esperanto atingis en la internaciaj intelektaj interŝanĝoj kaj en la proksimigo de la popoloj, kaj konstatas, ke tiuj rezultoj kongruas kun la celoj kaj idealoj de Unesko. Ĝi mencias, ke pluraj membroŝtatoj pretas instrui la lingvon, kaj rajtigas la Ĝeneralan Direktoron sekvi la evoluon de Esperanto en edukado, scienco kaj kulturo kaj kunlabori kun UEA pri aferoj, kiuj koncernas ambaŭ organizojn.\n\nLa rezolucio ne venis per si mem. Ĝi estis la rezulto de longa kampanjo, kies motoro estis la jura profesoro Ivo Lapenna, poste prezidanto de UEA de 1964 ĝis 1974. La konferenco havis antaŭ si ankaŭ raporton de la Ĝenerala Direktoro pri internacia peticio favore al Esperanto.\n\nGravas legi atente, kion la teksto diras kaj kion ne. Ĝi ne faris Esperanton oficiala lingvo de Unesko, kaj ĝi ne devigis la ŝtatojn instrui ĝin. Ĝi estis agnosko: la ĉefa kultura organizo de Unuiĝintaj Nacioj konstatis, ke la lingvo servas al la samaj celoj kiel ĝi mem. Por movado, kiu malpli ol dudek jarojn pli frue estis persekutata en pluraj landoj, tio ne estis malgrava.\n\nPli ol tridek jarojn poste, la 8-an de novembro 1985 en Sofio, Unesko denove okupiĝis pri Esperanto, ĉi-foje okaze de ĝia centjariĝo. La dua rezolucio gratulas la movadon, petas la Ĝeneralan Direktoron plu atente sekvi la evoluon de la lingvo, invitas la membroŝtatojn marki la jubileon per taŭgaj aranĝoj kaj rekomendas, ke ankaŭ neregistaraj organizoj partoprenu en la festado."
+  },
+  "tags": [
+   "legado",
+   "kulturo",
+   "historio",
+   "unesko",
+   "dudeka-jarcento"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-kaj-historio",
+  "series_order": 6,
+  "series_label": "Kulturo kaj historio de Esperanto (B1–C1)"
+ },
+ {
+  "slug": "kulturo-unesko-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1880,
+  "content": {
+   "question": "Kie Unesko akceptis sian unuan rezolucion pri Esperanto?",
+   "options": [
+    "En Sofio",
+    "En Parizo",
+    "En Montevideo",
+    "En Novjorko"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "unesko",
+   "dudeka-jarcento",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-unesko-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Unesko kaj Esperanto",
+  "series_parent": "kulturo-unesko"
+ },
+ {
+  "slug": "kulturo-unesko-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1900,
+  "content": {
+   "question": "Kion la rezolucio de 1954 NE faris?",
+   "options": [
+    "Ĝi ne notis la rezultojn de Esperanto en la intelektaj interŝanĝoj",
+    "Ĝi ne rajtigis la Ĝeneralan Direktoron kunlabori kun UEA",
+    "Ĝi ne faris Esperanton oficiala lingvo de Unesko",
+    "Ĝi ne konstatis kongruon kun la celoj de Unesko"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "unesko",
+   "dudeka-jarcento",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-unesko-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Unesko kaj Esperanto",
+  "series_parent": "kulturo-unesko"
+ },
+ {
+  "slug": "kulturo-unesko-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1920,
+  "content": {
+   "question": "Kiu estis la motoro de la kampanjo, kiu kondukis al la rezolucio de 1954?",
+   "options": [
+    "Ivo Lapenna",
+    "Hector Hodler",
+    "Ernest Drezen",
+    "Alfred Michaux"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "unesko",
+   "dudeka-jarcento",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-unesko-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Unesko kaj Esperanto",
+  "series_parent": "kulturo-unesko"
+ },
+ {
+  "slug": "kulturo-unesko-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1940,
+  "content": {
+   "question": "Kial Unesko okupiĝis pri Esperanto en 1985?",
+   "options": [
+    "Okaze de la centjariĝo de la lingvo",
+    "Ĉar Esperanto fariĝis oficiala lingvo de Bulgario",
+    "Ĉar UEA translokiĝis al Sofio",
+    "Por nuligi la rezolucion de 1954"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "unesko",
+   "dudeka-jarcento",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-unesko-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Unesko kaj Esperanto",
+  "series_parent": "kulturo-unesko"
+ },
+ {
+  "slug": "kulturo-unesko-ekz-05",
+  "type": "fillin",
+  "rating": 1860,
+  "content": {
+   "question": "La rezultoj de Esperanto ___ kun la celoj kaj idealoj de Unesko.",
+   "answer": "kongruas",
+   "hint": "vorto el la teksto; nuno"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "unesko",
+   "dudeka-jarcento",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-unesko-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Unesko kaj Esperanto",
+  "series_parent": "kulturo-unesko"
+ },
+ {
+  "slug": "kulturo-unesko-ekz-06",
+  "type": "fillin",
+  "rating": 1880,
+  "content": {
+   "question": "La rezolucio ___ la Ĝeneralan Direktoron kunlabori kun UEA: ĝi donis al li la rajton. (rajt-)",
+   "answer": "rajtigis",
+   "hint": "rajt- + -ig-; pasinteco"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "unesko",
+   "dudeka-jarcento",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-unesko-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Unesko kaj Esperanto",
+  "series_parent": "kulturo-unesko"
+ },
+ {
+  "slug": "kulturo-unesko-ekz-07",
+  "type": "fillin",
+  "rating": 1900,
+  "content": {
+   "question": "La rezolucio de 1954 ne estis devigo, sed ___: konstato de la valoro de la lingvo.",
+   "answer": "agnosko",
+   "hint": "vorto el la teksto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "unesko",
+   "dudeka-jarcento",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-unesko-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Unesko kaj Esperanto",
+  "series_parent": "kulturo-unesko"
+ },
+ {
+  "slug": "kulturo-unesko-ekz-08",
+  "type": "fillin",
+  "rating": 1920,
+  "content": {
+   "question": "La rezolucio de 1954 estis la rezulto de longa ___, kiun gvidis Ivo Lapenna.",
+   "answer": "kampanjo",
+   "hint": "vorto el la teksto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "unesko",
+   "dudeka-jarcento",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-unesko-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Unesko kaj Esperanto",
+  "series_parent": "kulturo-unesko"
+ },
+ {
+  "slug": "kulturo-unesko-ekz-09",
+  "type": "multiplechoice",
+  "rating": 1940,
+  "content": {
+   "question": "Kion la rezolucio de 1985 rekomendas al la neregistaraj organizoj?",
+   "options": [
+    "Uzi Esperanton kiel sian solan laborlingvon",
+    "Subskribi peticion por Esperanto",
+    "Partopreni en la festado de la centjariĝo",
+    "Instrui Esperanton al ĉiuj siaj membroj"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "unesko",
+   "dudeka-jarcento",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-unesko-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: Unesko kaj Esperanto",
+  "series_parent": "kulturo-unesko"
+ },
+ {
+  "slug": "kulturo-literaturo",
+  "type": "reading",
+  "rating": 1900,
+  "content": {
+   "title": "Originala literaturo",
+   "text": "Jam de la komenco Esperanto havis tradukojn; Zamenhof mem tradukis, ekzemple, Hamleton. Sed lingvo vere vivas nur, kiam oni ankaŭ verkas en ĝi originale. Inter la du mondmilitoj aperis generacio de verkistoj, kiuj pruvis, ke Esperanto taŭgas por arto de alta nivelo.\n\nCentro de tiu evoluo estis Budapeŝto, kie aperis la revuo Literatura Mondo. Ĉirkaŭ ĝi kolektiĝis en la 1920-aj kaj 1930-aj jaroj grupo de verkistoj, kiun oni poste nomis la Budapeŝta skolo. La revuon gvidis Kálmán Kalocsay (1891–1976), laŭ profesio kuracisto. Lian poemaron Streĉita kordo (1931) multaj ankoraŭ hodiaŭ rigardas kiel unu el la plej bonaj en la lingvo. Kune kun Gaston Waringhien li verkis Parnasan gvidlibron (1932), verkon pri poetiko, kaj li tradukis interalie la Inferon de Dante kaj La tragedion de l' homo de Imre Madách.\n\nLia samaĝulo Julio Baghy (1891–1967) estis aktoro. Dum la Unua Mondmilito li pasigis ses jarojn kiel militkaptito en Siberio, kie li instruis Esperanton al aliaj kaptitoj. El tiu sperto naskiĝis liaj romanoj Viktimoj (1925) kaj Sur sanga tero (1933). Lia devizo estis „Homeco estas plej alta idealismo“.\n\nEn Parizo Raymond Schwartz (1894–1973), kiu laboris en granda banko, montris, ke Esperanto scipovas ankaŭ ridigi. En 1920 li fondis en Montmartre la kabaredon La Verda Kato, kaj li verkis humurajn tekstojn plenajn de vortludoj. Lia ĉefverko tamen estas serioza: la parte aŭtobiografia romano Kiel akvo de l' rivero (1963).\n\nPost la Dua Mondmilito elstaris William Auld (1924–2006), naskita en Anglio kaj loĝinta en Skotlando. Lia longa poemo La infana raso (1956) meditas pri la loko de la homaro en la tempo kaj en la kosmo. Auld prezidis la Akademion de Esperanto de 1979 ĝis 1983, kaj en 1999, 2004 kaj 2006 li estis proponita por la Nobel-premio pri literaturo: la unua homo proponita pro verkoj en Esperanto."
+  },
+  "tags": [
+   "legado",
+   "kulturo",
+   "historio",
+   "literaturo"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-kaj-historio",
+  "series_order": 7,
+  "series_label": "Kulturo kaj historio de Esperanto (B1–C1)"
+ },
+ {
+  "slug": "kulturo-literaturo-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1880,
+  "content": {
+   "question": "Kie aperis la revuo Literatura Mondo?",
+   "options": [
+    "En Parizo",
+    "En Budapeŝto",
+    "En Varsovio",
+    "En Glasgovo"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "literaturo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-literaturo-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Originala literaturo",
+  "series_parent": "kulturo-literaturo"
+ },
+ {
+  "slug": "kulturo-literaturo-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1900,
+  "content": {
+   "question": "Pri kio rakontas la romanoj Viktimoj kaj Sur sanga tero?",
+   "options": [
+    "Pri la vivo en Montmartre",
+    "Pri la militkaptiteco en Siberio",
+    "Pri la loko de la homaro en la kosmo",
+    "Pri la unua kongreso en Bulonjo"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "literaturo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-literaturo-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Originala literaturo",
+  "series_parent": "kulturo-literaturo"
+ },
+ {
+  "slug": "kulturo-literaturo-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1920,
+  "content": {
+   "question": "Kiu fondis la kabaredon La Verda Kato?",
+   "options": [
+    "Julio Baghy",
+    "Kálmán Kalocsay",
+    "Raymond Schwartz",
+    "William Auld"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "literaturo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-literaturo-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Originala literaturo",
+  "series_parent": "kulturo-literaturo"
+ },
+ {
+  "slug": "kulturo-literaturo-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1940,
+  "content": {
+   "question": "Kiu verkis La infanan rason?",
+   "options": [
+    "William Auld",
+    "Kálmán Kalocsay",
+    "Julio Baghy",
+    "Raymond Schwartz"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "literaturo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-literaturo-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Originala literaturo",
+  "series_parent": "kulturo-literaturo"
+ },
+ {
+  "slug": "kulturo-literaturo-ekz-05",
+  "type": "multiplechoice",
+  "rating": 1860,
+  "content": {
+   "question": "Per kio William Auld estis la unua inter la esperantistaj verkistoj?",
+   "options": [
+    "Li estis la unua, kiu verkis romanon en Esperanto",
+    "Li fondis la unuan Esperanto-revuon",
+    "Li estis la unua proponita por la Nobel-premio pri literaturo pro verkoj en Esperanto",
+    "Li tradukis la unuan dramon en Esperanton"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "literaturo",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-literaturo-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Originala literaturo",
+  "series_parent": "kulturo-literaturo"
+ },
+ {
+  "slug": "kulturo-literaturo-ekz-06",
+  "type": "fillin",
+  "rating": 1880,
+  "content": {
+   "question": "Ĉirkaŭ la revuo kolektiĝis grupo de verkistoj, kiun oni poste nomis la Budapeŝta ___.",
+   "answer": "skolo",
+   "hint": "vorto el la teksto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "literaturo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-literaturo-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Originala literaturo",
+  "series_parent": "kulturo-literaturo"
+ },
+ {
+  "slug": "kulturo-literaturo-ekz-07",
+  "type": "fillin",
+  "rating": 1900,
+  "content": {
+   "question": "Baghy pasigis ses jarojn kiel ___ en Siberio.",
+   "answer": "militkaptito",
+   "hint": "vorto el la teksto: soldato, kiun la malamiko kaptis kaj tenas"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "literaturo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-literaturo-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Originala literaturo",
+  "series_parent": "kulturo-literaturo"
+ },
+ {
+  "slug": "kulturo-literaturo-ekz-08",
+  "type": "fillin",
+  "rating": 1920,
+  "content": {
+   "question": "Schwartz montris, ke Esperanto scipovas ankaŭ ___: liaj tekstoj amuzas la legantojn. (rid-)",
+   "answer": "ridigi",
+   "hint": "rid- + -ig-; i-formo"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "literaturo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-literaturo-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Originala literaturo",
+  "series_parent": "kulturo-literaturo"
+ },
+ {
+  "slug": "kulturo-literaturo-ekz-09",
+  "type": "fillin",
+  "rating": 1940,
+  "content": {
+   "question": "La romano Kiel akvo de l' rivero estas parte ___: la aŭtoro rakontas pri sia propra vivo.",
+   "answer": "aŭtobiografia",
+   "hint": "vorto el la teksto; a-vorto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "literaturo",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-literaturo-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: Originala literaturo",
+  "series_parent": "kulturo-literaturo"
+ },
+ {
+  "slug": "kulturo-muziko-vojagxoj",
+  "type": "reading",
+  "rating": 1500,
+  "content": {
+   "title": "Muziko kaj vojaĝoj",
+   "text": "Esperanto ne estas nur lingvo de libroj kaj kongresoj. Ĝi havas ankaŭ sian muzikon. En 1990 Floréal Martorell fondis Vinilkosmon en Donneville, apud Tuluzo, en suda Francio. Vinilkosmo estas eldonejo kaj vendejo de Esperanto-muziko: ĝi eldonas proprajn albumojn kaj vendas ankaŭ albumojn de aliaj eldonejoj. Ekde 2009 oni povas aĉeti ĝiajn albumojn ankaŭ rete, kiel elŝuteblajn dosierojn.\n\nKaj kiu volas vojaĝi, tiu povas uzi Pasportan Servon. Ĝi estas listo de esperantistoj, kiuj senpage gastigas aliajn esperantistojn en sia hejmo. La ideo naskiĝis en 1966 en Argentino, kaj la servo mem komencis funkcii en 1974. Hodiaŭ ĝin eldonas TEJO, la junulara organizo de la movado, kaj ekde 2009 ĝi funkcias ankaŭ kiel retejo. En 2017 ĝi havis 974 gastigantojn en 81 landoj.\n\nLa principo estas simpla: la gasto ne pagas per mono, sed per konversacio. Oni renkontas homojn, ne nur vidindaĵojn, kaj la lingvo, kiun oni lernis el libroj, subite fariĝas viva."
+  },
+  "tags": [
+   "legado",
+   "kulturo",
+   "historio",
+   "muziko",
+   "vojaĝi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-kaj-historio",
+  "series_order": 8,
+  "series_label": "Kulturo kaj historio de Esperanto (B1–C1)"
+ },
+ {
+  "slug": "kulturo-muziko-vojagxoj-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1480,
+  "content": {
+   "question": "Kio estas Vinilkosmo?",
+   "options": [
+    "Radiostacio en Tuluzo",
+    "Muzika festivalo en Argentino",
+    "Eldonejo kaj vendejo de Esperanto-muziko",
+    "Gastiga reto por vojaĝantoj"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "muziko",
+   "vojaĝi",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-muziko-vojagxoj-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Muziko kaj vojaĝoj",
+  "series_parent": "kulturo-muziko-vojagxoj"
+ },
+ {
+  "slug": "kulturo-muziko-vojagxoj-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1500,
+  "content": {
+   "question": "Kiom kostas tranokti ĉe gastiganto de Pasporta Servo?",
+   "options": [
+    "Nenion: oni gastigas senpage",
+    "Dek eŭrojn por nokto",
+    "Tiom, kiom en hotelo",
+    "Oni pagas al TEJO, ne al la gastiganto"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "muziko",
+   "vojaĝi",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-muziko-vojagxoj-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Muziko kaj vojaĝoj",
+  "series_parent": "kulturo-muziko-vojagxoj"
+ },
+ {
+  "slug": "kulturo-muziko-vojagxoj-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kie naskiĝis la ideo de Pasporta Servo?",
+   "options": [
+    "En Argentino",
+    "En Francio",
+    "En Nederlando",
+    "En Brazilo"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "muziko",
+   "vojaĝi",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-muziko-vojagxoj-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Muziko kaj vojaĝoj",
+  "series_parent": "kulturo-muziko-vojagxoj"
+ },
+ {
+  "slug": "kulturo-muziko-vojagxoj-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1540,
+  "content": {
+   "question": "Kiu eldonas Pasportan Servon hodiaŭ?",
+   "options": [
+    "Vinilkosmo",
+    "La Akademio de Esperanto",
+    "TEJO",
+    "La franca registaro"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "muziko",
+   "vojaĝi",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-muziko-vojagxoj-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Muziko kaj vojaĝoj",
+  "series_parent": "kulturo-muziko-vojagxoj"
+ },
+ {
+  "slug": "kulturo-muziko-vojagxoj-ekz-05",
+  "type": "fillin",
+  "rating": 1460,
+  "content": {
+   "question": "La gasto ne pagas per mono, sed per ___.",
+   "answer": "konversacio",
+   "hint": "vorto el la teksto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "muziko",
+   "vojaĝi",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-muziko-vojagxoj-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Muziko kaj vojaĝoj",
+  "series_parent": "kulturo-muziko-vojagxoj"
+ },
+ {
+  "slug": "kulturo-muziko-vojagxoj-ekz-06",
+  "type": "fillin",
+  "rating": 1480,
+  "content": {
+   "question": "Ekde 2009 oni povas aĉeti la albumojn kiel ___ dosierojn. (ŝut-)",
+   "answer": "elŝuteblajn",
+   "hint": "el- + ŝut- + -ebl-; a-vorto, pluralo kun -n"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "muziko",
+   "vojaĝi",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-muziko-vojagxoj-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Muziko kaj vojaĝoj",
+  "series_parent": "kulturo-muziko-vojagxoj"
+ },
+ {
+  "slug": "kulturo-muziko-vojagxoj-ekz-07",
+  "type": "fillin",
+  "rating": 1500,
+  "content": {
+   "question": "Esperantistoj, kiuj akceptas gastojn en sia hejmo, estas ___.",
+   "answer": "gastigantoj",
+   "hint": "gast- + -ig- + -ant-; pluralo"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "muziko",
+   "vojaĝi",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-muziko-vojagxoj-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Muziko kaj vojaĝoj",
+  "series_parent": "kulturo-muziko-vojagxoj"
+ },
+ {
+  "slug": "kulturo-muziko-vojagxoj-ekz-08",
+  "type": "fillin",
+  "rating": 1520,
+  "content": {
+   "question": "Oni renkontas homojn, ne nur ___ — belajn lokojn, kiujn indas vidi.",
+   "answer": "vidindaĵojn",
+   "hint": "vid- + -ind- + -aĵ-; objekto, pluralo"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "muziko",
+   "vojaĝi",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-muziko-vojagxoj-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Muziko kaj vojaĝoj",
+  "series_parent": "kulturo-muziko-vojagxoj"
+ },
+ {
+  "slug": "kulturo-komunumoj",
+  "type": "reading",
+  "rating": 1700,
+  "content": {
+   "title": "Du grandaj komunumoj: Brazilo kaj Ĉinio",
+   "text": "Esperanto ne havas propran landon, sed en kelkaj landoj ĝi havas apartan historion. Du ekzemploj, malproksimaj unu de la alia, estas Brazilo kaj Ĉinio.\n\nEn Brazilo la lingvo forte ligiĝis kun la spiritisma movado. La Brazila Spiritisma Federacio, fondita en 1884, malfermis senpagan kurson de Esperanto jam en 1912, kaj en 1936 ĝi starigis propran Esperanto-fakon. En 1946 ĝi eldonis en Esperanto La libron de la spiritoj de Allan Kardec, la bazan verkon de la spiritismo. Multaj brazilaj spiritistoj vidis en Esperanto rimedon por venki la lingvajn barojn inter la popoloj. Brazilo dufoje gastigis la Universalan Kongreson: en 1981 en la ĉefurbo Brazilio, kun 1749 partoprenantoj, kaj en 2002 en Fortalezo, kun 1484.\n\nEn Ĉinio Esperanto havas same longan tradicion. Ekde 1950 aperas la revuo El Popola Ĉinio. Ĝis 2000 ĝi estis ĉiumonata papera gazeto; hodiaŭ ĝi estas retejo kun artikoloj kaj filmetoj, kaj ĝia redakcio eldonas ankaŭ librojn en Esperanto. Pekino dufoje gastigis la Universalan Kongreson: en 1986, kun 2482 partoprenantoj, kaj en 2004, kun 2031.\n\nLa du ekzemploj montras, ke Esperanto ne disvastiĝas egale. Ĝi kreskas tie, kie ĝi trovas grundon: movadon, kiu kunportas ĝin, aŭ instituciojn, kiuj subtenas ĝin dum jardekoj."
+  },
+  "tags": [
+   "legado",
+   "kulturo",
+   "historio",
+   "movado",
+   "brazilo",
+   "ĉinio"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-kaj-historio",
+  "series_order": 9,
+  "series_label": "Kulturo kaj historio de Esperanto (B1–C1)"
+ },
+ {
+  "slug": "kulturo-komunumoj-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1680,
+  "content": {
+   "question": "Kun kiu movado Esperanto forte ligiĝis en Brazilo?",
+   "options": [
+    "Kun la laborista movado",
+    "Kun la skolta movado",
+    "Kun la spiritisma movado",
+    "Kun la ekologia movado"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "brazilo",
+   "ĉinio",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-komunumoj-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Brazilo kaj Ĉinio",
+  "series_parent": "kulturo-komunumoj"
+ },
+ {
+  "slug": "kulturo-komunumoj-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1700,
+  "content": {
+   "question": "Kion la Brazila Spiritisma Federacio eldonis en Esperanto en 1946?",
+   "options": [
+    "La Fundamenton de Esperanto",
+    "La libron de la spiritoj de Allan Kardec",
+    "Brazilan Esperanto-vortaron",
+    "La revuon El Popola Ĉinio"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "brazilo",
+   "ĉinio",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-komunumoj-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Brazilo kaj Ĉinio",
+  "series_parent": "kulturo-komunumoj"
+ },
+ {
+  "slug": "kulturo-komunumoj-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1720,
+  "content": {
+   "question": "Kio ŝanĝiĝis ĉe El Popola Ĉinio post 2000?",
+   "options": [
+    "Ĝi ne plu aperas kiel papera gazeto, sed kiel retejo",
+    "Ĝi ĉesis aperi tute",
+    "Ĝi komencis aperi ĉiusemajne",
+    "Ĝi translokiĝis al Brazilo"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "brazilo",
+   "ĉinio",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-komunumoj-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Brazilo kaj Ĉinio",
+  "series_parent": "kulturo-komunumoj"
+ },
+ {
+  "slug": "kulturo-komunumoj-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kiu kongreso en ĉi tiuj du landoj havis la plej multajn partoprenantojn?",
+   "options": [
+    "Brazilio 1981",
+    "Fortalezo 2002",
+    "Pekino 1986",
+    "Pekino 2004"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "brazilo",
+   "ĉinio",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-komunumoj-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Brazilo kaj Ĉinio",
+  "series_parent": "kulturo-komunumoj"
+ },
+ {
+  "slug": "kulturo-komunumoj-ekz-05",
+  "type": "fillin",
+  "rating": 1660,
+  "content": {
+   "question": "Multaj spiritistoj vidis en Esperanto rimedon por venki la lingvajn ___ inter la popoloj.",
+   "answer": "barojn",
+   "hint": "vorto el la teksto; objekto, pluralo"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "brazilo",
+   "ĉinio",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-komunumoj-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Brazilo kaj Ĉinio",
+  "series_parent": "kulturo-komunumoj"
+ },
+ {
+  "slug": "kulturo-komunumoj-ekz-06",
+  "type": "fillin",
+  "rating": 1680,
+  "content": {
+   "question": "Brazilo ___ gastigis la Universalan Kongreson: en 1981 kaj en 2002. (du-)",
+   "answer": "dufoje",
+   "hint": "du + foj- + -e"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "brazilo",
+   "ĉinio",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-komunumoj-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Brazilo kaj Ĉinio",
+  "series_parent": "kulturo-komunumoj"
+ },
+ {
+  "slug": "kulturo-komunumoj-ekz-07",
+  "type": "fillin",
+  "rating": 1700,
+  "content": {
+   "question": "Ĝis 2000 El Popola Ĉinio estis ___ papera gazeto: ĝi aperis unufoje en monato. (monat-)",
+   "answer": "ĉiumonata",
+   "hint": "ĉiu- + monat- + -a"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "brazilo",
+   "ĉinio",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-komunumoj-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Brazilo kaj Ĉinio",
+  "series_parent": "kulturo-komunumoj"
+ },
+ {
+  "slug": "kulturo-komunumoj-ekz-08",
+  "type": "fillin",
+  "rating": 1720,
+  "content": {
+   "question": "Esperanto kreskas tie, kie ĝi trovas ___: movadon aŭ instituciojn, kiuj subtenas ĝin.",
+   "answer": "grundon",
+   "hint": "vorto el la teksto; objekto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "brazilo",
+   "ĉinio",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-komunumoj-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Brazilo kaj Ĉinio",
+  "series_parent": "kulturo-komunumoj"
+ },
+ {
+  "slug": "kulturo-komunumoj-ekz-09",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kion la lasta alineo diras pri la disvastiĝo de Esperanto?",
+   "options": [
+    "Ke ĝi kreskas precipe tie, kie movado aŭ institucioj subtenas ĝin longtempe",
+    "Ke ĝi disvastiĝas egale en ĉiuj landoj",
+    "Ke ĝi kreskas nur en grandaj landoj",
+    "Ke ĝi bezonas oficialan statuson por kreski"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "movado",
+   "brazilo",
+   "ĉinio",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-komunumoj-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: Brazilo kaj Ĉinio",
+  "series_parent": "kulturo-komunumoj"
+ },
+ {
+  "slug": "kulturo-reto",
+  "type": "reading",
+  "rating": 1500,
+  "content": {
+   "title": "Esperanto en la reto",
+   "text": "Hodiaŭ multaj homoj eklernas Esperanton ne en kurso, sed ĉe sia komputilo aŭ per sia telefono. La interreto donis al la lingvo novan vivon.\n\nLa 11-an de majo 2001 komenciĝis la Vikipedio en Esperanto. Ĝin fondis la usonano Chuck Smith. En 2026 ĝi havas ĉirkaŭ 390 000 artikolojn, kaj ĝi estas la plej granda Vikipedio en planlingvo. Ĉiu povas legi kaj korekti ĝin, kaj por multaj lernantoj ĝi estas la unua loko, kie ili legas veran tekston en Esperanto.\n\nLa 21-an de decembro 2002 aperis la retejo lernu!. Ĝin kreis kaj prizorgas E@I, grupo de junaj esperantistoj. La retejo estas senpaga, kaj ĝi proponas kursojn, vortaron kaj forumon. En 2018 ĝi havis 320 000 registritajn uzantojn.\n\nFine de majo 2015 aperis kurso de Esperanto ankaŭ ĉe Duolingo, la populara aplikaĵo por lingvolernado; unue nur por anglalingvanoj. Ĝis decembro de la sama jaro ĝin provis pli ol 205 000 homoj. Poste aperis kursoj ankaŭ por parolantoj de aliaj lingvoj.\n\nĈu tio sufiĉas por vere ekparoli? Aplikaĵo povas instrui vortojn kaj gramatikon, sed paroli oni lernas parolante. Tial multaj retaj lernantoj poste serĉas homojn: en retaj babilejoj, en lokaj grupoj aŭ en renkontiĝoj."
+  },
+  "tags": [
+   "legado",
+   "kulturo",
+   "historio",
+   "interreto"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-kaj-historio",
+  "series_order": 10,
+  "series_label": "Kulturo kaj historio de Esperanto (B1–C1)"
+ },
+ {
+  "slug": "kulturo-reto-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1480,
+  "content": {
+   "question": "Kiam komenciĝis la Vikipedio en Esperanto?",
+   "options": [
+    "En 1987",
+    "En 2015",
+    "En 1995",
+    "En 2001"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "interreto",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-reto-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Esperanto en la reto",
+  "series_parent": "kulturo-reto"
+ },
+ {
+  "slug": "kulturo-reto-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1500,
+  "content": {
+   "question": "Kio estas speciala ĉe la Vikipedio en Esperanto?",
+   "options": [
+    "Ĝi estas la plej granda Vikipedio en planlingvo",
+    "Ĝi estas la plej granda Vikipedio entute",
+    "Nur membroj de UEA rajtas korekti ĝin",
+    "Ĝi estas la plej malnova Vikipedio"
+   ],
+   "correct_index": 0
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "interreto",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-reto-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Esperanto en la reto",
+  "series_parent": "kulturo-reto"
+ },
+ {
+  "slug": "kulturo-reto-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1520,
+  "content": {
+   "question": "Kiu kreis kaj prizorgas la retejon lernu!?",
+   "options": [
+    "Duolingo",
+    "E@I, grupo de junaj esperantistoj",
+    "La Akademio de Esperanto",
+    "Chuck Smith sola"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "interreto",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-reto-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Esperanto en la reto",
+  "series_parent": "kulturo-reto"
+ },
+ {
+  "slug": "kulturo-reto-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1540,
+  "content": {
+   "question": "Por kiuj estis la unua Esperanto-kurso ĉe Duolingo?",
+   "options": [
+    "Por hispanlingvanoj",
+    "Por infanoj",
+    "Por anglalingvanoj",
+    "Por instruistoj de Esperanto"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "interreto",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-reto-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Esperanto en la reto",
+  "series_parent": "kulturo-reto"
+ },
+ {
+  "slug": "kulturo-reto-ekz-05",
+  "type": "fillin",
+  "rating": 1460,
+  "content": {
+   "question": "La retejo lernu! estas ___: oni ne devas pagi por ĝi.",
+   "answer": "senpaga",
+   "hint": "vorto el la teksto; a-vorto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "interreto",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-reto-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Esperanto en la reto",
+  "series_parent": "kulturo-reto"
+ },
+ {
+  "slug": "kulturo-reto-ekz-06",
+  "type": "fillin",
+  "rating": 1480,
+  "content": {
+   "question": "La ___ de la Vikipedio en Esperanto estas la usonano Chuck Smith.",
+   "answer": "fondinto",
+   "hint": "fond- + -int- + -o: tiu, kiu fondis"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "interreto",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-reto-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Esperanto en la reto",
+  "series_parent": "kulturo-reto"
+ },
+ {
+  "slug": "kulturo-reto-ekz-07",
+  "type": "fillin",
+  "rating": 1500,
+  "content": {
+   "question": "Paroli oni lernas ___. (parol-)",
+   "answer": "parolante",
+   "hint": "aktiva participo, nuno; e-vorto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "interreto",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-reto-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Esperanto en la reto",
+  "series_parent": "kulturo-reto"
+ },
+ {
+  "slug": "kulturo-reto-ekz-08",
+  "type": "fillin",
+  "rating": 1520,
+  "content": {
+   "question": "En 2018 lernu! havis 320 000 ___ uzantojn. (registr-)",
+   "answer": "registritajn",
+   "hint": "pasiva participo, pasinteco; pluralo kun -n"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "interreto",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-reto-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Esperanto en la reto",
+  "series_parent": "kulturo-reto"
+ },
+ {
+  "slug": "kulturo-denaskuloj",
+  "type": "reading",
+  "rating": 1700,
+  "content": {
+   "title": "Denaskuloj",
+   "text": "Esperanto estas planlingvo, sed ĝi ne plu estas nur lingvo, kiun oni lernas kiel plenkreskulo. Ekzistas homoj, kiuj parolas ĝin de la naskiĝo: la denaskuloj, aŭ denaskaj esperantistoj.\n\nKiel tio okazas? En kelkaj familioj la gepatroj havas malsamajn denaskajn lingvojn, kaj Esperanto estas ilia sola komuna lingvo; ĝi do nature fariĝas la lingvo de la hejmo. En aliaj familioj ambaŭ gepatroj havas la saman denaskan lingvon, sed konscie elektas paroli ankaŭ Esperanton kun siaj infanoj. Preskaŭ ĉiam la infanoj kreskas plurlingvaj: ili lernas samtempe la lingvon de la lando, kie ili loĝas.\n\nKiom da denaskuloj ekzistas, neniu scias precize. En 1996 Renato Corsetti povis montri ĉirkaŭ 350 familiojn, kaj en 2004 oni taksis, ke estas ĉirkaŭ mil familioj kun eble du mil infanoj. Aliaj taksoj parolas pri proksimume mil denaskuloj. La nombro estas malgranda, sed por lingvistoj tiuj familioj estas tre interesaj: ili montras, kiel infanoj ŝanĝas lingvon, kiun ili ricevis de plenkreskuloj.\n\nEkde 1979 tiaj familioj renkontiĝas ĉiujare dum la Renkontiĝo de Esperanto-Familioj. Inter la konataj denaskuloj estas Daniel Bovet, kiu en 1957 ricevis la Nobel-premion, kaj Petr Ginz, juna ĉeĥa verkisto kaj desegnisto, viktimo de la holokaŭsto; lia desegnaĵo de la Tero vidata de la Luno flugis en la kosmon kun la kosmopramo Columbia. Oni ofte mencias ankaŭ George Soros, sed tio estas pridubata."
+  },
+  "tags": [
+   "legado",
+   "kulturo",
+   "historio",
+   "denaskuloj"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-kaj-historio",
+  "series_order": 11,
+  "series_label": "Kulturo kaj historio de Esperanto (B1–C1)"
+ },
+ {
+  "slug": "kulturo-denaskuloj-ekz-01",
+  "type": "multiplechoice",
+  "rating": 1680,
+  "content": {
+   "question": "Kiu estas denaskulo laŭ la teksto?",
+   "options": [
+    "Homo, kiu lernis Esperanton en la lernejo",
+    "Homo, kiu naskiĝis en la jaro 1887",
+    "Homo, kiu instruas Esperanton al infanoj",
+    "Homo, kiu parolas Esperanton de la naskiĝo"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "denaskuloj",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-denaskuloj-ekz",
+  "series_order": 1,
+  "series_label": "Ekzercoj: Denaskuloj",
+  "series_parent": "kulturo-denaskuloj"
+ },
+ {
+  "slug": "kulturo-denaskuloj-ekz-02",
+  "type": "multiplechoice",
+  "rating": 1700,
+  "content": {
+   "question": "Kial en iuj familioj Esperanto nature fariĝas la lingvo de la hejmo?",
+   "options": [
+    "Ĉar la lernejo postulas tion",
+    "Ĉar la infanoj ne povas lerni aliajn lingvojn",
+    "Ĉar UEA pagas al la familioj",
+    "Ĉar ĝi estas la sola komuna lingvo de la gepatroj"
+   ],
+   "correct_index": 3
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "denaskuloj",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-denaskuloj-ekz",
+  "series_order": 2,
+  "series_label": "Ekzercoj: Denaskuloj",
+  "series_parent": "kulturo-denaskuloj"
+ },
+ {
+  "slug": "kulturo-denaskuloj-ekz-03",
+  "type": "multiplechoice",
+  "rating": 1720,
+  "content": {
+   "question": "Kion diras la teksto pri la nombro de denaskuloj?",
+   "options": [
+    "Ke ekzistas precize 350 denaskuloj",
+    "Ke ekzistas pli ol unu miliono",
+    "Ke neniu scias ĝin precize, sed la taksoj estas inter mil kaj du mil",
+    "Ke la lasta denaskulo mortis en 2004"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "denaskuloj",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-denaskuloj-ekz",
+  "series_order": 3,
+  "series_label": "Ekzercoj: Denaskuloj",
+  "series_parent": "kulturo-denaskuloj"
+ },
+ {
+  "slug": "kulturo-denaskuloj-ekz-04",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kion la teksto diras pri George Soros?",
+   "options": [
+    "Ke li ricevis la Nobel-premion en 1957",
+    "Ke oni ofte mencias lin kiel denaskulon, sed tio estas pridubata",
+    "Ke li fondis la Renkontiĝon de Esperanto-Familioj",
+    "Ke lia desegnaĵo flugis en la kosmon"
+   ],
+   "correct_index": 1
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "denaskuloj",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-denaskuloj-ekz",
+  "series_order": 4,
+  "series_label": "Ekzercoj: Denaskuloj",
+  "series_parent": "kulturo-denaskuloj"
+ },
+ {
+  "slug": "kulturo-denaskuloj-ekz-05",
+  "type": "fillin",
+  "rating": 1660,
+  "content": {
+   "question": "Preskaŭ ĉiam la infanoj kreskas ___: ili parolas plurajn lingvojn.",
+   "answer": "plurlingvaj",
+   "hint": "vorto el la teksto; a-vorto, pluralo"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "denaskuloj",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-denaskuloj-ekz",
+  "series_order": 5,
+  "series_label": "Ekzercoj: Denaskuloj",
+  "series_parent": "kulturo-denaskuloj"
+ },
+ {
+  "slug": "kulturo-denaskuloj-ekz-06",
+  "type": "fillin",
+  "rating": 1680,
+  "content": {
+   "question": "En 2004 oni ___, ke estas ĉirkaŭ mil familioj. (taks-)",
+   "answer": "taksis",
+   "hint": "pasinteco"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "denaskuloj",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-denaskuloj-ekz",
+  "series_order": 6,
+  "series_label": "Ekzercoj: Denaskuloj",
+  "series_parent": "kulturo-denaskuloj"
+ },
+ {
+  "slug": "kulturo-denaskuloj-ekz-07",
+  "type": "fillin",
+  "rating": 1700,
+  "content": {
+   "question": "Ekde 1979 tiaj familioj ___ ĉiujare. (renkont-)",
+   "answer": "renkontiĝas",
+   "hint": "renkont- + -iĝ-; nuno"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "denaskuloj",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-denaskuloj-ekz",
+  "series_order": 7,
+  "series_label": "Ekzercoj: Denaskuloj",
+  "series_parent": "kulturo-denaskuloj"
+ },
+ {
+  "slug": "kulturo-denaskuloj-ekz-08",
+  "type": "fillin",
+  "rating": 1720,
+  "content": {
+   "question": "Lia desegnaĵo flugis en la kosmon kun la ___ Columbia.",
+   "answer": "kosmopramo",
+   "hint": "vorto el la teksto"
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "denaskuloj",
+   "plenigi"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-denaskuloj-ekz",
+  "series_order": 8,
+  "series_label": "Ekzercoj: Denaskuloj",
+  "series_parent": "kulturo-denaskuloj"
+ },
+ {
+  "slug": "kulturo-denaskuloj-ekz-09",
+  "type": "multiplechoice",
+  "rating": 1740,
+  "content": {
+   "question": "Kial la denaskaj familioj interesas lingvistojn laŭ la teksto?",
+   "options": [
+    "Ĉar la infanoj parolas pli bonan Esperanton ol iu ajn alia",
+    "Ĉar ili estas la solaj, kiuj parolas Esperanton hejme",
+    "Ĉar ili montras, kiel infanoj ŝanĝas lingvon, kiun ili ricevis de plenkreskuloj",
+    "Ĉar ili ne lernas aliajn lingvojn"
+   ],
+   "correct_index": 2
+  },
+  "tags": [
+   "kulturo",
+   "kompreno",
+   "denaskuloj",
+   "elekti"
+  ],
+  "source": "esperanto-kurso.net (konstruanto)",
+  "series_slug": "kulturo-denaskuloj-ekz",
+  "series_order": 9,
+  "series_label": "Ekzercoj: Denaskuloj",
+  "series_parent": "kulturo-denaskuloj"
+ }
+]

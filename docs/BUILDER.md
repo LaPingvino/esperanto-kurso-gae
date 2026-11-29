@@ -79,11 +79,21 @@ override the site and key file. The script needs `curl` and `jq`.
 
 ## Prepared content
 
-`content/builder/*.json` is in the API's format, made by
-`content/builder/make.py` from the Wikisource texts (`content/builder/sources/fetch.sh DIR`
-fetches and converts them; then `python content/builder/make.py DIR content/builder`) (sources and licences in
-`docs/GAPS.md`). `TestBuilderContentFiles` runs the files through the API's own
-checks and makes sure no slug collides with the seed.
+`content/builder/*.json` is in the API's format. Standalone generators write
+it (sources, licences and what each one covers in `docs/GAPS.md`):
+
+| Generator | Writes | Run |
+|---|---|---|
+| `make.py` | `10-`…`50-*.json`, from the Wikisource texts | `content/builder/sources/fetch.sh DIR` (fetches and converts them), then `python content/builder/make.py DIR content/builder` |
+| `cmd/bonalingvo` (Go) | `60-bona-lingvo.json`, word pairs from La Bona Lingvo (C1–C2) | see the command's doc comment (`go run ./cmd/bonalingvo bl.json > content/builder/60-bona-lingvo.json`) |
+| `prereqs.py` | `70-prereqs.json`, what the English course needs (A1–B1) | `python content/builder/prereqs.py content/builder` |
+| `ciutage.py` | `80-ciutage.json`, everyday situations (B1–B2) | `python content/builder/ciutage.py content/builder` |
+| `kulturo.py` | `90-kulturo.json`, Esperanto culture and history (B1–C1) | `python content/builder/kulturo.py content/builder` |
+
+Fix content in the generator and regenerate; don't hand-edit the JSON.
+`TestBuilderContentFiles` runs the files through the API's own checks and
+makes sure no slug collides with the seed. A new file goes up with
+`scripts/builder.sh add FILE` (pending), then `publish --series …`.
 
 ## The reading-word cleanup (`voc-auto-*`)
 
