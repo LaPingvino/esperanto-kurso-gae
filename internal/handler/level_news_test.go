@@ -41,3 +41,21 @@ func TestLevelNews(t *testing.T) {
 		t.Error("the crossroads again after B1")
 	}
 }
+
+// TestReachedB1Shown: the crossroads' B1 is the shown level's (playtest
+// 2026-11-29: "you reached B1" at 1413 ± 192, shown A1).
+func TestReachedB1Shown(t *testing.T) {
+	for _, c := range []struct {
+		u    model.User
+		want bool
+	}{
+		{model.User{Rating: 1413, RD: 192}, false}, // shown A1
+		{model.User{Rating: 1722, RD: 164}, false}, // shown A2
+		{model.User{Rating: 1800, RD: 190}, true},  // shown 1420: B1
+		{model.User{Rating: 1500, RD: 50}, true},   // shown 1400
+	} {
+		if got := c.u.ReachedB1(); got != c.want {
+			t.Errorf("%v ± %v (shown %s): ReachedB1 %v, want %v", c.u.Rating, c.u.RD, c.u.CEFRLevel(), got, c.want)
+		}
+	}
+}

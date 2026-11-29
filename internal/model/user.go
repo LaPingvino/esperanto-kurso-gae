@@ -183,10 +183,13 @@ func (u *User) CEFRProgressPercent() int {
 // starting at A0 instead of showing a B1 they never earned.
 func (u *User) Placed() bool { return u.RD < 250 }
 
-// ReachedB1 reports whether the learner is settled at B1 or above: the point
-// where the site offers the English course on angla.org, whose explanations
-// are in Esperanto (/vojkrucigxo).
-func (u *User) ReachedB1() bool { return u.Rating >= 1400 && u.RD < 200 }
+// ReachedB1 reports whether the learner is shown B1 or above (CEFRLevel,
+// the cautious rating − 2·RD): the point where the site offers the English
+// course on angla.org, whose explanations are in Esperanto (/vojkrucigxo).
+// Judged on the shown level, so the crossroads never says "you reached B1"
+// beside a header that shows A1 (the raw rating ≥ 1400 with RD < 200 did,
+// at 1413 ± 192, in a playtest).
+func (u *User) ReachedB1() bool { return u.ShownRating() >= 1400 }
 
 // Established reports a stable upper-B1 learner: may contribute content, and
 // the interface switches itself to Esperanto.
