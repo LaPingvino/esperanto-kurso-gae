@@ -284,6 +284,22 @@ func spreadFrom(series []*SeriesProgress, rating, rd float64) learningPath {
 	return path
 }
 
+// courses are the series that build up step by step and are followed
+// through in order; every other series is a collection of material (the
+// readings, culture, everyday situations, phrases, word lists, videos),
+// done in any order and mixed with others at its level.
+var courses = []string{"zagr-", "zagreba-metodo", "leciono-", "gramatiko-", "gramatikaj-terminoj", "auskulti-", "bildoj-", "fundamenta-ekzercaro", "pmeg"}
+
+// isCourse reports whether the series is a course (courses).
+func isCourse(slug string) bool {
+	for _, c := range courses {
+		if strings.HasPrefix(slug, c) {
+			return true
+		}
+	}
+	return false
+}
+
 // TodayRow is one line of the home page's Hodiaŭ queue.
 type TodayRow struct {
 	*SeriesProgress
@@ -349,11 +365,21 @@ func buildHome(series []*SeriesProgress, placed bool, rating, rd float64) homeVi
 	}
 
 	path := pathFrom(series, rating, rd)
-	switch {
-	case len(path.Continue) > 0:
-		hv.Next = path.Continue[0]
-	case len(path.Suggested) > 0:
-		hv.Next = path.Suggested[0]
+	// a course is followed through; a collection (readings, culture,
+	// phrases…) is never what "next" holds on to while a course is there
+	// (Joop: stuck on a literature block the old rating had started)
+	for _, sp := range append(append([]*SeriesProgress(nil), path.Continue...), path.Suggested...) {
+		if hv.Next == nil && isCourse(sp.Slug) {
+			hv.Next = sp
+		}
+	}
+	if hv.Next == nil {
+		switch {
+		case len(path.Continue) > 0:
+			hv.Next = path.Continue[0]
+		case len(path.Suggested) > 0:
+			hv.Next = path.Suggested[0]
+		}
 	}
 	for _, sp := range series {
 		if sp.Finished() && sp.Today {

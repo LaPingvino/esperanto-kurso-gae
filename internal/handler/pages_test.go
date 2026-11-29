@@ -117,3 +117,18 @@ func TestShownLevel(t *testing.T) {
 		t.Errorf("settled at 1500: %s", l)
 	}
 }
+
+// A started collection (a literature block) doesn't hold "next" while a
+// course is there to follow.
+func TestHomeCourseBeforeCollection(t *testing.T) {
+	now := time.Now()
+	items := []*model.ContentItem{
+		item("l-1", "literaturo", 1, 1500), item("l-2", "literaturo", 2, 1500),
+		item("g-1", "gramatiko-participoj-ekz", 1, 1450), item("g-2", "gramatiko-participoj-ekz", 2, 1460),
+	}
+	at := []*model.Attempt{{ContentItemID: "l-1", Correct: true, Timestamp: now}}
+	hv := buildHome(allSeries(items, at, now), true, 1480, 80)
+	if hv.Next == nil || hv.Next.Slug != "gramatiko-participoj-ekz" {
+		t.Fatalf("next = %+v, want the course", hv.Next)
+	}
+}
