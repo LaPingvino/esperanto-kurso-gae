@@ -40,6 +40,9 @@ func TestTable(t *testing.T) {
 		} else if st.Size() > 64<<10 {
 			t.Errorf("%s: %s is %d bytes; a word should be a few kB", c.Word, c.File, st.Size())
 		}
+		if c.Source == LinguaLibre && !strings.EqualFold(c.Title, "File:LL-Q143 (epo)-"+c.Speaker+"-"+c.Word+".wav") {
+			t.Errorf("%s: the recording %q is not of this word by %s", c.Word, c.Title, c.Speaker)
+		}
 		if c.Source == LinguaLibre {
 			if c.Speaker == "" || !strings.HasPrefix(c.Page, "https://commons.wikimedia.org/wiki/File:") || !strings.Contains(c.LicenseURL, "://creativecommons.org/") {
 				t.Errorf("%s: a Lingua Libre row needs its speaker, Commons page and licence deed: %+v", c.Word, c)
