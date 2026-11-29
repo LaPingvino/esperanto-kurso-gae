@@ -144,7 +144,7 @@ func (u *User) PracticedToday() bool {
 
 // NextCEFRLevel returns the label of the next CEFR level, or "" at C2.
 func (u *User) NextCEFRLevel() string {
-	switch RatingToCEFR(u.Rating) {
+	switch RatingToCEFR(u.ShownRating()) {
 	case "A0":
 		return "A1"
 	case "A1":
@@ -164,7 +164,7 @@ func (u *User) NextCEFRLevel() string {
 // CEFRProgressPercent returns how far (0–100) the rating has advanced through
 // its current CEFR band. The open-ended A0 band is anchored at 800; C2 is 100.
 func (u *User) CEFRProgressPercent() int {
-	r := u.Rating
+	r := u.ShownRating()
 	if r >= 2000 {
 		return 100
 	}
@@ -219,9 +219,15 @@ func (u *User) DisplayName() string {
 	return "uzanto"
 }
 
-// CEFRLevel returns the CEFR level label for the user's Elo rating.
+// ShownRating is the rating the site shows a level from: cautious, the
+// rating less twice its deviation (Joop: bias towards A0 while Glicko is
+// unsure). A new account (1500 ± 350) shows A0, and the level rises
+// smoothly as answers bring the deviation down, never a B1 nobody earned.
+func (u *User) ShownRating() float64 { return max(0, u.Rating-2*u.RD) }
+
+// CEFRLevel returns the CEFR level label for the user's shown rating.
 func (u *User) CEFRLevel() string {
-	return RatingToCEFR(u.Rating)
+	return RatingToCEFR(u.ShownRating())
 }
 
 // RatingToCEFR converts an Elo rating to a CEFR level label.

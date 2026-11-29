@@ -58,11 +58,11 @@ func (h *ContentHandler) ShowHome(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, err.Error(), http.StatusInternalServerError)
 		return
 	}
-	rating := 1500.0
+	rating, rd := 1500.0, 350.0
 	if u != nil {
-		rating = u.Rating
+		rating, rd = u.Rating, u.RD
 	}
-	hv := buildHome(series, placed(u), rating)
+	hv := buildHome(series, placed(u), rating, rd)
 	_, noCookie := r.Cookie(handoffSeenCookie)
 	data := map[string]interface{}{
 		"User":        u,
@@ -89,11 +89,11 @@ func (h *ContentHandler) ShowMap(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, err.Error(), http.StatusInternalServerError)
 		return
 	}
-	rating := 1500.0
+	rating, rd := 1500.0, 350.0
 	if u != nil {
-		rating = u.Rating
+		rating, rd = u.Rating, u.RD
 	}
-	hv := buildHome(series, placed(u), rating)
+	hv := buildHome(series, placed(u), rating, rd)
 	data := map[string]interface{}{
 		"User":     u,
 		"UILang":   UILangFor(u),

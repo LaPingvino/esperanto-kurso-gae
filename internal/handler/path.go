@@ -193,10 +193,23 @@ func allSeries(items []*model.ContentItem, attempts []*model.Attempt, now time.T
 // counts as done once it has been answered correctly, so the path lingers on
 // exercises the learner still gets wrong.
 func buildPathFromItems(items []*model.ContentItem, attempts []*model.Attempt, rating float64) learningPath {
-	return pathFrom(allSeries(items, attempts, time.Now()), rating)
+	return pathFrom(allSeries(items, attempts, time.Now()), rating, 0)
 }
 
-func pathFrom(series []*SeriesProgress, rating float64) learningPath {
+// spreadTop is where the spread of a learner the rating is unsure of
+// stops: the top of B2 (Joop: "a natural spread from A0 to B2").
+const spreadTop = 1800
+
+// pathFrom picks what to continue and what to start. With the rating sure
+// (rd ≤ 150) the suggestions sit just above it. Unsure, they spread over
+// the levels the learner may be at, rating ± 2·rd, A0 up to B2 at most: the
+// first new series of each level, low to high, so a beginner starts at the
+// top and someone who knows more skips ahead and is placed by the answers
+// (Joop: quick progress without faking it).
+func pathFrom(series []*SeriesProgress, rating, rd float64) learningPath {
+	if rd > 150 {
+		return spreadFrom(series, rating, rd)
+	}
 	var path learningPath
 	for _, sp := range series {
 		switch {
@@ -233,6 +246,44 @@ func pathFrom(series []*SeriesProgress, rating float64) learningPath {
 	return path
 }
 
+// spreadFrom is pathFrom for an unsure rating: started series as ever,
+// and the first new series of each level in rating ± 2·rd (A0 to B2 at
+// most), low to high.
+func spreadFrom(series []*SeriesProgress, rating, rd float64) learningPath {
+	var path learningPath
+	lo, hi := rating-2*rd, min(rating+2*rd, spreadTop)
+	first := map[string]*SeriesProgress{}
+	for _, sp := range series {
+		switch {
+		case sp.Finished():
+			path.Completed++
+		case sp.Started:
+			path.Continue = append(path.Continue, sp)
+		case sp.Rating >= lo && sp.Rating < hi:
+			lvl := model.RatingToCEFR(sp.Rating)
+			if f := first[lvl]; f == nil || sp.Rating < f.Rating {
+				first[lvl] = sp
+			}
+		}
+	}
+	for _, sp := range first {
+		path.Suggested = append(path.Suggested, sp)
+	}
+	sort.SliceStable(path.Suggested, func(i, j int) bool {
+		return path.Suggested[i].Rating < path.Suggested[j].Rating
+	})
+	sort.SliceStable(path.Continue, func(i, j int) bool {
+		return path.Continue[i].Rating < path.Continue[j].Rating
+	})
+	if len(path.Continue) > 3 {
+		path.Continue = path.Continue[:3]
+	}
+	if len(path.Suggested) > 5 {
+		path.Suggested = path.Suggested[:5]
+	}
+	return path
+}
+
 // TodayRow is one line of the home page's Hodiaŭ queue.
 type TodayRow struct {
 	*SeriesProgress
@@ -249,7 +300,7 @@ type homeView struct {
 // buildHome decides the home page. A learner who is not placed yet (see
 // User.Placed) starts with the A0 picture series in their topic order, which
 // need no shared language; everyone else continues their path.
-func buildHome(series []*SeriesProgress, placed bool, rating float64) homeView {
+func buildHome(series []*SeriesProgress, placed bool, rating, rd float64) homeView {
 	var hv homeView
 	if !placed {
 		hv.Intro = true
@@ -277,14 +328,27 @@ func buildHome(series []*SeriesProgress, placed bool, rating float64) homeView {
 			hv.Today = append(hv.Today, TodayRow{sp, state})
 		}
 		if hv.Next != nil {
-			hv.Today = trimToday(hv.Today)
+			// the picture series up to the one to do now, then the spread
+			// above A0, low to high: a newcomer who knows more skips ahead
+			var rows []TodayRow
+			for _, r := range hv.Today {
+				if r.State != "new" {
+					rows = append(rows, r)
+				}
+			}
+			for _, sp := range spreadFrom(series, rating, max(rd, 151)).Suggested {
+				if model.RatingToCEFR(sp.Rating) != "A0" && !strings.HasPrefix(sp.Slug, "bildoj-") {
+					rows = append(rows, TodayRow{sp, "new"})
+				}
+			}
+			hv.Today = trimToday(rows)
 			return hv
 		}
 		hv.Intro = false // no picture series (an empty course): the path
 		hv.Today = nil
 	}
 
-	path := pathFrom(series, rating)
+	path := pathFrom(series, rating, rd)
 	switch {
 	case len(path.Continue) > 0:
 		hv.Next = path.Continue[0]

@@ -1,6 +1,7 @@
 package handler
 
 import (
+	"strings"
 	"testing"
 	"time"
 
@@ -17,13 +18,15 @@ func pics() []*model.ContentItem {
 }
 
 // A newcomer starts with the A0 picture series in topic order, whatever
-// their (unplaced, B1-looking) starting rating says.
+// their (unplaced, B1-looking) starting rating says; after it, the spread
+// over the levels their unsure rating may be at, low to high (one per
+// level), so someone who knows more can skip ahead.
 func TestHomeNewcomer(t *testing.T) {
-	hv := buildHome(allSeries(pics(), nil, time.Now()), false, 1500)
+	hv := buildHome(allSeries(pics(), nil, time.Now()), false, 1500, 350)
 	if !hv.Intro || hv.Next == nil || hv.Next.Slug != "bildoj-objektoj" {
 		t.Fatalf("newcomer's next = %+v, want the first picture series", hv.Next)
 	}
-	if len(hv.Today) != 2 || hv.Today[0].State != "now" || hv.Today[1].Slug != "bildoj-bestoj" || hv.Today[1].State != "new" {
+	if len(hv.Today) != 3 || hv.Today[0].State != "now" || hv.Today[1].Slug != "zagr-l01" || hv.Today[2].Slug != "participoj" || hv.Today[2].State != "new" {
 		t.Errorf("newcomer's today = %+v", hv.Today)
 	}
 }
@@ -34,7 +37,7 @@ func TestHomePlaced(t *testing.T) {
 		{ContentItemID: "z-1", Correct: true, Timestamp: now},
 		{ContentItemID: "p-1", Correct: true, Timestamp: now},
 	}
-	hv := buildHome(allSeries(pics(), at, now), true, 1450)
+	hv := buildHome(allSeries(pics(), at, now), true, 1450, 100)
 	if hv.Intro || hv.Next == nil || hv.Next.Slug != "participoj" || hv.Next.NextSlug != "p-2" {
 		t.Fatalf("next = %+v, want participoj at p-2", hv.Next)
 	}
@@ -78,5 +81,39 @@ func TestFormatProse(t *testing.T) {
 	}
 	if b[2].Rows[0] != [2]string{"KI-", "demanda"} || len(b[4].Items) != 2 || b[5].Term != "Nun-tempo — AS-finaĵo:" {
 		t.Errorf("blocks %+v", b)
+	}
+}
+
+// An unsure rating spreads the suggestions over A0–B2, low to high; a sure
+// one keeps them just above the rating.
+func TestPathSpread(t *testing.T) {
+	series := allSeries([]*model.ContentItem{
+		item("a-1", "a0-x", 1, 900), item("b-1", "a1-x", 1, 1100), item("c-1", "a1-y", 1, 1150),
+		item("d-1", "b1-x", 1, 1500), item("e-1", "b2-x", 1, 1700), item("f-1", "c1-x", 1, 1900),
+	}, nil, time.Now())
+	var got []string
+	for _, sp := range pathFrom(series, 1500, 350).Suggested {
+		got = append(got, sp.Slug)
+	}
+	if strings.Join(got, " ") != "a0-x a1-x b1-x b2-x" {
+		t.Errorf("unsure: %v, want one per level A0–B2, low to high", got)
+	}
+	got = nil
+	for _, sp := range pathFrom(series, 1500, 80).Suggested {
+		got = append(got, sp.Slug)
+	}
+	if len(got) == 0 || got[0] != "b1-x" {
+		t.Errorf("sure: %v, want b1-x first", got)
+	}
+}
+
+// The level shown is cautious: a new account is A0, not the B1 its 1500
+// would say; a settled one shows its own.
+func TestShownLevel(t *testing.T) {
+	if l := (&model.User{Rating: 1500, RD: 350}).CEFRLevel(); l != "A0" {
+		t.Errorf("new account: %s", l)
+	}
+	if l := (&model.User{Rating: 1500, RD: 40}).CEFRLevel(); l != "A2" && l != "B1" {
+		t.Errorf("settled at 1500: %s", l)
 	}
 }
