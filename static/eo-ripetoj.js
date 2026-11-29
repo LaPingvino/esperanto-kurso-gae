@@ -22,8 +22,10 @@ internal/handler/ripetoj.go.
            now, then today's new cards, at most 20) and shows each card on
            its exercise page (?ripeto=1), under the session bar ("Ripetoj ·
            7 / 20", Fini); Daŭrigi leads to the next and, when the set is
-           done, to the end screen. A wrong card comes back once. The deck
-           is /ripetoj-api/kartoj.
+           done, to the end screen ("Bone farite!" only for a set mostly
+           right, else "Finita — morgaŭ denove"; how many right). A wrong
+           card comes back once, outside the fixed total ("7 / 20 +1").
+           The deck is /ripetoj-api/kartoj.
   backup   Elŝuti / Restarigi save and merge the state as a file;
            Forgesi clears it here and the trace on the server.
 */
@@ -132,10 +134,10 @@ internal/handler/ripetoj.go.
     return true;
   }
 
-  // The session bar (base.html "ripetojfadeno"): "Ripetoj · 7 / 20" and
-  // the progress bar; plain "Ripetoj" with no set.
-  function showBar(pos, total, done) {
-    var text = total ? "Ripetoj · " + pos + " / " + total : "Ripetoj";
+  // The session bar (base.html "ripetojfadeno"): text ("Ripetoj · 7 / 20",
+  // "… +1" on a repeat: ripetoj.js barText) and the progress bar, done of
+  // the set's fixed total.
+  function showBar(text, total, done) {
     document.querySelectorAll('[data-rb="nombro"]').forEach(function (el) { el.textContent = text; });
     document.querySelectorAll('[data-rb="bar"]').forEach(function (el) {
       el.setAttribute("aria-valuemax", String(total));
@@ -150,11 +152,13 @@ internal/handler/ripetoj.go.
     var m = /^\/ekzerco\/([^/?#]+)/.exec(location.pathname);
     try { return m ? decodeURIComponent(m[1]) : ""; } catch (e) { return ""; }
   })();
-  // A card page of the session: its place in the set.
-  function showCardBar() {
-    var s = session(), e = R.current(s);
-    if (e && e.id === here) showBar(s.i + 1, s.set.length, s.i); else if (s) showBar(s.i, s.set.length, s.i); else showBar(0, 0, 0);
+  // The bar for a session as it stands.
+  function showSessionBar(s) {
+    var p = R.progress(s);
+    showBar(R.barText(s), p.total, p.done);
   }
+  // A card page of the session: its place in the set.
+  function showCardBar() { showSessionBar(session()); }
 
   // A verdict swapped into the stage's dock: grade its card; in a session,
   // move the set on (only for its current card) and point Daŭrigi at the next.
@@ -172,7 +176,8 @@ internal/handler/ripetoj.go.
       if (e) {
         if (e.n && wasNew) { R.countNew(state, Date.now()); store(); }
         saveSession(s);
-        showBar(Math.min(s.i, s.set.length), s.set.length, s.i);
+        var p = R.progress(s);
+        showBar("Ripetoj · " + p.done + " / " + p.total, p.total, p.done); // answered: done so far
       }
       var cont = dock.querySelector("[data-continue]");
       if (cont && s) cont.setAttribute("href", nextHref(s));
@@ -238,13 +243,13 @@ internal/handler/ripetoj.go.
       $("ripetoj").textContent = String(c.ripetoj);
       $("novaj").textContent = String(c.novaj);
       $("konataj").textContent = String(c.konataj);
-      if (finished) showBar(s0.set.length, s0.set.length, s0.set.length); else showBar(0, ahead, 0);
+      if (finished) showSessionBar(s0); else showBar(ahead ? "Ripetoj · 0 / " + ahead : "Ripetoj", ahead, 0);
       var end = finished || !ahead;
       $("komenci").hidden = !ahead;
       $("komenci-teksto").textContent = finished ? "Pliaj ripetoj" : "Komenci";
       $("komenci").classList.toggle("quiet", finished);
       $("fino").hidden = !end;
-      $("fino-teksto").textContent = finished ? "Bone farite!" : "Nenio por hodiaŭ.";
+      $("fino-teksto").textContent = finished ? R.endText(s0) : "Nenio por hodiaŭ.";
       $("pli").hidden = !end || ahead > 0 || c.konataj >= deck.size;
       root.removeAttribute("aria-busy");
     }

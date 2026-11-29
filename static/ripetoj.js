@@ -8,8 +8,9 @@ and the page side are in eo-ripetoj.js.
 Copied from angla.org (angla-kurso, wiki/plugins/angla-kurso/ripetoj.js)
 unchanged but for the wrapper (window.EoRipetoj in the browser), without its
 vocabulary-list parsing (this site's words are items, one card each), and
-with the rebuild from the trace added at the end. The session (plan, answer)
-and graduation (grade) are the same on both sites.
+with the rebuild from the trace added at the end, and the session's fixed
+total, its "+1" repeats and its end words (barText, endText) new here.
+Graduation (grade) is the same on both sites.
 
 Cards are the site's items, by slug: /ripetoj-api/kartoj gives them as
 chains, one per series in authored order, each card [slug, rating].
@@ -20,7 +21,9 @@ the open cards the three nearest the learner's rating make the window, and
 one of them is taken by a seed, so the order is shuffled a little.
 
 Sessions: a fixed set chosen at Komenci (plan), at most CAP cards; it ends
-when the set is done (answer, progress). A new card answered right
+when the set is done (answer, progress). A wrong card comes back once as
+an extra showing, outside the fixed total ("+1", barText); the end screen
+praises only a set mostly right (endText). A new card answered right
 graduates at once (grade).
 */
 (function (exports) {
@@ -137,10 +140,14 @@ graduates at once (grade).
 
   // ---- the session: a fixed set, chosen at Komenci
   //
-  // { set: [{id, n}], i, re }: the cards in order (n: a new one), how many
-  // are done, the ids already brought back. A card answered wrong comes back
-  // once, GAP cards later, and counts in the set; the session ends when the
-  // set is done. Nothing joins it on the way: no look-ahead, no tail.
+  // { set: [{id, n, r}], i, re, total, ok }: the cards in order (n: a new
+  // one; r: a wrong card shown again), how many are done, the ids already
+  // brought back, the set's size fixed at Komenci, and how many of its
+  // cards were right the first time. A card answered wrong comes back once,
+  // GAP cards later, as an extra showing: the total stays what Komenci said
+  // (the bar shows it as "+1", a playtest saw 13 / 13 grow to 13 / 19). The
+  // session ends when the set and its repeats are done. Nothing joins it
+  // on the way: no look-ahead, no tail.
 
   // The set for a session begun now: what is due (learning first, then
   // reviews, by due time), then up to newLeft new cards, at most cap in all;
@@ -164,35 +171,64 @@ graduates at once (grade).
       if (j < fresh.length && (i >= old.length || set.length % MIX === MIX - 1)) set.push({ id: fresh[j++], n: 1 });
       else set.push({ id: old[i++] });
     }
-    return { set: set, i: 0, re: {} };
+    return { set: set, i: 0, re: {}, total: set.length, ok: 0 };
   }
-  // A stored session, checked (null when there is none).
+  // A stored session, checked (null when there is none). One stored before
+  // the fixed total (no `total`): its repeats are the ids in `re`.
   function cleanSession(s) {
     if (!s || !Array.isArray(s.set) || !s.set.length) return null;
     var set = s.set.filter(function (e) { return e && typeof e.id === "string"; });
     if (!set.length) return null;
     var i = Math.max(0, Math.min(set.length, parseInt(s.i, 10) || 0));
-    return { set: set, i: i, re: s.re && typeof s.re === "object" ? s.re : {} };
+    var re = s.re && typeof s.re === "object" ? s.re : {};
+    var firsts = set.filter(function (e) { return !e.r; }).length;
+    var total = parseInt(s.total, 10);
+    if (!(total > 0) || total > set.length) total = Math.max(1, firsts - (s.total === undefined ? Object.keys(re).length : 0));
+    var ok = Math.max(0, Math.min(total, parseInt(s.ok, 10) || 0));
+    return { set: set, i: i, re: re, total: total, ok: ok };
   }
   // The card to show now, or null when the set is done.
   function current(s) { return s && s.i < s.set.length ? s.set[s.i] : null; }
   // An answer to card `id` with grade g: when it is the current card, the
-  // session moves on (a wrong first answer brings it back once) → the entry
+  // session moves on (a wrong first answer brings it back once, an extra
+  // showing; a first answer Good or Easy counts as right) → the entry
   // answered; any other card (another page, a second verdict) → null.
   function answer(s, id, g) {
     var e = current(s);
     if (!e || e.id !== id) return null;
     s.i++;
+    if (!e.r && g >= 3) s.ok = (s.ok || 0) + 1;
     if (g === 1 && !s.re[id]) {
       s.re[id] = 1;
-      s.set.splice(Math.min(s.i + GAP, s.set.length), 0, { id: id });
+      s.set.splice(Math.min(s.i + GAP, s.set.length), 0, { id: id, r: 1 });
     }
     return e;
   }
-  // {done, total, finished} for the bar.
+  // {done, total, again, finished} for the bar: the set's cards done of
+  // its fixed total, and whether the card to show now is a repeat.
   function progress(s) {
-    if (!s) return { done: 0, total: 0, finished: false };
-    return { done: s.i, total: s.set.length, finished: s.i >= s.set.length };
+    if (!s) return { done: 0, total: 0, again: false, finished: false };
+    var total = s.total || s.set.length, done = 0;
+    for (var k = 0; k < s.i && k < s.set.length; k++) if (!s.set[k].r) done++;
+    var e = current(s);
+    return { done: Math.min(done, total), total: total, again: !!(e && e.r), finished: s.i >= s.set.length };
+  }
+  // The bar's text: "Ripetoj · 7 / 20" on the set's 7th card, "Ripetoj ·
+  // 7 / 20 +1" on a repeat after the 7th; plain "Ripetoj" with no set.
+  function barText(s) {
+    var p = progress(s);
+    if (!p.total) return "Ripetoj";
+    if (p.again) return "Ripetoj · " + p.done + " / " + p.total + " +1";
+    return "Ripetoj · " + Math.min(p.done + (p.finished ? 0 : 1), p.total) + " / " + p.total;
+  }
+  // The end screen's words for a finished set: praise only when most of it
+  // was right the first time ("Bone farite!"), else "Finita — morgaŭ
+  // denove" (a playtest got "Bone farite!" after 12 wrong of 13); and how
+  // many were right.
+  function endText(s) {
+    var total = (s && s.total) || 0, ok = (s && s.ok) || 0;
+    var head = 2 * ok > total ? "Bone farite!" : "Finita — morgaŭ denove.";
+    return total ? head + " " + ok + " el " + total + " ĝuste." : head;
   }
 
   // Two saved states as one: per card the one reviewed last; the day count of `a`.
@@ -282,6 +318,8 @@ graduates at once (grade).
   exports.current = current;
   exports.answer = answer;
   exports.progress = progress;
+  exports.barText = barText;
+  exports.endText = endText;
   exports.merge = merge;
   exports.wait = wait;
   exports.REPLAY = REPLAY;

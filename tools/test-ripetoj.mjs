@@ -144,18 +144,27 @@ const withDue = (d, k) => {
   }
   return s;
 };
+// The session as the browser keeps it between pages: through
+// sessionStorage (JSON) and back through cleanSession.
+const stored = (s) => R.cleanSession(JSON.parse(JSON.stringify(s)));
 // Runs a session through: answers each current card with grade(id, round),
-// grading the state as eo-ripetoj.js does. → the answers given.
+// grading the state as eo-ripetoj.js does, the session stored and read
+// back between cards. → the answers given (and s.last: the session at the
+// end).
 const run = (s, state, gradeOf, now) => {
   let n = 0;
+  const total = R.progress(s).total;
   for (let e = R.current(s); e; e = R.current(s)) {
     const g = gradeOf(e.id, n);
     if (e.n && !state.c[e.id]) R.countNew(state, now);
     state.c[e.id] = R.grade(F, state.c[e.id] || null, g, now + n * MIN);
     assert.ok(R.answer(s, e.id, g));
+    s = stored(s);
+    assert.equal(R.progress(s).total, total, "the set's total changed on the way");
     n++;
     assert.ok(n < 1000, "the session does not end");
   }
+  run.last = s;
   return n;
 };
 
@@ -181,27 +190,48 @@ t("session: all answered right ends after exactly the set, and nothing is left f
   const s = R.plan(state, d.chains, d.ids, NOW, 10, 900);
   const size = s.set.length;
   assert.equal(size, 16);
-  assert.deepEqual({ ...R.progress(s) }, { done: 0, total: size, finished: false });
+  assert.deepEqual({ ...R.progress(s) }, { done: 0, total: size, again: false, finished: false });
   assert.equal(run(s, state, () => GOOD, NOW), size);
-  assert.deepEqual({ ...R.progress(s) }, { done: size, total: size, finished: true });
+  assert.deepEqual({ ...R.progress(run.last) }, { done: size, total: size, again: false, finished: true });
+  assert.equal(R.endText(run.last), `Bone farite! ${size} el ${size} ĝuste.`);
   assert.equal(R.newLeft(state, NOW, 10), 0, "today's new cards counted");
   for (const later of [NOW + 20 * MIN, NOW + 60 * MIN, NOW + 3 * 3600000]) {
     const again = R.plan(state, d.chains, d.ids, later, R.newLeft(state, later, 10), 900);
     assert.equal(again.set.length, 0, `a new session ${(later - NOW) / MIN} min later has ${again.set.length} cards`);
   }
 });
-t("session: a wrong card comes back once, GAP later, counted in the set; then the set ends", () => {
+t("session: a wrong card comes back once, GAP later, as a +1 outside the fixed total; then the set ends", () => {
   const d = deck(20), state = R.clean(null);
-  const s = R.plan(state, d.chains, d.ids, NOW, 10, 900);
+  let s = R.plan(state, d.chains, d.ids, NOW, 10, 900);
   const first = s.set[0].id;
+  assert.equal(R.barText(s), "Ripetoj · 1 / 10");
   assert.ok(R.answer(s, first, AGAIN));
-  assert.equal(s.set.length, 11, "the wrong card counts in the set");
+  s = stored(s);
+  assert.equal(R.progress(s).total, 10, "the total grew with the wrong card (a playtest: 13 / 13 → 13 / 19)");
   assert.equal(s.set[1 + R.GAP].id, first);
   assert.ok(!s.set[1 + R.GAP].n, "the repeat is not a new card again");
-  // wrong every time: each card back once only
+  assert.ok(s.set[1 + R.GAP].r, "the repeat is marked as one");
+  assert.equal(R.barText(s), "Ripetoj · 2 / 10");
+  for (let k = 0; k < R.GAP; k++) R.answer(s, R.current(s).id, GOOD);
+  assert.equal(R.current(s).id, first);
+  assert.equal(R.barText(s), `Ripetoj · ${1 + R.GAP} / 10 +1`, "the repeat shows as +1 after the cards done");
+  assert.equal(R.progress(s).done, 1 + R.GAP);
+  R.answer(s, first, GOOD);
+  assert.equal(R.barText(s), `Ripetoj · ${2 + R.GAP} / 10`);
+  assert.equal(s.ok, R.GAP, "a repeat answered right is no first answer right");
+  // wrong every time: each card back once only, and no praise at the end
   const s2 = R.plan(R.clean(null), d.chains, d.ids, NOW, 10, 900);
   const n = run(s2, R.clean(null), () => AGAIN, NOW);
   assert.equal(n, 20);
+  assert.deepEqual({ ...R.progress(run.last) }, { done: 10, total: 10, again: false, finished: true });
+  assert.equal(R.endText(run.last), "Finita — morgaŭ denove. 0 el 10 ĝuste.");
+  // most wrong (a playtest: "Bone farite!" after 12 of 13 wrong), half right, most right
+  for (const [right, head] of [[1, "Finita — morgaŭ denove."], [5, "Finita — morgaŭ denove."], [6, "Bone farite!"]]) {
+    const s4 = R.plan(R.clean(null), d.chains, d.ids, NOW, 10, 900);
+    const ids = s4.set.slice(0, right).map((e) => e.id);
+    run(s4, R.clean(null), (id) => (ids.includes(id) ? GOOD : AGAIN), NOW);
+    assert.equal(R.endText(run.last), `${head} ${right} el 10 ĝuste.`);
+  }
   // the last card wrong: it comes straight back, then the end
   const s3 = R.plan(R.clean(null), d.chains, d.ids, NOW, 2, 900);
   R.answer(s3, s3.set[0].id, GOOD);
@@ -230,7 +260,12 @@ t("session: a stored session, checked", () => {
   const s = R.cleanSession({ set: [{ id: "a" }, { id: "b", n: 1 }], i: 9 });
   assert.equal(s.i, 2);
   assert.ok(R.progress(s).finished);
-  assert.deepEqual({ ...R.progress(null) }, { done: 0, total: 0, finished: false });
+  assert.deepEqual({ ...R.progress(null) }, { done: 0, total: 0, again: false, finished: false });
+  assert.equal(R.barText(null), "Ripetoj");
+  // one stored before the fixed total: its repeat (in re) is no card of the set
+  const old = R.cleanSession({ set: [{ id: "a" }, { id: "b" }, { id: "a" }], i: 1, re: { a: 1 } });
+  assert.equal(old.total, 2);
+  assert.equal(R.progress(old).total, 2);
 });
 t("due: a learning card waiting on its step is not due yet", () => {
   const s = R.clean(null);
