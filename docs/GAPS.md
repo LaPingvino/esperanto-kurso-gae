@@ -73,7 +73,8 @@ excerpts (8, B1–C1), Mazi and Pasporto videos, two articles (C1).
    Many cards' generated definitions are copies of another language
    (Romanian and Swahili = French, Belarusian = Russian, Kurdish = Persian,
    Hindi, Lao, Burmese, Yoruba, Toki Pona… = English); the site now treats
-   those as missing and shows ReVo's translation instead.
+   those as missing and shows ReVo's translation instead. On the A0 cards
+   the copies are now gone altogether (*A0 meanings*, below).
 7. **Topics:** ~~no everyday-situation series past A2~~ (closed 2026-11-28:
    *Ĉiutagaj situacioj*, below); ~~no Esperanto culture/history series
    beyond a few readings~~ (closed 2026-11-29: *Kulturo kaj historio*,
@@ -354,9 +355,73 @@ sentences that now force one form ("De la planko la kato saltas sur la ___",
 "Nun, somere, …"), more accepted answers (vekilo, flamo, duonluno, pluvos, 3/5),
 no laughing-with-tears face beside plori, no buildings beside domo, "Kio
 doloras al vi?", and the hint now shown before answering on typed picture
-items. Left as found: some A0 cards' translations that the picture items
+items. ~~Left as found: some A0 cards' translations that the picture items
 reuse as glosses are wrong (ru/be buŝo "морда", pl piedo, sl kanti, ko kuko;
-ro/sw copies of French, which the site already treats as missing).
+ro/sw copies of French)~~ (fixed 2026-11-29: *A0 meanings*, below).
+
+## A0 meanings (2026-11-29)
+
+Every meaning of the 306 A0 vocab cards (169 picture cards `bildo-*`, 116
+`vortaro-*`, 21 `voc-*`) was checked, in each of the 45 languages that have
+any: each against ReVo's translation where the extract has the language
+(`internal/revo`), and read by hand. An independent review went over every
+change and the dropped copies. Code: `internal/bildoj/tools/a0_glosoj.py`
+(its FIXES table: word, language, the old text a fix may replace, the new
+one), which rewrites the A0 cards in `seed/` in place and which `make_seed.py`
+applies too, so the picture choices (alt text) and `96-bildekzercoj.json`
+(the verdict's gloss) carry the same meanings.
+
+- **161 fixes in 36 languages.** Most are a noun given for a verb or a sense
+  mix-up from the generator's root fallback: ami as "love" the noun (ru, pl,
+  cs, sk, sl, da, sv, he, ar, id, it, pt, ko, vi, ms, ur), buŝo ru "морда"
+  (snout) → "рот", pl piedo "piedo" → "stopa", pl cent "pięćdziesiąt" (50) →
+  "sto", da kvardek "fjorten" (14) → "fyrre", sl kanti "pesem" (song) →
+  "peti", ko/ja kuko "과자"/"菓子" (snack) → "케이크"/"ケーキ", ar letero
+  "حرف" (a letter of the alphabet) → "رسالة", hu viro "ember" (person) →
+  "férfi", fr kvazaŭ "pratiquement" → "comme si", ur ridi "مسکرانا" (smile)
+  → "ہنسنا", zh verda "青" → "绿", zh knabo "小孩" → "男孩", it mono
+  "donera" → "soldi, denaro", Khmer numbers taken from Bible verses
+  ("ដប់មួយ" for 11, not "the eleven disciples"). The rest: spelling (en
+  "fiveteen"/"eightteen", ru "одинадцать", it "diciasette", ms "tujuk",
+  "kemalrin", tr "bugüm", Turkish numbers written apart, Greek accents),
+  weak phrases (temas pri, ni diru), and 35 Toki Pona meanings where there
+  was English.
+- **Copies dropped: 1,655** (card by card) — a meaning equal to its copy source on the same
+  card (lingvoj.CopiedFrom: ro, sw, frp = French; be = Russian; ku = Persian;
+  hi, lo, my, yo, km, tok, kk, ur = English, ur also Persian), and 29 in the
+  wrong script (English in the Hindi, Lao, Khmer, Kazakh, Urdu, Japanese
+  slot; Khmer in the Burmese one). The site already showed ReVo's for them;
+  now the card no longer lists them as that language's either. Kept (KEEP),
+  being right in both languages: be du, cent, mil, teo, domo, mano, mi, ni;
+  ur arbo, blanka, verda, du, preskaŭ, tuj, aŭ, se. ro, sw, ku and yo are
+  left with no course meaning on these cards: ReVo's shows (where it has the
+  language; else English).
+
+**Live:** the builder's items (61 picture cards, 61 picture choices, 32
+picture exercises) were updated one by one through the builder API, from
+their live state with only the meanings changed. The 116 seed cards
+(`vortaro-*`) are the seed's, which the builder may not change: they wait
+on an admin load of `seed/a0-glosoj.json` (only those 116, with their live
+tags, series and rating) in patch mode (`/admin`, seed). Load it soon: a
+patch load overwrites an admin edit made to one of them since 2026-11-29.
+
+**For a native check** (left as they are):
+
+| Lang | Word | Now | Doubt |
+|---|---|---|---|
+| ga | ami | grá | a noun; the verb is "grá a bheith agat do" / "gráigh"? |
+| mg | ĉiel, eĉ, iel | ihany; mitovy, ihany; toa | look like other words ("only", "equal", "seems") |
+| fa | temas pri; ni diru; jam | هست درباره‌ی; باید بگوییم, بگذارید بگوییم; دیگر | word order; "we must say"; "already"? |
+| ar | plu | إضافة | "an addition", not "further, any more" |
+| kk | onklo; tuj | ағай; тез | "elder brother"? "quickly", not "at once" |
+| sl | pli-malpli; kuko | več-manj; pecivo | "bolj ali manj"? "pastry" for the cake picture |
+| he | knabo; ĉu ne | נער; האם לא | "lad" (ילד?); "נכון?" more natural |
+| el | oni; kvar | κάποιος-α-ο; τέσσερεις, τέσσερα | "someone"; τέσσερις |
+| hu | mia | enyém | "mine", not "my" |
+| nl | ni diru | laat ons zeggen | Flemish; "laten we zeggen" / "zeg maar" |
+| cs | colours | bílá, modrá … | feminine; masculine is the citation form |
+| frp | (dropped copies) | — | some Arpitan words equal French ones (dormir, rire, gris, vin…); none left on these cards now |
+| be, ro, sw, ku, yo, hi, lo, my | (copies dropped) | — | a native writer could give these cards real meanings |
 
 ## Listening: options (2026-11-29, gap 5, for Joop)
 

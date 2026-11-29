@@ -55,7 +55,7 @@ saving such an item there drops its picture.
   OpenMoji release: OPENMOJI_DIR holds `svg/` (`openmoji-svg-color.zip`
   unzipped) and `openmoji.json` (the release's `data/openmoji.json`).
 - `make_site_icons.py KENNEY_DIR .` — the lesson places and kind icons.
-- `make_seed.py .` — `seed/bildvortaro.json` from `vortbildoj.json`.
+- `make_seed.py .` — `seed/bildvortaro.json` from `vortbildoj.json`; its meanings pass through `a0_glosoj.py` (fixes, no copies; docs/GAPS.md "A0 meanings"), which also runs alone: `python -I a0_glosoj.py .`.
 - `familytree.py` — the family words' pictures (`static/bildoj/parencoj/`):
   one five-generation tree, the same in every picture, "me" in a blue ring,
   the word's person(s) in yellow with a black outline, everyone else faint;

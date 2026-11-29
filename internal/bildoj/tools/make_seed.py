@@ -8,9 +8,12 @@ word whose picture shows, "definitions" give the picture's alt text; three optio
 same look-alike group; a word of a set, the family tree, takes options only from its
 set), then a vocab item per word (the picture is its prompt).
 Vocab definitions come from the site's own seed vocabulary where the word or
-its root is there (many languages), else an English gloss below.
+its root is there (many languages), else an English gloss below; then
+a0_glosoj.py's rules (clean): no copies of another language, the checked fixes.
 """
-import json, os, random, sys, glob
+import importlib.util, json, os, random, sys, glob
+
+sys.dont_write_bytecode = True  # a0_glosoj is loaded from this directory
 
 site = sys.argv[1]
 rows = json.load(open(os.path.join(site, "internal/bildoj/vortbildoj.json"), encoding="utf-8"))
@@ -70,7 +73,7 @@ EN = {
     "banano": "banana", "oranĝo": "orange", "citrono": "lemon", "vinbero": "grape", "frago": "strawberry",
     "fromaĝo": "cheese", "ovo": "egg", "viando": "meat", "rizo": "rice", "kuko": "cake",
     "glaciaĵo": "ice cream", "supo": "soup", "terpomo": "potato", "tomato": "tomato", "karoto": "carrot",
-    "vino": "wine", "viro": "man",
+    "vino": "wine", "viro": "man", "familio": "family",
     "avo": "grandfather", "avino": "grandmother", "geavoj": "grandparents", "patro": "father",
     "patrino": "mother", "gepatroj": "parents", "onklo": "uncle", "onklino": "aunt",
     "frato": "brother", "fratino": "sister", "gefratoj": "brothers and sisters, siblings",
@@ -118,12 +121,18 @@ def text_for(topic, words):
     return "\n".join("Jen " + w + "." for w in words)
 
 
+spec = importlib.util.spec_from_file_location("a0_glosoj", os.path.join(os.path.dirname(os.path.abspath(__file__)), "a0_glosoj.py"))
+a0_glosoj = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(a0_glosoj)
+COPIES = a0_glosoj.copied_from(site)
+
+
 def defs_for(w):
     d = by_word.get(w) or by_root.get(root(w) or w)
     d = dict(d or {})
     if not d.get("en"):
         d["en"] = EN[w]
-    return d
+    return a0_glosoj.clean(w, d, COPIES)
 
 
 def item(slug, typ, content, tags, rating, series, order, label):
