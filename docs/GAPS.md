@@ -555,12 +555,15 @@ moved the ratings at once, and the game sent typed answers only.
   *g* = 1/n among n options (the product over tiled gaps; at most ½). Only
   an item's first answer counts: a retry of an item on the stack, pending or
   settled in the last 24 h, adds nothing.
-- **A checkpoint** settles the stack: a typed answer or a multiple choice
-  (Joop: "typed and multiple choice questions as checkpoints"; every
-  multiple-choice item, no flag). A checkpoint's own answer moves the
-  ratings at once (a multiple choice's guess-corrected). The picks that
-  stack are the other choices: phrasebook, picture and listening options,
-  tiles, a reading's word practice.
+- **The guideline (Joop):** does the question rely on knowledge, or can
+  it be faked? Knowledge: a checkpoint. Fakeable: semi-trusted, it stacks
+  until a checkpoint. Judge each kind by that, not by the answer's form.
+- **A checkpoint** settles the stack: a typed answer, a multiple choice, a
+  picture choice (multiple choice in essence; a cognate is a valid way to
+  guess), a listening pick (sound-alikes, or the picture). A checkpoint's
+  own answer moves the ratings at once (a choice's guess-corrected). The
+  picks that stack: a phrasebook choice, the game's tiles, a reading's word
+  practice (`model.IsCheckpoint`).
 - **Settling:** the learner gets one Glicko-2 rating period with the
   checkpoint and every pending pick; each pick's item is updated against the
   learner as they were. A pick counts with the expected score

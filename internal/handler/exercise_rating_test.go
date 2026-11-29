@@ -227,9 +227,8 @@ func TestVerdictSurvivesStoreErrors(t *testing.T) {
 }
 
 // TestListeningRatings: a typed listening answer moves both ratings, in the
-// x- and h-systems too; a listening item answered by choosing moves
-// neither at once (it waits on the stack, internal/stako; "Mi ne scias" on
-// it too), though its attempt and the trace still count.
+// x- and h-systems too; a listening item answered by choosing is a
+// checkpoint as well (it relies on knowledge), counted guess-corrected.
 func TestListeningRatings(t *testing.T) {
 	mux, fc, fu, fa := newRatingHandler()
 	it0 := *fc.m["auskulti"]
@@ -249,8 +248,8 @@ func TestListeningRatings(t *testing.T) {
 	}
 	post(t, mux, fu, u, "/ekzerco/auskulti-elekti/jugxo", url.Values{"judgment": {"ne-sciis"}})
 	u4, pick := *fu.m[u.ID], *fc.m["auskulti-elekti"]
-	if u4.Rating != u3.Rating || u4.RD != u3.RD || pick.Rating != 1500 || pick.RD != 350 {
-		t.Errorf("a pick moved the ratings: user %v/%v -> %v/%v, item %v/%v", u3.Rating, u3.RD, u4.Rating, u4.RD, pick.Rating, pick.RD)
+	if u4.RD >= u3.RD || pick.Rating == 1500 || pick.RD >= 350 { // a checkpoint (Joop: it relies on knowledge)
+		t.Errorf("a listening pick did not count at once: user %v/%v -> %v/%v, item %v/%v", u3.Rating, u3.RD, u4.Rating, u4.RD, pick.Rating, pick.RD)
 	}
 	if fa.n != 6 {
 		t.Errorf("attempts recorded: %d, want 6", fa.n)

@@ -194,13 +194,24 @@ func (c *ContentItem) IsChoice() bool {
 	return false
 }
 
-// IsCheckpoint reports whether the item is a checkpoint choice: every
-// multiple choice (Joop: typed and multiple-choice questions are the
-// checkpoints). Its own answer moves the ratings at once (guess-corrected)
-// and settles the stack of picks before it (internal/stako), as a typed
-// answer does; the other choices (phrasebook, picture, listening, tiles, a
-// reading's questions) are the picks that stack up.
-func (c *ContentItem) IsCheckpoint() bool { return c.Type == "multiplechoice" }
+// IsCheckpoint reports whether the item is a checkpoint choice. Joop's
+// guideline: does the question rely on knowledge, or can it be faked? One
+// that relies on knowledge is a checkpoint: a multiple choice, a picture
+// choice ("multiple choice in essence; cognates are a valid way to
+// guess"), a listening pick (the word heard among sound-alikes, or its
+// picture). Its own answer moves the ratings at once (guess-corrected) and
+// settles the stack of picks before it (internal/stako), as a typed answer
+// does. The choices that can be faked are semi-trusted and stack up until
+// one: a phrasebook choice, the game's tiles, a reading's word practice.
+func (c *ContentItem) IsCheckpoint() bool {
+	switch c.Type {
+	case "multiplechoice":
+		return true
+	case "image", "listening":
+		return c.IsChoice()
+	}
+	return false
+}
 
 // QuestionIn is the question in lang from content["questions"] (a
 // phrasebook's situation in the learner's language), "" when there is none.
