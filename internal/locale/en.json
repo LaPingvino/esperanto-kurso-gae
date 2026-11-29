@@ -21,11 +21,11 @@
   "credits.col_word": "Word",
   "credits.familytree": "The family words' pictures (one family tree, \"me\" in a blue ring): our own drawings, free of rights,",
   "credits.familytree_title": "Family words",
-  "credits.footer": "Picture credits",
-  "credits.intro": "The pictures on this site come from open sets. Here is where each one comes from, as their licences ask.",
+  "credits.footer": "Picture and sound credits",
+  "credits.intro": "The pictures and sounds on this site come from open sets. Here is where each one comes from, as their licences ask.",
   "credits.kenney": "Lesson pictures (the places on the game's map) and the exercise-kind icons: Kenney,",
   "credits.openmoji_changes": "The word pictures are OpenMoji's, made smaller for the web (rounded coordinates, no ids); the grey circle is OpenMoji's white circle filled grey. These adaptations are under the same licence.",
-  "credits.title": "Picture credits",
+  "credits.title": "Picture and sound credits",
   "credits.words_title": "Every word picture",
   "enskribi.change_btn": "Change",
   "enskribi.contact_btn": "Send message",
@@ -288,5 +288,12 @@
   "dict.search": "search",
   "dict.revo_title": "Reta Vortaro: definitions and translations into many languages",
   "dict.piv_title": "Plena Ilustrita Vortaro (vortaro.net): Esperanto only",
-  "dict.credit": "Meanings marked ReVo come from Reta Vortaro (reta-vortaro.de), under the GPL 2.0 licence."
+  "dict.credit": "Meanings marked ReVo come from Reta Vortaro (reta-vortaro.de), under the GPL 2.0 licence.",
+  "audio.play": "Listen",
+  "audio.voice": "Voice:",
+  "credits.audio_title": "Sounds: Lingua Libre",
+  "credits.audio_intro": "The words are spoken by Lingua Libre's volunteers; the recordings are on Wikimedia Commons. Each file has its own speaker and licence, and each links to its page on Commons. We converted them to MP3 (one channel) for the web; otherwise they are unchanged, and under the same licence.",
+  "credits.audio_words_title": "Every word sound",
+  "credits.col_sound": "Sound",
+  "credits.col_speaker": "Speaker"
 }

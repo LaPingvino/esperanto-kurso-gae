@@ -152,6 +152,7 @@
     {{else}}<p class="missing-def">{{t $L "exercise.missing_def_prefix"}} <strong>{{langName $lang}}</strong> {{t $L "exercise.missing_def_suffix"}}</p>{{end}}
     <div class="answer-side" data-back hidden>
       <p class="vocab-word" lang="eo">{{.Item.Word}}</p>
+      {{template "sono-butono" map "S" (vortSono $.Item) "W" $.Item.Word "UILang" $L}}
       {{if and $m.EoDef (ne $m.Lang "eo")}}<blockquote class="eo-definition" lang="eo">{{$m.EoDef}}{{if $m.EoDefRevo}} <small class="def-source">— <a href="{{$m.ReVoURL}}" target="_blank" rel="noopener">Reta Vortaro</a></small>{{end}}</blockquote>{{end}}
       {{if $m.Via}}<p class="def-source"><small>{{t $L "dict.related"}}: <em lang="eo">{{$m.Via}}</em></small></p>{{end}}
       {{template "vortaroj-ligiloj" map "M" $m "UILang" $L}}
@@ -159,6 +160,7 @@
     {{else}}
     <p class="card-side">{{t $L "exercise.vocab_eo_prompt"}}</p>
     <p class="vocab-word" lang="eo">{{.Item.Word}}</p>
+    {{template "sono-butono" map "S" (vortSono $.Item) "W" $.Item.Word "UILang" $L}}
     <div class="answer-side" data-back hidden>
       {{with vortBildo $.Item}}<div class="pic-frame"><img src="{{.URL}}" alt="" width="128" height="128" loading="lazy" decoding="async"></div>{{end}}
       {{if $shownDef}}<p class="vocab-word">{{$shownDef}}</p>

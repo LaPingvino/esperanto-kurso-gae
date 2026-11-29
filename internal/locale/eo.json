@@ -21,11 +21,11 @@
   "credits.col_word": "Vorto",
   "credits.familytree": "La bildoj de la familiaj vortoj (unu genealogia arbo, „mi“ en blua ringo): niaj propraj desegnaĵoj, liberaj de rajtoj,",
   "credits.familytree_title": "Familiaj vortoj",
-  "credits.footer": "Fontoj de la bildoj",
-  "credits.intro": "La bildoj de ĉi tiu retejo venas el liberaj kolektoj. Jen de kie venas ĉiu, kiel petas iliaj permesiloj.",
+  "credits.footer": "Fontoj de la bildoj kaj sonoj",
+  "credits.intro": "La bildoj kaj sonoj de ĉi tiu retejo venas el liberaj kolektoj. Jen de kie venas ĉiu, kiel petas iliaj permesiloj.",
   "credits.kenney": "La bildoj de la lecionoj (la lokoj sur la mapo de la ludo) kaj la piktogramoj de la ekzercospecoj: Kenney,",
   "credits.openmoji_changes": "La vortbildoj estas de OpenMoji, malgrandigitaj por la reto (rondigitaj koordinatoj, sen identigiloj); la griza cirklo estas la blanka cirklo de OpenMoji plenigita grize. Tiuj adaptaĵoj estas sub la sama permesilo.",
-  "credits.title": "Fontoj de la bildoj",
+  "credits.title": "Fontoj de la bildoj kaj sonoj",
   "credits.words_title": "Ĉiu vortbildo",
   "enskribi.change_btn": "Ŝanĝi",
   "enskribi.contact_btn": "Sendi mesaĝon",
@@ -288,5 +288,12 @@
   "dict.search": "serĉo",
   "dict.revo_title": "Reta Vortaro: difinoj kaj tradukoj en multaj lingvoj",
   "dict.piv_title": "Plena Ilustrita Vortaro (vortaro.net): nur Esperante",
-  "dict.credit": "Signifoj markitaj per ReVo venas el Reta Vortaro (reta-vortaro.de), laŭ la permesilo GPL 2.0."
+  "dict.credit": "Signifoj markitaj per ReVo venas el Reta Vortaro (reta-vortaro.de), laŭ la permesilo GPL 2.0.",
+  "audio.play": "Aŭskultu",
+  "audio.voice": "Voĉo:",
+  "credits.audio_title": "Sonoj: Lingua Libre",
+  "credits.audio_intro": "La vortojn elparolis volontuloj de Lingua Libre; la registraĵoj estas en Wikimedia Commons. Ĉiu dosiero havas sian parolanton kaj permesilon, kaj ĉiu ligas al sia paĝo en Commons. Ni konvertis ilin al MP3 (unu kanalo) por la reto; alie ili estas neŝanĝitaj, kaj sub la sama permesilo.",
+  "credits.audio_words_title": "Ĉiu vortsono",
+  "credits.col_sound": "Sono",
+  "credits.col_speaker": "Parolanto"
 }

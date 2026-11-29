@@ -13,6 +13,7 @@ import (
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/legvortoj"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/model"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/revo"
+	"github.com/LaPingvino/esperanto-kurso-gae/internal/sonoj"
 	"github.com/LaPingvino/esperanto-kurso-gae/seed"
 )
 
@@ -396,5 +397,76 @@ func TestRenderPhrasebookAndImages(t *testing.T) {
 	}
 	if out := render(card, "eo"); strings.Contains(out, "How do you say") {
 		t.Error("frazo-dankon: English on the Esperanto side")
+	}
+}
+
+// TestRenderWordAudio: a vocab card's play button shows where the
+// Esperanto word is on screen (its Esperanto side, the verdict, the
+// dictionary list), with the speaker's credit, and never where the word is
+// still to be typed (the typing mode, the front of the meaning-first card).
+func TestRenderWordAudio(t *testing.T) {
+	tmpl, err := parseTemplates()
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, slug := range []string{"voc-familio-patro", "vortaro-radiko-akv"} {
+		it := seedItem(t, slug)
+		clip := handler.VocabClip(it)
+		if clip == nil {
+			t.Fatalf("%s has no clip", slug)
+		}
+		m := handler.MeaningFor(it, "en", "")
+		for _, c := range []struct {
+			modo  string
+			front bool // the play button is on the card's front (else on its back, or nowhere)
+			want  bool
+		}{{"", false, false}, {"tipi", false, false}, {"karto-eo", false, true}, {"karto-def", true, true}} {
+			d := map[string]interface{}{
+				"Item": it, "UILang": "eo", "Meaning": m, "VocabModo": c.modo, "IsRadiko": strings.HasPrefix(slug, "vortaro-radiko-"),
+				"TradukData": map[string]interface{}{"ContentID": it.Slug, "UserLang": "en", "UILang": "eo", "TranslationVotes": map[string]int{},
+					"MyLangTranslations": []*model.Translation{}, "OtherTranslations": []*model.Translation{}},
+				"CommentCount": 0, "CommentCountMyLang": 0,
+			}
+			var b bytes.Buffer
+			if err := tmpl.ExecuteTemplate(&b, "ekzerco.html", d); err != nil {
+				t.Fatalf("%s modo=%q: %v", slug, c.modo, err)
+			}
+			page := b.String()
+			if got := strings.Contains(page, clip.URL()); got != c.want {
+				t.Errorf("%s modo=%q: audio on the page = %v, want %v", slug, c.modo, got, c.want)
+			}
+			if c.want && !strings.Contains(page, `href="https://commons.wikimedia.org/wiki/File:LL-Q143_`) {
+				t.Errorf("%s modo=%q: no link to the recording's page", slug, c.modo)
+			}
+			if c.want && c.front {
+				back := page[strings.Index(page, `id="karto"`):]
+				if i := strings.Index(back, "data-back"); i >= 0 && strings.Index(back, clip.URL()) > i {
+					t.Errorf("%s modo=%q: the button should be on the front, by the word", slug, c.modo)
+				}
+			}
+			if c.want && strings.HasPrefix(slug, "vortaro-radiko-") && !strings.Contains(page, `<span class="say-word" lang="eo">`+clip.Word+`</span>`) {
+				t.Errorf("%s: a root card should show the word it plays (%s)", slug, clip.Word)
+			}
+		}
+		// The verdict after typing it.
+		var b bytes.Buffer
+		if err := tmpl.ExecuteTemplate(&b, "rezulto.html", map[string]interface{}{
+			"Item": it, "Correct": true, "CorrectAnswer": it.Word(), "UILang": "eo", "ContinueHref": "/",
+		}); err != nil {
+			t.Fatal(err)
+		}
+		if !strings.Contains(b.String(), clip.URL()) {
+			t.Errorf("%s: the verdict has no play button", slug)
+		}
+	}
+	// The credits page lists every clip that plays.
+	var b bytes.Buffer
+	if err := tmpl.ExecuteTemplate(&b, "fontoj.html", map[string]interface{}{"UILang": "eo", "Pictures": nil, "Clips": sonoj.All()}); err != nil {
+		t.Fatal(err)
+	}
+	for _, c := range sonoj.All() {
+		if !strings.Contains(b.String(), c.URL()) {
+			t.Fatalf("/fontoj lacks %s", c.Word)
+		}
 	}
 }

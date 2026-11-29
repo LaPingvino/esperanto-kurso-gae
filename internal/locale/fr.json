@@ -21,11 +21,11 @@
   "credits.col_word": "Mot",
   "credits.familytree": "Les images des mots de la famille (un arbre généalogique, « moi » dans un cercle bleu) : nos propres dessins, libres de droits,",
   "credits.familytree_title": "Mots de la famille",
-  "credits.footer": "Crédits des images",
-  "credits.intro": "Les images de ce site viennent de collections libres. Voici d'où vient chacune, comme le demandent leurs licences.",
+  "credits.footer": "Crédits des images et des sons",
+  "credits.intro": "Les images et les sons de ce site viennent de collections libres. Voici d'où vient chacun, comme le demandent leurs licences.",
   "credits.kenney": "Images des leçons (les lieux de la carte du jeu) et icônes des types d'exercice : Kenney,",
   "credits.openmoji_changes": "Les images des mots sont d'OpenMoji, allégées pour le web (coordonnées arrondies, sans id) ; le cercle gris est le cercle blanc d'OpenMoji rempli de gris. Ces adaptations sont sous la même licence.",
-  "credits.title": "Crédits des images",
+  "credits.title": "Crédits des images et des sons",
   "credits.words_title": "Toutes les images de mots",
   "enskribi.change_btn": "Modifier",
   "enskribi.contact_btn": "Envoyer le message",
@@ -288,5 +288,12 @@
   "dict.search": "recherche",
   "dict.revo_title": "Reta Vortaro : définitions et traductions dans de nombreuses langues",
   "dict.piv_title": "Plena Ilustrita Vortaro (vortaro.net) : espéranto seulement",
-  "dict.credit": "Les sens marqués ReVo viennent de Reta Vortaro (reta-vortaro.de), sous licence GPL 2.0."
+  "dict.credit": "Les sens marqués ReVo viennent de Reta Vortaro (reta-vortaro.de), sous licence GPL 2.0.",
+  "audio.play": "Écouter",
+  "audio.voice": "Voix :",
+  "credits.audio_title": "Sons : Lingua Libre",
+  "credits.audio_words_title": "Chaque son de mot",
+  "credits.col_sound": "Son",
+  "credits.col_speaker": "Locuteur",
+  "credits.audio_intro": "Les mots sont prononcés par les bénévoles de Lingua Libre ; les enregistrements sont sur Wikimedia Commons. Chaque fichier a son locuteur et sa licence, et chacun renvoie à sa page sur Commons. Nous les avons convertis en MP3 (un canal) pour le web ; ils sont sinon inchangés, et sous la même licence."
 }

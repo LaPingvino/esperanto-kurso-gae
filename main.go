@@ -282,6 +282,7 @@ func parseTemplates() (*pageTemplates, error) {
 			"templates/partials/traduko.html",
 			"templates/partials/vortaroj.html",
 			"templates/partials/glosaro.html",
+			"templates/partials/sono.html",
 			path,
 		)
 		if err != nil {
@@ -292,8 +293,8 @@ func parseTemplates() (*pageTemplates, error) {
 
 	for name, path := range partials {
 		files := []string{path}
-		if name == "rezulto.html" { // the verdict carries the compact vote
-			files = append(files, "templates/partials/vote-kompakta.html")
+		if name == "rezulto.html" { // the verdict carries the compact vote and the word's audio
+			files = append(files, "templates/partials/vote-kompakta.html", "templates/partials/sono.html")
 		}
 		t, err := template.New(name).Funcs(funcs).ParseFiles(files...)
 		if err != nil {
@@ -368,6 +369,9 @@ func templateFuncs() template.FuncMap {
 		},
 		// bildoDe: a word's picture (an image item's options), nil when none.
 		"bildoDe": func(word string) *bildoj.Picture { return bildoj.ForVocab(word, "") },
+		// vortSono: a vocab card's word audio (internal/sonoj), nil when none.
+		// Only where the word is already shown: see handler.VocabClip.
+		"vortSono":    handler.VocabClip,
 		"tekstBildoj": bildoj.InText,
 		"hasTag": func(item *model.ContentItem, tag string) bool {
 			for _, t := range item.Tags {
@@ -536,4 +540,3 @@ func assetVersion() string {
 	}
 	return hex.EncodeToString(h.Sum(nil))[:10]
 }
-

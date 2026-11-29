@@ -63,8 +63,9 @@ excerpts (8, B1–C1), Mazi and Pasporto videos, two articles (C1).
 5. **Exercise kinds:** ~~no image items, only 2 phrasebook items (and those
    ask in English)~~ (closed 2026-11-29: *Frazaro* and four picture series,
    below; the two old cards are retired from `seed/`, the new series covers
-   them); still no listening items: no licence-clean voice yet, see
-   *Listening: options* below.
+   them); word audio since 2026-11-29 (Lingua Libre recordings on the A0–A1
+   vocab cards, *Listening: word audio* below); still no listening
+   *exercises* (hear → type), see *Listening: options* below.
 6. **Vocab without meanings:** 335 vocab cards have no definition in any
    language (auto-made from literature readings: Zamenhof's speeches 97,
    Privat 87, PMEG 78, Grimm/Kabe 46, others 27). Since the Reta Vortaro
@@ -459,6 +460,43 @@ not checked at their source):
    course excludes).
 
 To decide: (1) only, or (2)/(3) as a stopgap for word-level items now.
+
+**Decided (Joop, 2026-11-29): (2) now, (1) later; no eSpeak.**
+
+### Listening: word audio (2026-11-29)
+
+Built: `internal/sonoj` (format and rules in its README), `cmd/lingualibre`
+(the fetch), a play button on vocab cards. Lingua Libre's Esperanto category on
+Commons holds 36,447 recordings. For the words the course teaches at A0–A1
+(vocab cards of the seed and `content/builder`, affixes left out; 651 distinct
+words: 357 full words, 294 Zagreb roots):
+
+- **346 of 357 full words** have a recording, and **293 of 294 roots** (the
+  root plays its main word from Reta Vortaro: `akv` → akvo; the card shows
+  which). 588 files, about 4 kB each.
+- **Licences, checked per file** (Commons extmetadata, not the category): 587
+  CC BY-SA 4.0, 1 CC0. Nothing had to be skipped. Each row keeps its speaker,
+  licence, deed and Commons page; the card shows the speaker and licence
+  linked, `/fontoj` lists them all.
+- **One voice, mostly:** the speaker who covers most words is preferred, so
+  585 files are Lepticed7's (2 Robin van der Vliet, 1 Golmore).
+- **Missing** (no recording): dumil, ferioj, geavoj, gefiloj, gekuzoj,
+  genepoj, and the phrases mem kompreneble, ni diru, rilate al, temas pri, ĉu
+  ne.
+- Converted to mono MP3 40 kbit/s, otherwise unchanged; served from
+  `static/sonoj/` (no hotlinking), outside the service worker's caches.
+- Where it plays: the vocab card's Esperanto side (the front of
+  *karto-def*, the back of *karto-eo*), the verdict after the answer, the
+  dictionary list (`/vortaro`), `/fontoj`. Never in the typing mode before the
+  answer (it would give the word away). Nothing autoplays.
+
+Open: the game (`/ludo/`): GameViber has only bundled sounds (`sound_play`)
+and the wasm is near App Engine's 32 MB cap, so word audio there needs a
+streaming call in GameViber first. Listening exercises (hear → type, hear →
+picture) can now be built from these files (named by page id, so the URL
+doesn't give the word away). A2+ words: `go run ./cmd/lingualibre -levels
+A0,A1,A2`. The Piper voice: rows with `"source": "piper"`, and `sonoj.Order`
+decides which plays.
 
 ## Modern C1–C2 vocabulary: Esperanto Wikipedia
 

@@ -1,0 +1,12 @@
+{{/* A word's play button (internal/sonoj, handler.VocabClip), with its
+     speaker and licence linked to the recording's page. Takes:
+     map "S" (vortSono .Item) "W" .Item.Word "UILang" .UILang. Only where
+     the Esperanto word is already shown. Nothing plays or loads before a
+     click (eo.js, data-sono). When the clip is of another form than the
+     card shows (a root card plays its main word: afer → afero), that form
+     is shown beside the button. */}}
+{{define "sono-butono"}}{{with .S}}<span class="say">
+  <button type="button" class="say-btn" data-sono="{{.URL}}" aria-label="{{t $.UILang "audio.play"}}: {{.Word}}" title="{{t $.UILang "audio.play"}}">{{ico "play"}}</button>
+  {{- if ne .Word $.W}} <span class="say-word" lang="eo">{{.Word}}</span>{{end}}
+  {{- if .Page}} <small class="say-credit">{{t $.UILang "audio.voice"}} <a href="{{.Page}}" target="_blank" rel="noopener">{{.Speaker}}</a>, {{if .LicenseURL}}<a href="{{.LicenseURL}}" target="_blank" rel="noopener license">{{.License}}</a>{{else}}{{.License}}{{end}}</small>{{end}}
+</span>{{end}}{{end}}

@@ -42,4 +42,37 @@
   </tbody>
 </table>
 </div>
+
+{{if .Clips}}
+<section class="credits-sources" id="sonoj">
+  <h2>{{t $lang "credits.audio_title"}}</h2>
+  <p>{{t $lang "credits.audio_intro"}} <a href="https://lingualibre.org/" rel="noopener">lingualibre.org</a> · <a href="https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation-epo" rel="noopener">Wikimedia Commons</a></p>
+</section>
+
+<h2>{{t $lang "credits.audio_words_title"}} ({{len .Clips}})</h2>
+<div class="credits-table-wrap">
+<table class="credits-table">
+  <thead>
+    <tr>
+      <th scope="col">{{t $lang "credits.col_sound"}}</th>
+      <th scope="col">{{t $lang "credits.col_word"}}</th>
+      <th scope="col">{{t $lang "credits.col_speaker"}}</th>
+      <th scope="col">{{t $lang "credits.col_source"}}</th>
+      <th scope="col">{{t $lang "credits.col_license"}}</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{range .Clips}}
+    <tr>
+      <td><button type="button" class="say-btn" data-sono="{{.URL}}" aria-label="{{t $lang "audio.play"}}: {{.Word}}">{{ico "play"}}</button></td>
+      <td lang="eo">{{.Word}}</td>
+      <td>{{.Speaker}}</td>
+      <td>{{if .Page}}<a href="{{.Page}}" rel="noopener">{{.Title}}</a>{{else}}{{.Source}}{{end}}</td>
+      <td>{{if .LicenseURL}}<a href="{{.LicenseURL}}" rel="noopener license">{{.License}}</a>{{else}}{{.License}}{{end}}</td>
+    </tr>
+    {{end}}
+  </tbody>
+</table>
+</div>
+{{end}}
 {{end}}

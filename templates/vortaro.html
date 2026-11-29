@@ -50,7 +50,7 @@
   <tbody>
     {{range .Items}}
     <tr>
-      <td><strong><a href="/ekzerco/{{.Slug}}">{{.Word}}</a></strong></td>
+      <td><strong><a href="/ekzerco/{{.Slug}}">{{.Word}}</a></strong>{{with vortSono .}} <button type="button" class="say-btn small" data-sono="{{.URL}}" aria-label="{{t $.UILang "audio.play"}}: {{.Word}}" title="{{t $.UILang "audio.play"}}">{{ico "play"}}</button>{{end}}</td>
       {{$m := index $.Meanings .Slug}}
       <td>{{if $m.Text}}{{if $m.Fallback}}<small class="lang-badge" title="{{langName $m.Lang}}">{{$m.Lang}}</small> {{end}}{{$m.Text}}{{if $m.Via}} <small class="def-source">({{$m.Via}})</small>{{end}}{{if eq $m.Source "revo"}} <a href="{{$m.ReVoURL}}" target="_blank" rel="noopener" class="def-source" title="Reta Vortaro"><small>ReVo</small></a>{{end}}{{else}}<a href="{{$m.ReVoURL}}" target="_blank" rel="noopener" class="def-source"><small>ReVo ({{t $.UILang "dict.search"}})</small></a>{{end}}</td>
       <td>{{range .Tags}}<small class="tag">{{.}}</small> {{end}}</td>

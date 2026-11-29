@@ -560,6 +560,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (!document.body.classList.contains('on-stage') || e.ctrlKey || e.metaKey || e.altKey) return;
     var t = e.target;
     if (t && (t.tagName === 'INPUT' && t.type !== 'radio' || t.tagName === 'TEXTAREA')) return;
+    if (e.key === ' ' && t && t.closest && t.closest('[data-sono]')) return; // Space plays the word, not flips the card
     if (e.key === ' ' && document.querySelector('#dock [data-front]:not([hidden])')) { e.preventDefault(); flip(); return; }
     if (/^[1-9]$/.test(e.key)) {
       var judge = document.querySelector('#dock [data-judge]:not([hidden]) [data-key="' + e.key + '"]');
@@ -662,6 +663,30 @@ function copySupport(id, btn) {
 })();
 
 // ---- The site as an app: the service worker (/sw.js) ----
+// A word's play button (templates/partials/sono.html): the recording loads
+// and plays on the click only, never before; a second click starts it again.
+(function () {
+  var cur = null, src = '', btn = null;
+  function done() { if (btn) btn.classList.remove('playing'); }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-sono]');
+    if (!b) return;
+    e.preventDefault();
+    if (cur) cur.pause();
+    done();
+    if (!cur || src !== b.dataset.sono) {
+      src = b.dataset.sono;
+      cur = new Audio(src);
+      cur.onended = cur.onerror = done;
+    }
+    btn = b;
+    cur.currentTime = 0;
+    b.classList.add('playing');
+    var p = cur.play();
+    if (p && p.catch) p.catch(done);
+  });
+})();
+
 // Pages come from the network first, so a deploy shows at the next load;
 // the worker keeps the last-visited pages for when there is no network.
 if ('serviceWorker' in navigator) {

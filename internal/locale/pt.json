@@ -21,11 +21,11 @@
   "credits.col_word": "Palavra",
   "credits.familytree": "As imagens das palavras da família (uma árvore genealógica, «eu» num círculo azul): desenhos nossos, livres de direitos,",
   "credits.familytree_title": "Palavras da família",
-  "credits.footer": "Créditos das imagens",
-  "credits.intro": "As imagens deste site vêm de coleções livres. Aqui está de onde vem cada uma, como pedem as suas licenças.",
+  "credits.footer": "Créditos das imagens e sons",
+  "credits.intro": "As imagens e os sons deste site vêm de coleções livres. Aqui está de onde vem cada um, como pedem as suas licenças.",
   "credits.kenney": "Imagens das lições (os lugares no mapa do jogo) e ícones dos tipos de exercício: Kenney,",
   "credits.openmoji_changes": "As imagens das palavras são do OpenMoji, reduzidas para a web (coordenadas arredondadas, sem ids); o círculo cinzento é o círculo branco do OpenMoji preenchido de cinzento. Estas adaptações têm a mesma licença.",
-  "credits.title": "Créditos das imagens",
+  "credits.title": "Créditos das imagens e sons",
   "credits.words_title": "Todas as imagens de palavras",
   "enskribi.change_btn": "Alterar",
   "enskribi.contact_btn": "Enviar mensagem",
@@ -288,5 +288,12 @@
   "dict.search": "pesquisa",
   "dict.revo_title": "Reta Vortaro: definições e traduções em muitas línguas",
   "dict.piv_title": "Plena Ilustrita Vortaro (vortaro.net): só esperanto",
-  "dict.credit": "Os significados marcados ReVo vêm do Reta Vortaro (reta-vortaro.de), sob a licença GPL 2.0."
+  "dict.credit": "Os significados marcados ReVo vêm do Reta Vortaro (reta-vortaro.de), sob a licença GPL 2.0.",
+  "audio.play": "Ouvir",
+  "audio.voice": "Voz:",
+  "credits.audio_title": "Sons: Lingua Libre",
+  "credits.audio_words_title": "Cada som de palavra",
+  "credits.col_sound": "Som",
+  "credits.col_speaker": "Falante",
+  "credits.audio_intro": "As palavras são pronunciadas por voluntários do Lingua Libre; as gravações estão no Wikimedia Commons. Cada ficheiro tem o seu falante e a sua licença, e cada um liga à sua página no Commons. Convertemo-las para MP3 (um canal) para a web; de resto estão inalteradas e sob a mesma licença."
 }

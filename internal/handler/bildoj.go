@@ -5,6 +5,7 @@ import (
 
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/bildoj"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/model"
+	"github.com/LaPingvino/esperanto-kurso-gae/internal/sonoj"
 )
 
 // VocabKind is a vocab item's word kind as far as pictures care: "sufikso",
@@ -27,14 +28,16 @@ func vocabPicture(item *model.ContentItem) *bildoj.Picture {
 	return bildoj.ForVocab(item.Word(), VocabKind(item))
 }
 
-// ShowCredits handles GET /fontoj: where the site's pictures come from, as
-// their licences require (OpenMoji's CC BY-SA asks for attribution).
+// ShowCredits handles GET /fontoj: where the site's pictures and word audio
+// come from, as their licences require (OpenMoji's and Lingua Libre's
+// CC BY-SA ask for attribution).
 func (h *ContentHandler) ShowCredits(w http.ResponseWriter, r *http.Request) {
 	u := UserFromContext(r.Context())
 	data := map[string]interface{}{
 		"User":     u,
 		"UILang":   UILangFor(u),
 		"Pictures": bildoj.All(),
+		"Clips":    sonoj.All(),
 	}
 	if err := h.tmpl.ExecuteTemplate(w, "fontoj.html", data); err != nil {
 		http.Error(w, err.Error(), http.StatusInternalServerError)

@@ -21,11 +21,11 @@
   "credits.col_word": "Parola",
   "credits.familytree": "Le immagini delle parole della famiglia (un albero genealogico, «io» in un cerchio blu): disegni nostri, liberi da diritti,",
   "credits.familytree_title": "Parole della famiglia",
-  "credits.footer": "Crediti delle immagini",
-  "credits.intro": "Le immagini di questo sito vengono da raccolte libere. Ecco da dove viene ciascuna, come chiedono le loro licenze.",
+  "credits.footer": "Crediti di immagini e suoni",
+  "credits.intro": "Le immagini e i suoni di questo sito vengono da raccolte libere. Ecco da dove viene ciascuno, come chiedono le loro licenze.",
   "credits.kenney": "Immagini delle lezioni (i luoghi sulla mappa del gioco) e icone dei tipi di esercizio: Kenney,",
   "credits.openmoji_changes": "Le immagini delle parole sono di OpenMoji, alleggerite per il web (coordinate arrotondate, senza id); il cerchio grigio è il cerchio bianco di OpenMoji riempito di grigio. Questi adattamenti hanno la stessa licenza.",
-  "credits.title": "Crediti delle immagini",
+  "credits.title": "Crediti di immagini e suoni",
   "credits.words_title": "Tutte le immagini delle parole",
   "dict.credit": "I significati segnati ReVo vengono da Reta Vortaro (reta-vortaro.de), con licenza GPL 2.0.",
   "dict.fallback_in": "Lingua:",
@@ -288,5 +288,12 @@
   "vote.login_link": "Accedi",
   "vote.login_prompt": "per votare.",
   "vote.useful": "Utile",
-  "vote.useless": "Non utile"
+  "vote.useless": "Non utile",
+  "audio.play": "Ascolta",
+  "audio.voice": "Voce:",
+  "credits.audio_title": "Suoni: Lingua Libre",
+  "credits.audio_words_title": "Ogni suono di parola",
+  "credits.col_sound": "Suono",
+  "credits.col_speaker": "Parlante",
+  "credits.audio_intro": "Le parole sono pronunciate dai volontari di Lingua Libre; le registrazioni sono su Wikimedia Commons. Ogni file ha il suo parlante e la sua licenza, e ognuno rimanda alla sua pagina su Commons. Le abbiamo convertite in MP3 (un canale) per il web; per il resto sono invariate e sotto la stessa licenza."
 }

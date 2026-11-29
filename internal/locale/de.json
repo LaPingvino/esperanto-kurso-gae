@@ -21,11 +21,11 @@
   "credits.col_word": "Wort",
   "credits.familytree": "Die Bilder der Familienwörter (ein Stammbaum, „ich“ im blauen Ring): eigene Zeichnungen, frei von Rechten,",
   "credits.familytree_title": "Familienwörter",
-  "credits.footer": "Bildnachweise",
-  "credits.intro": "Die Bilder dieser Seite stammen aus freien Sammlungen. Hier steht, woher jedes kommt, wie es ihre Lizenzen verlangen.",
+  "credits.footer": "Bild- und Tonnachweise",
+  "credits.intro": "Die Bilder und Klänge dieser Seite stammen aus freien Sammlungen. Hier steht, woher jedes kommt, wie es ihre Lizenzen verlangen.",
   "credits.kenney": "Lektionsbilder (die Orte auf der Karte des Spiels) und die Symbole der Übungsarten: Kenney,",
   "credits.openmoji_changes": "Die Wortbilder sind von OpenMoji, fürs Web verkleinert (gerundete Koordinaten, keine IDs); der graue Kreis ist OpenMojis weißer Kreis, grau gefüllt. Diese Bearbeitungen stehen unter derselben Lizenz.",
-  "credits.title": "Bildnachweise",
+  "credits.title": "Bild- und Tonnachweise",
   "credits.words_title": "Alle Wortbilder",
   "enskribi.change_btn": "Ändern",
   "enskribi.contact_btn": "Nachricht senden",
@@ -288,5 +288,12 @@
   "dict.search": "Suche",
   "dict.revo_title": "Reta Vortaro: Definitionen und Übersetzungen in viele Sprachen",
   "dict.piv_title": "Plena Ilustrita Vortaro (vortaro.net): nur Esperanto",
-  "dict.credit": "Mit ReVo markierte Bedeutungen stammen aus Reta Vortaro (reta-vortaro.de), unter der Lizenz GPL 2.0."
+  "dict.credit": "Mit ReVo markierte Bedeutungen stammen aus Reta Vortaro (reta-vortaro.de), unter der Lizenz GPL 2.0.",
+  "audio.play": "Anhören",
+  "audio.voice": "Stimme:",
+  "credits.audio_title": "Klänge: Lingua Libre",
+  "credits.audio_words_title": "Jeder Wortklang",
+  "credits.col_sound": "Klang",
+  "credits.col_speaker": "Sprecher",
+  "credits.audio_intro": "Die Wörter sprechen Freiwillige von Lingua Libre; die Aufnahmen liegen auf Wikimedia Commons. Jede Datei hat ihren Sprecher und ihre Lizenz, und jede verlinkt auf ihre Seite bei Commons. Wir haben sie für das Web in MP3 (ein Kanal) umgewandelt; sonst sind sie unverändert und unter derselben Lizenz."
 }

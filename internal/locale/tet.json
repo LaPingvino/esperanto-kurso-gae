@@ -290,5 +290,12 @@
   "dict.search": "buka",
   "dict.revo_title": "Reta Vortaro: definisaun no tradusaun ba lian barak",
   "dict.piv_title": "Plena Ilustrita Vortaro (vortaro.net): Esperantu de'it",
-  "dict.credit": "Signifikadu ho marka ReVo mai husi Reta Vortaro (reta-vortaro.de), tuir lisensa GPL 2.0."
+  "dict.credit": "Signifikadu ho marka ReVo mai husi Reta Vortaro (reta-vortaro.de), tuir lisensa GPL 2.0.",
+  "audio.play": "Rona",
+  "audio.voice": "Voice:",
+  "credits.audio_title": "Sounds: Lingua Libre",
+  "credits.audio_words_title": "Every word sound",
+  "credits.col_sound": "Sound",
+  "credits.col_speaker": "Speaker",
+  "credits.audio_intro": "The words are spoken by Lingua Libre's volunteers; the recordings are on Wikimedia Commons. Each file has its own speaker and licence, and each links to its page on Commons. We converted them to MP3 (one channel) for the web; otherwise they are unchanged, and under the same licence."
 }

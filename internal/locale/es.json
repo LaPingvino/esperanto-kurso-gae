@@ -21,11 +21,11 @@
   "credits.col_word": "Palabra",
   "credits.familytree": "Las imágenes de las palabras de la familia (un árbol genealógico, «yo» en un círculo azul): dibujos propios, libres de derechos,",
   "credits.familytree_title": "Palabras de la familia",
-  "credits.footer": "Créditos de las imágenes",
-  "credits.intro": "Las imágenes de este sitio vienen de colecciones libres. Aquí está de dónde viene cada una, como piden sus licencias.",
+  "credits.footer": "Créditos de imágenes y sonidos",
+  "credits.intro": "Las imágenes y los sonidos de este sitio vienen de colecciones libres. Aquí está de dónde viene cada uno, como piden sus licencias.",
   "credits.kenney": "Imágenes de las lecciones (los lugares del mapa del juego) y los iconos de los tipos de ejercicio: Kenney,",
   "credits.openmoji_changes": "Las imágenes de palabras son de OpenMoji, reducidas para la web (coordenadas redondeadas, sin ids); el círculo gris es el círculo blanco de OpenMoji relleno de gris. Estas adaptaciones tienen la misma licencia.",
-  "credits.title": "Créditos de las imágenes",
+  "credits.title": "Créditos de imágenes y sonidos",
   "credits.words_title": "Todas las imágenes de palabras",
   "enskribi.change_btn": "Cambiar",
   "enskribi.contact_btn": "Enviar mensaje",
@@ -288,5 +288,12 @@
   "dict.search": "búsqueda",
   "dict.revo_title": "Reta Vortaro: definiciones y traducciones a muchos idiomas",
   "dict.piv_title": "Plena Ilustrita Vortaro (vortaro.net): solo esperanto",
-  "dict.credit": "Los significados marcados ReVo vienen de Reta Vortaro (reta-vortaro.de), bajo la licencia GPL 2.0."
+  "dict.credit": "Los significados marcados ReVo vienen de Reta Vortaro (reta-vortaro.de), bajo la licencia GPL 2.0.",
+  "audio.play": "Escuchar",
+  "audio.voice": "Voz:",
+  "credits.audio_title": "Sonidos: Lingua Libre",
+  "credits.audio_words_title": "Cada sonido de palabra",
+  "credits.col_sound": "Sonido",
+  "credits.col_speaker": "Hablante",
+  "credits.audio_intro": "Las palabras las pronuncian voluntarios de Lingua Libre; las grabaciones están en Wikimedia Commons. Cada archivo tiene su hablante y su licencia, y cada uno enlaza a su página en Commons. Las convertimos a MP3 (un canal) para la web; por lo demás no han cambiado y están bajo la misma licencia."
 }

@@ -27,6 +27,7 @@
       {{end}}
     </div>
   </div>
+  {{with .Item}}{{with vortSono .}}<p class="say-line">{{template "sono-butono" map "S" . "W" $.CorrectAnswer "UILang" $L}}</p>{{end}}{{end}}
   <a class="btn big" href="{{.ContinueHref}}" data-continue>{{t $L "stage.continue"}} {{ico "right"}}</a>
   <div class="extras">
     {{if .EasierSlug}}<a href="/ekzerco/{{.EasierSlug}}">{{ico "down"}} {{t $L "result.easier"}}</a>{{end}}

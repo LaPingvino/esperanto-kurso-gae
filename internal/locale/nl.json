@@ -21,11 +21,11 @@
   "credits.col_word": "Woord",
   "credits.familytree": "De plaatjes van de familiewoorden (één stamboom, „ik” in een blauwe ring): eigen tekeningen, rechtenvrij,",
   "credits.familytree_title": "Familiewoorden",
-  "credits.footer": "Bronnen van de afbeeldingen",
-  "credits.intro": "De afbeeldingen op deze site komen uit vrije collecties. Hier staat waar elke afbeelding vandaan komt, zoals hun licenties vragen.",
+  "credits.footer": "Bronnen van afbeeldingen en geluiden",
+  "credits.intro": "De afbeeldingen en geluiden op deze site komen uit vrije collecties. Hier staat waar elk vandaan komt, zoals hun licenties vragen.",
   "credits.kenney": "Lesafbeeldingen (de plaatsen op de kaart van het spel) en de pictogrammen van de oefeningsoorten: Kenney,",
   "credits.openmoji_changes": "De woordafbeeldingen zijn van OpenMoji, kleiner gemaakt voor het web (afgeronde coördinaten, geen id's); de grijze cirkel is de witte cirkel van OpenMoji, grijs gevuld. Deze bewerkingen vallen onder dezelfde licentie.",
-  "credits.title": "Bronnen van de afbeeldingen",
+  "credits.title": "Bronnen van afbeeldingen en geluiden",
   "credits.words_title": "Alle woordafbeeldingen",
   "enskribi.change_btn": "Wijzigen",
   "enskribi.contact_btn": "Bericht versturen",
@@ -288,5 +288,12 @@
   "dict.search": "zoeken",
   "dict.revo_title": "Reta Vortaro: definities en vertalingen in veel talen",
   "dict.piv_title": "Plena Ilustrita Vortaro (vortaro.net): alleen Esperanto",
-  "dict.credit": "Betekenissen met ReVo komen uit Reta Vortaro (reta-vortaro.de), onder de GPL 2.0-licentie."
+  "dict.credit": "Betekenissen met ReVo komen uit Reta Vortaro (reta-vortaro.de), onder de GPL 2.0-licentie.",
+  "audio.play": "Luister",
+  "audio.voice": "Stem:",
+  "credits.audio_title": "Geluiden: Lingua Libre",
+  "credits.audio_words_title": "Elk woordgeluid",
+  "credits.col_sound": "Geluid",
+  "credits.col_speaker": "Spreker",
+  "credits.audio_intro": "De woorden worden uitgesproken door vrijwilligers van Lingua Libre; de opnames staan op Wikimedia Commons. Elk bestand heeft zijn eigen spreker en licentie, en elk linkt naar zijn pagina op Commons. We hebben ze voor het web omgezet naar MP3 (één kanaal); verder zijn ze ongewijzigd, en onder dezelfde licentie."
 }

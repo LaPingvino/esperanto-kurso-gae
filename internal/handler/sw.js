@@ -132,6 +132,9 @@ self.addEventListener("fetch", (e) => {
   }
   if (p.startsWith("/ludo-api/") || p === "/ripetoj-api/kartoj") { e.respondWith(networkFirst(e, API)); return; }
   if (p.startsWith("/ludo/") && url.searchParams.has("v")) { e.respondWith(ludoFile(e)); return; }
+  // Word audio: straight to the network (and the browser's own cache); an
+  // audio element asks in ranges, and a 206 can't be kept.
+  if (p.startsWith("/static/sonoj/")) return;
   if (p.startsWith("/static/")) {
     if (url.searchParams.has("v")) {
       // An offline page from before a deploy asks for the old ?v=: this
