@@ -10,6 +10,7 @@ import (
 	"time"
 
 	localauth "github.com/LaPingvino/esperanto-kurso-gae/internal/auth"
+	"github.com/LaPingvino/esperanto-kurso-gae/internal/eo"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/glicko"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/model"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/recommend"
@@ -123,10 +124,21 @@ func (h *ExerciseHandler) SubmitAttempt(w http.ResponseWriter, r *http.Request) 
 	h.verdict(w, r, item, u, newToken, score, correct, answer, "", grade)
 }
 
+// MovesRatings reports whether an answer on the item moves the Glicko-2
+// ratings. A listening item answered by choosing (a word heard, picked
+// among pictures or written words) does not: choosing is easier than
+// typing, and the ratings are calibrated on typed answers (game/DESIGN.md).
+// Its attempt, the streak and the repetition grade still count. The older
+// choice kinds still move them (an open question, docs/GAPS.md).
+func MovesRatings(item *model.ContentItem) bool {
+	return !(item.Type == "listening" && item.IsChoice())
+}
+
 // rate records an answer (or a self-judgement) on an item: the attempt,
-// both Glicko-2 ratings, the streak and, for a repetition card, its grade
-// (1–4) in the trace (internal/ripetoj). It returns the learner's new
-// rating, the streak and whether it reached a milestone just now.
+// both Glicko-2 ratings (unless MovesRatings says no), the streak and, for
+// a repetition card, its grade (1–4) in the trace (internal/ripetoj). It
+// returns the learner's new rating, the streak and whether it reached a
+// milestone just now.
 func (h *ExerciseHandler) rate(ctx context.Context, u *model.User, item *model.ContentItem, score float64, correct bool, recorded string, grade int) (float64, float64, int, bool) {
 	slug := item.Slug
 	// A store failure is logged, never shown: the learner's answer still gets
@@ -142,15 +154,19 @@ func (h *ExerciseHandler) rate(ctx context.Context, u *model.User, item *model.C
 	}
 
 	// The user's opponent is the content, and the content's the user (score inverted).
-	newUserR, newUserRD, newUserVol := glicko.Update(u.Rating, u.RD, u.Volatility,
-		[]glicko.Result{{OpponentRating: item.Rating, OpponentRD: item.RD, Score: score}})
-	newContentR, newContentRD, newContentVol := glicko.Update(item.Rating, item.RD, item.Volatility,
-		[]glicko.Result{{OpponentRating: u.Rating, OpponentRD: u.RD, Score: 1.0 - score}})
-	if err := h.users.UpdateRating(ctx, u.ID, newUserR, newUserRD, newUserVol); err != nil {
-		slog.Error("exercise: updating user rating", "slug", slug, "user", u.ID, "err", err)
-	}
-	if err := h.content.UpdateRating(ctx, slug, newContentR, newContentRD, newContentVol); err != nil {
-		slog.Error("exercise: updating item rating", "slug", slug, "user", u.ID, "err", err)
+	newUserR, newUserRD := u.Rating, u.RD
+	if MovesRatings(item) {
+		var newUserVol float64
+		newUserR, newUserRD, newUserVol = glicko.Update(u.Rating, u.RD, u.Volatility,
+			[]glicko.Result{{OpponentRating: item.Rating, OpponentRD: item.RD, Score: score}})
+		newContentR, newContentRD, newContentVol := glicko.Update(item.Rating, item.RD, item.Volatility,
+			[]glicko.Result{{OpponentRating: u.Rating, OpponentRD: u.RD, Score: 1.0 - score}})
+		if err := h.users.UpdateRating(ctx, u.ID, newUserR, newUserRD, newUserVol); err != nil {
+			slog.Error("exercise: updating user rating", "slug", slug, "user", u.ID, "err", err)
+		}
+		if err := h.content.UpdateRating(ctx, slug, newContentR, newContentRD, newContentVol); err != nil {
+			slog.Error("exercise: updating item rating", "slug", slug, "user", u.ID, "err", err)
+		}
 	}
 
 	// Milestones celebrate only the attempt that extends the streak, so check
@@ -216,7 +232,7 @@ func (h *ExerciseHandler) verdict(w http.ResponseWriter, r *http.Request, item *
 	}
 	// The gloss: the word in the learner's language, for words and pictures.
 	gloss := ""
-	if item.Type == "vocab" || ItemKind(item) == "bildo" || item.Type == "image" {
+	if item.Type == "vocab" || ItemKind(item) == "bildo" || item.Type == "image" || item.Type == "listening" {
 		gloss = DefinitionFor(item, u.Lang)
 	}
 
@@ -274,6 +290,9 @@ func (h *ExerciseHandler) createAnonymousUser(ctx context.Context) (*model.User,
 }
 
 // checkAnswer validates submitted gap answers against the content item.
+// A typed answer is right in any case and in the x- or h-system
+// (eo.TypedEqual: sxipo, shipo and ŝipo are one word); a choice must be
+// the right option.
 // answers[i] corresponds to the i-th "___" in the question.
 // For single-answer types (multiplechoice, vocab, etc.) only answers[0] is used.
 func checkAnswer(item *model.ContentItem, answers []string) bool {
@@ -302,28 +321,28 @@ func checkAnswer(item *model.ContentItem, answers []string) bool {
 		}
 		for i, submitted := range answers {
 			// Cycle single-answer exercises (same suffix for every gap).
-			expected := strings.TrimSpace(gapAnswers[i%len(gapAnswers)])
-			if !strings.EqualFold(strings.TrimSpace(submitted), expected) {
+			expected := gapAnswers[i%len(gapAnswers)]
+			if !eo.TypedEqual(submitted, expected) {
 				return false
 			}
 		}
 		return true
 
 	case "vocab":
-		if strings.EqualFold(first, strings.TrimSpace(item.Word())) {
+		if eo.TypedEqual(first, item.Word()) {
 			return true
 		}
 
 	default:
 		// listening, image, phrasebook — compare against primary answer.
-		if strings.EqualFold(first, strings.TrimSpace(item.Answer())) {
+		if eo.TypedEqual(first, item.Answer()) {
 			return true
 		}
 	}
 
 	// Check community-accepted alternative answers (single-answer types).
 	for _, alt := range item.Alternatives() {
-		if strings.EqualFold(first, strings.TrimSpace(alt)) {
+		if eo.TypedEqual(first, alt) {
 			return true
 		}
 	}

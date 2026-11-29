@@ -338,6 +338,7 @@ input.is-wrong { border-color: var(--wrong-edge) !important; background: var(--w
 .play .ico { width: 44px; height: 44px; stroke-width: 2; }
 .play.slow { width: 60px; height: 60px; border-radius: 18px; background: var(--surface); color: var(--accent-text); border: var(--tile-border) solid var(--accent-fill); }
 .play.slow span { font: 700 var(--text-sm)/1 var(--font-ui); }
+.listen-credit { text-align: center; margin: 0; }
 
 /* Flashcard: the prompt flips; the dock holds the four self-judgements */
 .flashcard { background: var(--surface); border: var(--border) solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); padding: var(--space-5) var(--space-4); display: grid; gap: var(--space-3); justify-items: center; text-align: center; }

@@ -26,3 +26,29 @@ func VocabClip(item *model.ContentItem) *sonoj.Clip {
 	own, _ := item.Content["audio_url"].(string)
 	return sonoj.ForItem(item.Word(), own, root)
 }
+
+// ListenClip is what a listening item plays: its own content "audio_url",
+// else the recording of its content "sono" (a word, looked up in
+// internal/sonoj when the page is made, so a new voice reaches the items
+// without touching them); nil for anything else. The file's URL is named
+// by id, never by the word. Before the answer the page shows only the
+// clip's URL, speaker and licence: the source's title and page name the
+// word, so they wait for the verdict.
+func ListenClip(item *model.ContentItem) *sonoj.Clip {
+	if item == nil || item.Type != "listening" {
+		return nil
+	}
+	if u := item.AudioURL(); u != "" {
+		return sonoj.ForItem(item.Answer(), u, false)
+	}
+	return sonoj.ForWord(item.Sono())
+}
+
+// ItemClip is what the verdict plays, now that the word is on screen: a
+// vocab card's word or a listening item's recording.
+func ItemClip(item *model.ContentItem) *sonoj.Clip {
+	if c := VocabClip(item); c != nil {
+		return c
+	}
+	return ListenClip(item)
+}

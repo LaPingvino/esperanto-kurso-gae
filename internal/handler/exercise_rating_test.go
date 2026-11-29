@@ -103,6 +103,10 @@ func newRatingHandler() (*http.ServeMux, *ratingContent, *ratingUsers, *ratingAt
 			Content: map[string]any{"question": "?", "options": []string{"jes", "ne"}, "correct_index": 0}},
 		"karto": {Slug: "karto", Type: "vocab", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
 			Content: map[string]any{"word": "hundo"}},
+		"auskulti": {Slug: "auskulti", Type: "listening", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
+			Content: map[string]any{"question": "Kion vi aŭdas?", "sono": "ŝipo", "answer": "ŝipo"}},
+		"auskulti-elekti": {Slug: "auskulti-elekti", Type: "listening", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
+			Content: map[string]any{"question": "Kion vi aŭdas?", "sono": "ŝipo", "answer": "ŝipo", "options": []string{"ŝipo", "ĉipo"}, "correct_index": 0}},
 	}}
 	fu := &ratingUsers{m: map[string]*model.User{}}
 	fa := &ratingAttempts{}
@@ -195,5 +199,38 @@ func TestVerdictSurvivesStoreErrors(t *testing.T) {
 	post(t, mux, fu, nil, "/ekzerco/mc/provo", url.Values{"answer": {"jes"}})
 	if fc.m["mc"].Rating != 1500 {
 		t.Errorf("item rating changed despite the store error")
+	}
+}
+
+// TestListeningRatings: a typed listening answer moves both ratings, in the
+// x- and h-systems too; a listening item answered by choosing moves
+// neither (MovesRatings), though its attempt and the trace still count.
+func TestListeningRatings(t *testing.T) {
+	mux, fc, fu, fa := newRatingHandler()
+	it0 := *fc.m["auskulti"]
+	u := post(t, mux, fu, nil, "/ekzerco/auskulti/provo", url.Values{"answer": {"shipo"}})
+	start := *model.NewUser("", "")
+	u1, it1 := *u, *fc.m["auskulti"]
+	step(t, "typed in the h-system", start, u1, it0, it1, +1)
+	post(t, mux, fu, u, "/ekzerco/auskulti/provo", url.Values{"answer": {"sxipo"}})
+	u2, it2 := *fu.m[u.ID], *fc.m["auskulti"]
+	step(t, "typed in the x-system", u1, u2, it1, it2, +1)
+	post(t, mux, fu, u, "/ekzerco/auskulti/provo", url.Values{"answer": {"sipo"}})
+	u3, it3 := *fu.m[u.ID], *fc.m["auskulti"]
+	step(t, "typed wrong", u2, u3, it2, it3, -1)
+
+	for _, form := range []url.Values{{"answer": {"ŝipo"}}, {"answer": {"ĉipo"}}} {
+		post(t, mux, fu, u, "/ekzerco/auskulti-elekti/provo", form)
+	}
+	post(t, mux, fu, u, "/ekzerco/auskulti-elekti/jugxo", url.Values{"judgment": {"ne-sciis"}})
+	u4, pick := *fu.m[u.ID], *fc.m["auskulti-elekti"]
+	if u4.Rating != u3.Rating || u4.RD != u3.RD || pick.Rating != 1500 || pick.RD != 350 {
+		t.Errorf("a pick moved the ratings: user %v/%v -> %v/%v, item %v/%v", u3.Rating, u3.RD, u4.Rating, u4.RD, pick.Rating, pick.RD)
+	}
+	if fa.n != 6 {
+		t.Errorf("attempts recorded: %d, want 6", fa.n)
+	}
+	if len(u4.Spuro) <= len(u3.Spuro) {
+		t.Errorf("the pick is not in the repetition trace (%d -> %d bytes)", len(u3.Spuro), len(u4.Spuro))
 	}
 }

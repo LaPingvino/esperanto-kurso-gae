@@ -259,6 +259,12 @@ func TestBuilderValidation(t *testing.T) {
 		"image option":     `{"slug":"x","type":"image","content":{"question":"q","options":["hundo","nenioajxo"],"correct_index":0,"answer":"hundo"}}`,
 		"phrase answer":    `{"slug":"x","type":"phrasebook","content":{"question":"q","options":["Saluton!","Dankon!"],"correct_index":0,"answer":"Dankon!"}}`,
 		"phrase index":     `{"slug":"x","type":"phrasebook","content":{"question":"q","options":["Saluton!","Dankon!"],"correct_index":5,"answer":"Saluton!"}}`,
+		"listen no sound":  `{"slug":"x","type":"listening","content":{"question":"q","answer":"hundo"}}`,
+		"listen bad sono":  `{"slug":"x","type":"listening","content":{"question":"q","sono":"nenioajxo","answer":"nenioajxo"}}`,
+		"listen word":      `{"slug":"x","type":"listening","content":{"question":"q","sono":"hundo","word":"hundo","answer":"hundo"}}`,
+		"listen index":     `{"slug":"x","type":"listening","content":{"question":"q","sono":"hundo","options":["hundo","kato"],"correct_index":3,"answer":"hundo"}}`,
+		"listen answer":    `{"slug":"x","type":"listening","content":{"question":"q","sono":"hundo","options":["hundo","kato"],"correct_index":0,"answer":"kato"}}`,
+		"listen pictures":  `{"slug":"x","type":"listening","content":{"question":"q","sono":"hundo","options":["hundo","nenioajxo"],"correct_index":0,"answer":"hundo","bildoj":true}}`,
 	} {
 		if w := call(mux, "POST", "/builder-api/content", testKey, body); w.Code != 400 {
 			t.Errorf("%s: %d %s", name, w.Code, w.Body)
@@ -281,6 +287,9 @@ func TestChoiceKinds(t *testing.T) {
 	typed := &model.ContentItem{Type: "image", Content: map[string]interface{}{
 		"question": "Mi vidas ___.", "bildo": "hundo", "answer": "hundon", "alternatives": []interface{}{"la hundon"}}}
 	card := &model.ContentItem{Type: "phrasebook", Content: map[string]interface{}{"question": "q", "answer": "dankon"}}
+	listen := &model.ContentItem{Type: "listening", Content: map[string]interface{}{"question": "q", "sono": "ŝipo", "answer": "ŝipo"}}
+	listenPick := &model.ContentItem{Type: "listening", Content: map[string]interface{}{
+		"question": "q", "sono": "kato", "options": []interface{}{"kapo", "kato", "kafo"}, "correct_index": 1.0, "answer": "kato"}}
 	for _, c := range []struct {
 		it     *model.ContentItem
 		answer string
@@ -291,6 +300,9 @@ func TestChoiceKinds(t *testing.T) {
 		{pics, "kato", true, true}, {pics, "hundo", true, false},
 		{typed, "hundon", false, true}, {typed, "la hundon", false, true}, {typed, "hundo", false, false},
 		{card, "dankon", false, true},
+		{listen, "ŝipo", false, true}, {listen, "sxipo", false, true}, {listen, "shipo", false, true}, {listen, "sipo", false, false},
+		{listenPick, "kato", true, true}, {listenPick, "hundo", true, false},
+		{typed, "la hundon ", false, true},
 	} {
 		if c.it.IsChoice() != c.choice {
 			t.Errorf("%s %v: IsChoice %v", c.it.Type, c.it.Content["question"], !c.choice)
@@ -304,6 +316,8 @@ func TestChoiceKinds(t *testing.T) {
 		{Slug: "x", Type: "image", Content: map[string]any{"question": "q", "options": []any{"hundo", "kato"}, "correct_index": 1.0, "answer": "kato"}},
 		{Slug: "x", Type: "image", ImageURL: "/static/x.png", Content: map[string]any{"question": "q", "answer": "a"}},
 		{Slug: "x", Type: "phrasebook", Content: map[string]any{"question": "q", "options": []any{"Saluton!", "Dankon!"}, "correct_index": 0.0, "answer": "Saluton!"}},
+		{Slug: "x", Type: "listening", Content: map[string]any{"question": "q", "sono": "hundo", "answer": "hundo"}},
+		{Slug: "x", Type: "listening", Content: map[string]any{"question": "q", "sono": "hundo", "options": []any{"hundo", "kato"}, "correct_index": 0.0, "answer": "hundo", "bildoj": true}},
 	} {
 		if p := ValidateBuilderItem(&body); p != "" {
 			t.Errorf("%v: %s", body.Content, p)

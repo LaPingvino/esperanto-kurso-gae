@@ -371,7 +371,11 @@ func templateFuncs() template.FuncMap {
 		"bildoDe": func(word string) *bildoj.Picture { return bildoj.ForVocab(word, "") },
 		// vortSono: a vocab card's word audio (internal/sonoj), nil when none.
 		// Only where the word is already shown: see handler.VocabClip.
-		"vortSono":    handler.VocabClip,
+		"vortSono": handler.VocabClip,
+		// auskultSono: a listening item's recording, before the answer;
+		// sonoDe: what the verdict plays (a vocab word or a listening item).
+		"auskultSono": handler.ListenClip,
+		"sonoDe":      handler.ItemClip,
 		"tekstBildoj": bildoj.InText,
 		"hasTag": func(item *model.ContentItem, tag string) bool {
 			for _, t := range item.Tags {

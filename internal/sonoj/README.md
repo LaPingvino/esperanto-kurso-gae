@@ -27,7 +27,9 @@ Each row (one per line):
 What plays on a vocab card (`handler.VocabClip`): the item's own content
 `audio_url` first, else its word's row. Affixes get none. The button shows only
 where the Esperanto word is already on screen (the card's Esperanto side, the
-verdict), never where the word is still to be typed. Nothing loads or plays
+verdict), never where the word is still to be typed. A listening item
+(`content.sono`: the word; `handler.ListenClip`) plays it before the answer,
+by file id, with only the speaker and licence beside it. Nothing loads or plays
 before a click (`static/eo.js`, `data-sono`); the service worker leaves
 `/static/sonoj/` to the network.
 

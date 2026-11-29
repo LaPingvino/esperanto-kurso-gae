@@ -346,6 +346,10 @@ func exerciseOf(it *model.ContentItem) *Exercise {
 		// The game draws no pictures: the word would stand as text beside
 		// its own answer.
 		return nil
+	case "listening":
+		// The game plays no word audio yet (GameViber has only bundled
+		// sounds): without it the answer is the bare word to guess.
+		return nil
 	case "phrasebook":
 		if it.IsChoice() { // a situation and phrases to choose from
 			opts, ci := it.Options(), it.CorrectIndex()

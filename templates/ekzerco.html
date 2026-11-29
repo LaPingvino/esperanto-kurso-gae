@@ -231,17 +231,42 @@
     {{if .Item.Hint}}<p class="hint-line">{{ico "bulb"}}<span>{{t $L "exercise.hint_label"}} {{.Item.Hint}}</span></p>{{end}}
 
   {{else if eq .Item.Type "listening"}}
-    <p class="ask">{{t $L "exercise.listen_prompt"}}</p>
-    {{if .Item.AudioURL}}
+    {{- /* Listening (as angla.org's Aŭskulti): the play button and the slow
+         one; tiles when the item has options (written words, or pictures
+         with content.bildoj), else a text field. Nothing plays before a
+         click (or the 0 key); the file is named by id, and the credit shows
+         only the speaker and licence here: the source's title and page name
+         the word, so they come with the verdict. */}}
+    {{$clip := auskultSono .Item}}
+    <p class="ask"{{if .Item.Question}} lang="eo"{{end}}>{{if .Item.Question}}{{.Item.Question}}{{else}}{{t $L "exercise.listen_prompt"}}{{end}}</p>
+    {{if $clip}}
     <div class="listen">
-      <audio id="sono" src="{{.Item.AudioURL}}" preload="auto"></audio>
-      <button type="button" class="play" data-play="1" aria-label="{{t $L "stage.play"}}">{{ico "play"}}</button>
-      <button type="button" class="play slow" data-play="0.7" aria-label="{{t $L "stage.slow"}}"><span>0,7×</span></button>
+      <audio id="sono" src="{{$clip.URL}}" preload="auto"></audio>
+      <button type="button" class="play" data-play="1" aria-label="{{t $L "stage.play"}}" title="{{t $L "stage.play"}} (0)" aria-keyshortcuts="0"{{if .Item.IsChoice}} autofocus{{end}}>{{ico "play"}}</button>
+      <button type="button" class="play slow" data-play="0.7" aria-label="{{t $L "stage.slow"}}" title="{{t $L "stage.slow"}}"><span>0,7×</span></button>
     </div>
+    {{if $clip.Speaker}}<p class="say-credit listen-credit"><small>{{t $L "audio.voice"}} {{$clip.Speaker}}, {{$clip.License}}</small></p>{{end}}
     {{else}}<p class="missing-def">{{t $L "exercise.no_audio"}}</p>{{end}}
-    {{if .Item.Question}}<p class="prompt-text" lang="eo">{{.Item.Question}}</p>{{end}}
-    <input type="text" name="answer" class="answer-input" lang="eo" placeholder="{{t $L "exercise.answer_placeholder"}}" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+    {{if .Item.IsChoice}}
+    {{if index .Item.Content "bildoj"}}
+    <fieldset class="tiles pics">
+      <legend class="vh">{{t $L "exercise.choose_answer"}}</legend>
+      {{range $i, $opt := miksi .Item}}{{with bildoDe $opt}}
+      <label class="tile pic"><input type="radio" name="answer" value="{{$opt}}" required data-key="{{add $i 1}}"><img src="{{.URL}}" alt="{{add $i 1}}" width="96" height="96" decoding="async"></label>
+      {{end}}{{end}}
+    </fieldset>
+    {{else}}
+    <fieldset class="tiles" lang="eo">
+      <legend class="vh">{{t $L "exercise.choose_answer"}}</legend>
+      {{range $i, $opt := miksi .Item}}
+      <label class="tile"><input type="radio" name="answer" value="{{$opt}}" required data-key="{{add $i 1}}">{{$opt}}</label>
+      {{end}}
+    </fieldset>
+    {{end}}
+    {{else}}
+    <input type="text" name="answer" class="answer-input" lang="eo" placeholder="{{t $L "exercise.answer_placeholder"}}" autocomplete="off" autocapitalize="off" spellcheck="false" required autofocus>
     <p class="x-hint">{{t $L "stage.x_hint"}}</p>
+    {{end}}
 
   {{else if eq .Item.Type "vocab"}}
     {{$m := .Meaning}}

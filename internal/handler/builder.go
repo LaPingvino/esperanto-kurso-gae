@@ -54,6 +54,7 @@ import (
 
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/bildoj"
 	"github.com/LaPingvino/esperanto-kurso-gae/internal/model"
+	"github.com/LaPingvino/esperanto-kurso-gae/internal/sonoj"
 	seedpkg "github.com/LaPingvino/esperanto-kurso-gae/seed"
 )
 
@@ -361,7 +362,7 @@ func ValidateBuilderItem(it *BuilderItem) string {
 		if builderStr(c, "answer") == "" {
 			return "a " + it.Type + " item: content.answer"
 		}
-		if _, ok := c["options"]; ok && it.Type != "listening" {
+		if _, ok := c["options"]; ok {
 			// Answered by choosing (model.IsChoice): the multiple choice's
 			// rules, and the answer is the right option (the game and the
 			// verdict show it).
@@ -371,6 +372,37 @@ func ValidateBuilderItem(it *BuilderItem) string {
 			opts, _ := builderStrs(c, "options")
 			if builderStr(c, "answer") != strings.TrimSpace(opts[int(c["correct_index"].(float64))]) {
 				return "a " + it.Type + " item with options: content.answer, the right option"
+			}
+		}
+		if it.Type == "listening" {
+			// The sound: an audio_url, or content.sono, a word with a
+			// recording (internal/sonoj), played by the file's id. With
+			// options shown as pictures (content.bildoj), each a word with
+			// a picture.
+			if builderStr(c, "audio_url") == "" {
+				w := builderStr(c, "sono")
+				if w == "" {
+					return "a listening item: content.sono (a word with a recording) or content.audio_url"
+				}
+				if sonoj.ForWord(w) == nil {
+					return "a listening item: content.sono, a word with a recording (internal/sonoj), not " + fmt.Sprintf("%q", w)
+				}
+			}
+			for _, k := range []string{"word", "title"} {
+				if builderStr(c, k) != "" {
+					return "a listening item: no content." + k + " (the page would show the word before it is heard)"
+				}
+			}
+			if b, _ := c["bildoj"].(bool); b {
+				opts, _ := builderStrs(c, "options")
+				if len(opts) == 0 {
+					return "a listening item with content.bildoj: options, words that have a picture"
+				}
+				for _, o := range opts {
+					if bildoj.ForVocab(o, "") == nil {
+						return "a listening item with content.bildoj: options, words that have a picture (internal/bildoj), not " + fmt.Sprintf("%q", o)
+					}
+				}
 			}
 		}
 		if it.Type == "image" {

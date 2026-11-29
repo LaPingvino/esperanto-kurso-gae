@@ -148,6 +148,7 @@ func (c *ContentItem) Alternatives() []string {
 }
 func (c *ContentItem) Hint() string       { return c.strField("hint") }
 func (c *ContentItem) AudioURL() string   { return c.strField("audio_url") }
+func (c *ContentItem) Sono() string       { return c.strField("sono") } // a listening item's word, played from internal/sonoj
 func (c *ContentItem) VideoURL() string   { return c.strField("video_url") }
 func (c *ContentItem) Word() string       { return c.strField("word") }
 func (c *ContentItem) Definition() string { return c.strField("definition") }
@@ -181,12 +182,13 @@ func (c *ContentItem) Options() []string {
 // IsChoice reports whether the learner answers the item by choosing one of
 // its options, judged by correct_index: a multiple choice, and a phrasebook
 // or image item that has options (a phrasebook's are phrases, an image
-// item's are words shown as their pictures).
+// item's are words shown as their pictures), and a listening item that has
+// options (words heard, shown written or as their pictures).
 func (c *ContentItem) IsChoice() bool {
 	switch c.Type {
 	case "multiplechoice":
 		return true
-	case "phrasebook", "image":
+	case "phrasebook", "image", "listening":
 		return len(c.Options()) >= 2
 	}
 	return false

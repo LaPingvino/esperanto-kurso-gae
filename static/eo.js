@@ -545,13 +545,22 @@ document.addEventListener('DOMContentLoaded', function () {
     front.hidden = true;
     if (judge) { judge.hidden = false; var first = judge.querySelector('button'); if (first) first.focus({ preventScroll: true }); }
   }
+  // A listening item's recording (#sono): from its play buttons, or the 0
+  // key anywhere on the stage (no Esperanto word has a digit, and tiles
+  // take 1–9), Space where it types nothing. Only on a deliberate press.
+  function play(rate) {
+    var a = document.getElementById('sono');
+    if (!a) return false;
+    a.playbackRate = rate || 1;
+    a.currentTime = 0;
+    var p = a.play();
+    if (p && p.catch) p.catch(function () {});
+    return true;
+  }
   document.addEventListener('click', function (e) {
     if (e.target.closest('[data-flip]')) flip();
-    var play = e.target.closest('[data-play]');
-    if (play) {
-      var a = document.getElementById('sono');
-      if (a) { a.playbackRate = parseFloat(play.dataset.play) || 1; a.currentTime = 0; a.play(); }
-    }
+    var pb = e.target.closest('[data-play]');
+    if (pb) play(parseFloat(pb.dataset.play) || 1);
     var reveal = e.target.closest('[data-reveal-after]');
     if (reveal) { var post = document.getElementById('post-answer'); if (post) post.classList.remove('post-answer-hidden'); }
   });
@@ -559,8 +568,13 @@ document.addEventListener('DOMContentLoaded', function () {
   document.addEventListener('keydown', function (e) {
     if (!document.body.classList.contains('on-stage') || e.ctrlKey || e.metaKey || e.altKey) return;
     var t = e.target;
+    if (e.key === '0' && document.getElementById('sono')) {
+      e.preventDefault(); play(1); return;
+    }
     if (t && (t.tagName === 'INPUT' && t.type !== 'radio' || t.tagName === 'TEXTAREA')) return;
     if (e.key === ' ' && t && t.closest && t.closest('[data-sono]')) return; // Space plays the word, not flips the card
+    if (e.key === ' ' && t && t.closest && t.closest('[data-play]')) return; // Space presses the play button itself
+    if (e.key === ' ' && !(t && t.closest && t.closest('input,button,a,label,select,textarea,summary')) && play(1)) { e.preventDefault(); return; }
     if (e.key === ' ' && document.querySelector('#dock [data-front]:not([hidden])')) { e.preventDefault(); flip(); return; }
     if (/^[1-9]$/.test(e.key)) {
       var judge = document.querySelector('#dock [data-judge]:not([hidden]) [data-key="' + e.key + '"]');

@@ -10,10 +10,11 @@ import (
 
 // TestPhrasebookAndImageItems: the game asks a phrasebook item with options
 // as a multiple choice, and leaves image items out (it draws no pictures, so
-// the word would stand beside its own answer); content/builder's files.
+// the word would stand beside its own answer), and listening items (it plays
+// no word audio yet); content/builder's files.
 func TestPhrasebookAndImageItems(t *testing.T) {
 	n := map[string]int{}
-	for _, f := range []string{"../../content/builder/95-frazaro.json", "../../content/builder/96-bildekzercoj.json"} {
+	for _, f := range []string{"../../content/builder/95-frazaro.json", "../../content/builder/96-bildekzercoj.json", "../../content/builder/97-auskultado.json"} {
 		raw, err := os.ReadFile(f)
 		if err != nil {
 			t.Fatal(err)
@@ -25,9 +26,9 @@ func TestPhrasebookAndImageItems(t *testing.T) {
 		for _, it := range items {
 			e := exerciseOf(it)
 			switch it.Type {
-			case "image":
+			case "image", "listening":
 				if e != nil {
-					t.Errorf("%s: the game asks an image item (%c)", it.Slug, e.Kind)
+					t.Errorf("%s: the game asks a %s item (%c)", it.Slug, it.Type, e.Kind)
 				}
 			case "phrasebook":
 				if e == nil || e.Kind != 'M' || e.Options[e.Correct] != it.Answer() {
@@ -37,7 +38,7 @@ func TestPhrasebookAndImageItems(t *testing.T) {
 			n[it.Type]++
 		}
 	}
-	if n["image"] == 0 || n["phrasebook"] == 0 {
+	if n["image"] == 0 || n["phrasebook"] == 0 || n["listening"] == 0 {
 		t.Errorf("kinds %v", n)
 	}
 }

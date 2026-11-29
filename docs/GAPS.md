@@ -64,8 +64,8 @@ excerpts (8, B1–C1), Mazi and Pasporto videos, two articles (C1).
    ask in English)~~ (closed 2026-11-29: *Frazaro* and four picture series,
    below; the two old cards are retired from `seed/`, the new series covers
    them); word audio since 2026-11-29 (Lingua Libre recordings on the A0–A1
-   vocab cards, *Listening: word audio* below); still no listening
-   *exercises* (hear → type), see *Listening: options* below.
+   vocab cards, *Listening: word audio* below); listening exercises since
+   2026-11-29 (160 items, five series, *Listening exercises* below).
 6. **Vocab without meanings:** 335 vocab cards have no definition in any
    language (auto-made from literature readings: Zamenhof's speeches 97,
    Privat 87, PMEG 78, Grimm/Kabe 46, others 27). Since the Reta Vortaro
@@ -428,7 +428,7 @@ skips any card edited on the site since. Applied 2026-11-29, run `ss-20261129T14
 
 ## Listening: options (2026-11-29, gap 5, for Joop)
 
-Nothing to build on yet. The `listening` type renders and checks (an
+(Superseded: see *Listening exercises* above.) Nothing to build on yet then. The `listening` type renders and checks (an
 `audio_url`, a typed answer), but every `audio_url` in the course is empty.
 The code has no TTS or audio path, and the voice game/DESIGN.md waits for
 (the esperanto-voice Piper voice) is not released. So there are no listening
@@ -497,6 +497,50 @@ picture) can now be built from these files (named by page id, so the URL
 doesn't give the word away). A2+ words: `go run ./cmd/lingualibre -levels
 A0,A1,A2`. The Piper voice: rows with `"source": "piper"`, and `sonoj.Order`
 decides which plays.
+
+### Listening exercises (2026-11-29)
+
+Built on the word audio, in angla.org's *Aŭskulti* shape (a big play button
+and a 0,7× one; tiles when there are options, else a text field; nothing
+plays before a press). `content/builder/auskultado.py` writes
+`97-auskultado.json`, type `listening`, 160 items in five series:
+
+| Series | Kind | Items |
+|---|---|---:|
+| `auskulti-bildoj-a0` | hear a word, choose its picture among four (one topic, no look-alike group) | 36 |
+| `auskulti-vortoj-a0` | hear a word, choose it among four that sound alike (tie / ĉie / ie / tre) | 30 |
+| `auskulti-vortoj-a1` | the same, longer words (atendi / atenti / vendi / sendi) | 24 |
+| `auskulti-skribi-a0` | hear a word, type it (3–5 letters) | 30 |
+| `auskulti-skribi-a1` | hear a word, type it (longer, or with ĉ ĝ ĥ ĵ ŝ ŭ) | 40 |
+
+- **No answer before the answer.** An item names its recording by word
+  (`content.sono`), and the page looks it up in `internal/sonoj`
+  (`handler.ListenClip`), so the file plays by its Commons id, and a new
+  voice (`sonoj.Order`) reaches the items untouched. Before the answer the
+  credit is only the speaker and licence (the Commons title and page spell
+  the word); the verdict plays it again with the full linked credit and the
+  word's meaning (from the course's vocab cards). The builder refuses a
+  listening item with `content.word` or `title`, or a `sono` without a
+  recording; `TestRenderListening` checks every item's page.
+- **Ratings:** a typed answer moves both Glicko ratings; a pick does not
+  (`handler.MovesRatings`), its attempt, streak and repetition grade still
+  count. Distractor words are whole words of the course's vocab cards (no
+  bare Zagreb roots).
+- **Typing:** every typed answer of the site (fill-ins, vocab, listening,
+  typed pictures, alternatives) is now judged in the x- and h-systems too
+  (`eo.TypedEqual`: sxipo, shipo and ŝipo are one word; flughaveno stays
+  flughaveno), as the game already did.
+- **Keys:** the play button is focused on a choice item (Enter/Space play
+  it), `0` replays anywhere on a listening stage (no word has a digit; 1–4
+  choose tiles), Space replays where it types nothing.
+- The game (`/ludo/`) leaves listening items out until GameViber can play a
+  streamed sound.
+
+Open: the older choice kinds (multiple choice, picture choice, phrasebook
+choice) still move the ratings on the site, unlike the game's rule (*only
+typed answers move Glicko*, game/DESIGN.md); whether to make it site-wide is
+Joop's call. More listening needs more words recorded (A2: `go run
+./cmd/lingualibre -levels A0,A1,A2`), or sentences (the Piper voice).
 
 ## Modern C1–C2 vocabulary: Esperanto Wikipedia
 
