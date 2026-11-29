@@ -116,12 +116,12 @@ func (nopRenderer) ExecuteTemplate(io.Writer, string, interface{}) error { retur
 
 func newRatingHandler() (*http.ServeMux, *ratingContent, *ratingUsers, *ratingAttempts) {
 	fc := &ratingContent{m: map[string]*model.ContentItem{
-		"mc": {Slug: "mc", Type: "multiplechoice", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
+		"mc": {Slug: "mc", Type: "phrasebook", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
 			Content: map[string]any{"question": "?", "options": []string{"jes", "ne"}, "correct_index": 0}},
-		"mc4": {Slug: "mc4", Type: "multiplechoice", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
+		"mc4": {Slug: "mc4", Type: "phrasebook", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
 			Content: map[string]any{"question": "?", "options": []string{"a", "b", "c", "d"}, "correct_index": 0}},
 		"fintesto": {Slug: "fintesto", Type: "multiplechoice", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
-			Content: map[string]any{"question": "?", "options": []string{"a", "b", "c"}, "correct_index": 0, "checkpoint": true}},
+			Content: map[string]any{"question": "?", "options": []string{"a", "b", "c"}, "correct_index": 0}},
 		"plenigo": {Slug: "plenigo", Type: "fillin", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,
 			Content: map[string]any{"question": "La ___ estas granda.", "answers": []string{"domo"}}},
 		"karto": {Slug: "karto", Type: "vocab", Status: "approved", Rating: 1500, RD: 350, Volatility: 0.06,

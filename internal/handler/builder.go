@@ -317,11 +317,6 @@ func ValidateBuilderItem(it *BuilderItem) string {
 	if b, _ := json.Marshal(c); len(b) > 200<<10 {
 		return "content of at most 200 kB"
 	}
-	if cp, ok := c["checkpoint"]; ok { // a checkpoint choice (model.IsCheckpoint, internal/stako)
-		if _, isBool := cp.(bool); !isBool || it.Type != "multiplechoice" {
-			return "content.checkpoint: true or false, on a multiple choice only"
-		}
-	}
 	switch it.Type {
 	case "reading":
 		if builderStr(c, "title") == "" || builderStr(c, "text") == "" {

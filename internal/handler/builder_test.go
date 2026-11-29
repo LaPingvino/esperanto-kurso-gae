@@ -249,8 +249,6 @@ func TestBuilderValidation(t *testing.T) {
 		"bad type":         `{"slug":"x","type":"essay","content":{}}`,
 		"mc dup options":   `{"slug":"x","type":"multiplechoice","content":{"question":"q","options":["Jes","jes"],"correct_index":0}}`,
 		"mc index":         `{"slug":"x","type":"multiplechoice","content":{"question":"q","options":["a","b"],"correct_index":2}}`,
-		"checkpoint kind":  `{"slug":"x","type":"fillin","content":{"question":"La ___.","answer":"a","checkpoint":true}}`,
-		"checkpoint value": `{"slug":"x","type":"multiplechoice","content":{"question":"q","options":["a","b"],"correct_index":0,"checkpoint":"jes"}}`,
 		"fillin no gap":    `{"slug":"x","type":"fillin","content":{"question":"q","answer":"a"}}`,
 		"fillin count":     `{"slug":"x","type":"fillin","content":{"question":"a ___ b ___ c ___","answers":["x","y"]}}`,
 		"missing parent":   `{"slug":"x","type":"fillin","series_parent":"nenio","content":{"question":"a ___","answer":"b"}}`,

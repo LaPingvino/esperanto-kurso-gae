@@ -555,10 +555,12 @@ moved the ratings at once, and the game sent typed answers only.
   *g* = 1/n among n options (the product over tiled gaps; at most ½). Only
   an item's first answer counts: a retry of an item on the stack, pending or
   settled in the last 24 h, adds nothing.
-- **A checkpoint** settles the stack: a typed answer, or a multiple choice
-  marked `content.checkpoint: true` (an end-of-series test; the builder
-  takes the flag on multiple choice only). A checkpoint's own answer moves
-  the ratings at once (a checkpoint choice's guess-corrected too).
+- **A checkpoint** settles the stack: a typed answer or a multiple choice
+  (Joop: "typed and multiple choice questions as checkpoints"; every
+  multiple-choice item, no flag). A checkpoint's own answer moves the
+  ratings at once (a multiple choice's guess-corrected). The picks that
+  stack are the other choices: phrasebook, picture and listening options,
+  tiles, a reading's word practice.
 - **Settling:** the learner gets one Glicko-2 rating period with the
   checkpoint and every pending pick; each pick's item is updated against the
   learner as they were. A pick counts with the expected score
@@ -579,10 +581,8 @@ moved the ratings at once, and the game sent typed answers only.
   still move the ratings at once and settle nothing, so they cannot vouch
   for picks.
 
-Open: no item is marked `checkpoint` yet, so a reading's comprehension
-questions settle at the learner's next typed answer (within the day), not
-at the end of the reading; marking each series' last question is content
-work for the builder. A learner who only ever picks never moves until one.
+Open: a learner who only ever picks never moves until a typed answer or a
+multiple choice.
 
 ## Modern C1–C2 vocabulary: Esperanto Wikipedia
 

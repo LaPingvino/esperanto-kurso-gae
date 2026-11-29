@@ -42,9 +42,8 @@ one-off, so the content files don't carry it: add it when loading, e.g.
 `jq 'map(. + {rerate: true})' FILE > /tmp/x.json && scripts/builder.sh add /tmp/x.json`. A batch is
 checked whole first, with the site's answer rules (multiple-choice options
 differ, `correct_index` is among them; a fill-in has one answer per `___`;
-`content.checkpoint` is `true` or `false` and on a multiple choice only: a
-checkpoint, an end-of-series test that settles the stack of picks before it,
-docs/GAPS.md *Picks stack up*);
+every multiple choice is a checkpoint that settles the stack of picks before
+it, docs/GAPS.md *Picks stack up*);
 one bad item and nothing is written.
 
 ## The approval flow, and undo
